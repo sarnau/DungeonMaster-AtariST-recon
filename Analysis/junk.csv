@@ -1,0 +1,54 @@
+type,name,icon,aspect,actionSet,weight,allowedSlots,slots,placed,totalRecords,levels,sensorKeyed,effect
+0,COMPASS,0,34,0,1,0x0500,pouch chest,1,1,2,0,icon rotates with party direction
+1,WATERSKIN,8,6,0,3,0x0501,mouth pouch chest,4,4,0 1 2 3,0,3 charges of 800 water
+2,JEWEL SYMAL,10,15,0,2,0x0504,neck pouch chest,1,1,7,0,neck: anti-magic +15
+3,ILLUMULET,12,15,0,2,0x0504,neck pouch chest,2,2,4 6,0,neck: +12 magical light
+4,ASHES,146,40,0,4,0x0500,pouch chest,8,8,6 13,0,
+5,BONES,147,41,0,15,0x0400,chest,0,0,,0,dead champion; ChargeCount = champion index
+6,COPPER COIN,125,4,37,1,0x0500,pouch chest,21,21,1 2 7 10 13,1,
+7,SILVER COIN,126,83,37,1,0x0500,pouch chest,6,6,2 13,1,
+8,GOLD COIN,127,4,37,1,0x0500,pouch chest,10,10,2 3 4 13,1,
+9,IRON KEY,176,18,0,2,0x0500,pouch chest,8,8,1 5 10,1,
+10,KEY OF B,177,18,0,1,0x0500,pouch chest,4,4,1 9,1,
+11,SOLID KEY,178,18,0,1,0x0500,pouch chest,4,4,1 5 7 10,1,
+12,SQUARE KEY,179,18,0,1,0x0500,pouch chest,1,1,13,1,
+13,TOURQUOISE KEY,180,18,0,1,0x0500,pouch chest,1,1,6,1,
+14,CROSS KEY,181,18,0,1,0x0500,pouch chest,2,2,10,1,
+15,ONYX KEY,182,18,0,1,0x0500,pouch chest,0,0,,0,
+16,SKELETON KEY,183,18,0,1,0x0500,pouch chest,5,5,7 8 9 10 11,1,
+17,GOLD KEY,184,62,0,1,0x0500,pouch chest,13,13,1 2 3,1,
+18,WINGED KEY,185,62,0,1,0x0500,pouch chest,1,1,6,1,
+19,TOPAZ KEY,186,62,0,1,0x0500,pouch chest,2,2,1 11,1,
+20,SAPPHIRE KEY,187,62,0,1,0x0500,pouch chest,0,0,,0,
+21,EMERALD KEY,188,62,0,1,0x0500,pouch chest,2,2,1 11,1,
+22,RUBY KEY,189,62,0,1,0x0500,pouch chest,1,1,10,1,
+23,RA KEY,190,62,0,1,0x0500,pouch chest,4,4,2 6 8 11,1,
+24,MASTER KEY,191,62,0,1,0x0500,pouch chest,1,1,11,1,
+25,BOULDER,128,76,0,81,0x0200,hands,8,8,1 5 6 13,0,created when a Rock pile is killed
+26,BLUE GEM,129,3,0,2,0x0500,pouch chest,5,5,2 4 13,1,
+27,ORANGE GEM,130,60,0,3,0x0500,pouch chest,1,1,6,0,
+28,GREEN GEM,131,61,0,2,0x0500,pouch chest,3,3,8 13,1,
+29,APPLE,168,27,0,4,0x0501,mouth pouch chest,27,27,0 1 2 6 7 8 9 11,0,food 500
+30,CORN,169,28,0,4,0x0501,mouth pouch chest,16,16,0 1 2 4 5 6 8 9 11,0,food 600
+31,BREAD,170,25,0,3,0x0501,mouth pouch chest,16,16,0 1 2 8 9 10 11,0,food 650
+32,CHEESE,171,26,0,8,0x0501,mouth pouch chest,27,27,0 1 2 3 5 7 8 9 10,0,food 820
+33,SCREAMER SLICE,172,71,0,5,0x0401,mouth chest,2,2,2 8,0,food 550
+34,WORM ROUND,173,70,0,11,0x0401,mouth chest,0,0,,0,food 350
+35,DRUMSTICK,174,5,0,4,0x0501,mouth pouch chest,30,30,1 2 3 4 5 8 9 10 11,0,food 990
+36,DRAGON STEAK,175,66,0,6,0x0501,mouth pouch chest,1,1,8,0,food 1400
+37,GEM OF AGES,120,15,0,2,0x0504,neck pouch chest,2,2,4 6,0,neck: Heal skill +1
+38,EKKHARD CROSS,121,15,0,3,0x0504,neck pouch chest,1,1,4,0,neck: Defend skill +1 and faster healing
+39,MOONSTONE,122,58,0,2,0x0504,neck pouch chest,2,2,0 9,0,neck: Influence skill +1 and mana +3
+40,THE HELLION,123,59,0,2,0x0504,neck pouch chest,1,1,12,0,
+41,PENDANT FERAL,124,59,0,2,0x0504,neck pouch chest,1,1,8,0,neck: Wizard skill +1
+42,MAGICAL BOX,132,79,38,6,0x0500,pouch chest,9,9,0 1 2 3 4 5 8,0,action FREEZE LIFE
+43,MAGICAL BOX,133,63,38,9,0x0500,pouch chest,10,10,5 6 7 10,0,action FREEZE LIFE
+44,MIRROR OF DAWN,134,64,0,3,0x0500,pouch chest,2,2,2 4,1,
+45,ROPE,136,72,39,10,0x0400,chest,2,2,0 8,0,action CLIMB DOWN
+46,RABBIT'S FOOT,137,73,0,1,0x0500,pouch chest,4,4,0 2 4 7,0,Luck +10 (BUG0_37: applies inside a chest too)
+47,CORBAMITE,138,74,0,0,0x0500,pouch chest,2,2,6 8,0,
+48,CHOKER,139,75,0,1,0x0504,neck pouch chest,2,2,0 4,0,
+49,LOCK PICKS,192,77,0,1,0x0500,pouch chest,0,2,,0,
+50,MAGNIFIER,193,78,0,2,0x0500,pouch chest,2,2,6 9,0,
+51,ZOKATHRA SPELL,197,74,0,0,0x0000,,0,0,,1,conjured by ZO KATH RA
+52,BONES,198,41,0,8,0x0400,chest,0,0,,0,

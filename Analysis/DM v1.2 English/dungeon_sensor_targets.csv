@@ -1,0 +1,684 @@
+level,x,y,cell,square,context,type,name,role,detail,data,effect,onceOnly,revert,audible,delayTicks,ornamentOrdinal,targetX,targetY,targetCell
+0,1,1,2,wall,wall,0,disabled,none,,0,set,0,0,0,1,6,,,
+0,1,3,0,teleporter,floor,8,party possession,target,"teleporter (1,3)",27,set,1,0,0,8,0,1,3,0
+0,1,3,0,teleporter,floor,8,party possession,target,"door (1,2)",27,set,1,0,0,2,0,1,2,0
+0,1,4,0,corridor,floor,8,party possession,target,"corridor (1,4)",27,set,1,0,0,1,0,1,4,0
+0,3,9,1,wall,wall,0,disabled,none,,0,set,0,0,0,1,9,,,
+0,3,14,1,wall,wall,0,disabled,none,,0,set,0,0,0,1,7,,,
+0,3,14,1,wall,wall,13,"single object storage, rotate sensors",local,rotate sensors: clear,4,set,0,0,0,1,8,,,
+0,4,18,0,wall,wall,0,disabled,none,,0,set,0,0,0,1,5,,,
+0,5,13,1,wall,wall,127,champion portrait,none,,23,set,0,0,0,1,10,,,
+0,6,9,0,corridor,floor,3,party,target,"door (5,9)",0,set,0,0,1,1,4,5,9,0
+0,7,8,2,wall,wall,127,champion portrait,none,,1,set,0,0,0,1,10,,,
+0,7,14,0,wall,wall,127,champion portrait,none,,10,set,0,0,0,1,10,,,
+0,7,17,0,wall,wall,127,champion portrait,none,,13,set,0,0,0,1,10,,,
+0,8,7,1,wall,wall,127,champion portrait,none,,0,set,0,0,0,1,10,,,
+0,8,14,2,wall,wall,127,champion portrait,none,,9,set,0,0,0,1,10,,,
+0,9,0,2,wall,wall,10,double launcher (explosion),launcher,"kinetic 120, step 0",0,set,0,0,0,1,6,,,
+0,9,1,0,teleporter,floor,3,party,target,"teleporter (9,1)",1,hold,0,1,0,0,0,9,1,2
+0,9,1,0,teleporter,floor,1,theron/party/creature/object,target,"wall (10,1) cell 0",0,set,0,0,0,15,0,10,1,0
+0,9,10,0,wall,wall,127,champion portrait,none,,2,set,0,0,0,1,10,,,
+0,10,1,0,wall,wall,5,and/or gate,target,"wall (9,0) cell 2",17,set,0,0,0,15,0,9,0,2
+0,10,1,0,wall,wall,5,and/or gate,target,"wall (10,1) cell 0",17,set,0,0,0,1,0,10,1,0
+0,10,3,2,wall,wall,127,champion portrait,none,,14,set,0,0,0,1,10,,,
+0,10,6,0,wall,wall,127,champion portrait,none,,4,set,0,0,0,1,10,,,
+0,10,13,3,wall,wall,127,champion portrait,none,,18,set,0,0,0,1,10,,,
+0,11,11,0,wall,wall,127,champion portrait,none,,15,set,0,0,0,1,10,,,
+0,11,13,1,wall,wall,127,champion portrait,none,,22,set,0,0,0,1,10,,,
+0,11,16,0,wall,wall,127,champion portrait,none,,16,set,0,0,0,1,10,,,
+0,12,8,2,wall,wall,127,champion portrait,none,,12,set,0,0,0,1,10,,,
+0,13,11,2,wall,wall,127,champion portrait,none,,17,set,0,0,0,1,10,,,
+0,14,2,2,wall,wall,127,champion portrait,none,,5,set,0,0,0,1,10,,,
+0,14,7,0,wall,wall,127,champion portrait,none,,7,set,0,0,0,1,10,,,
+0,14,14,3,wall,wall,127,champion portrait,none,,8,set,0,0,0,1,10,,,
+0,15,12,3,wall,wall,127,champion portrait,none,,19,set,0,0,0,1,10,,,
+0,16,4,3,wall,wall,127,champion portrait,none,,6,set,0,0,0,1,10,,,
+0,16,7,2,wall,wall,127,champion portrait,none,,11,set,0,0,0,1,10,,,
+0,16,15,0,wall,wall,127,champion portrait,none,,3,set,0,0,0,1,10,,,
+0,16,16,2,wall,wall,127,champion portrait,none,,21,set,0,0,0,1,10,,,
+0,17,10,0,wall,wall,127,champion portrait,none,,20,set,0,0,0,1,10,,,
+1,0,3,0,wall,wall,4,click w/ specific object removed,target,"door (1,3)",184,set,1,0,1,1,12,1,3,0
+1,2,12,2,wall,wall,4,click w/ specific object removed,target,"door (3,13)",176,set,1,0,1,1,12,3,13,0
+1,2,15,0,corridor,floor,3,party,target,"door (5,15)",0,set,0,0,1,1,3,5,15,0
+1,3,4,2,wall,wall,4,click w/ specific object removed,target,"door (4,5)",186,set,1,0,1,1,12,4,5,0
+1,3,15,0,corridor,floor,3,party,target,"door (5,15)",0,clear,0,0,1,1,3,5,15,0
+1,4,10,2,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,10,,,
+1,4,10,2,wall,wall,1,ornament click,target,"door (5,9)",0,toggle,0,0,1,1,11,5,9,1
+1,5,4,2,wall,wall,4,click w/ specific object removed,target,"door (6,5)",184,set,1,0,1,1,12,6,5,0
+1,5,12,2,wall,wall,4,click w/ specific object removed,target,"door (6,13)",178,set,1,0,1,1,12,6,13,0
+1,5,29,1,wall,wall,13,"single object storage, rotate sensors",local,rotate sensors: clear,4,set,0,0,0,1,8,,,
+1,5,29,1,wall,wall,0,disabled,none,,0,set,0,0,0,1,9,,,
+1,6,4,0,wall,wall,0,disabled,none,,0,set,0,0,0,1,6,,,
+1,6,4,0,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,1,0,1,1,7,,,
+1,6,8,0,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,10,,,
+1,6,8,0,wall,wall,1,ornament click,target,"pit (7,8)",0,toggle,0,0,1,1,11,7,8,1
+1,6,30,0,wall,wall,0,disabled,none,,0,set,0,0,0,1,3,,,
+1,10,1,0,wall,wall,4,click w/ specific object removed,target,"door (11,0)",184,set,1,0,1,1,12,11,0,0
+1,12,13,3,wall,wall,4,click w/ specific object removed,target,"door (11,12)",188,set,1,0,1,1,12,11,12,0
+1,13,19,1,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,10,,,
+1,13,19,1,wall,wall,1,ornament click,target,"wall (17,20) cell 0",0,toggle,0,0,1,1,11,17,20,0
+1,14,14,0,corridor,floor,1,theron/party/creature/object,target,"pit (13,15)",0,clear,0,0,1,1,0,13,15,0
+1,15,0,0,corridor,floor,3,party,target,"door (18,1)",0,toggle,0,0,1,1,3,18,1,0
+1,15,1,0,corridor,floor,3,party,target,"door (18,1)",0,toggle,0,0,1,1,3,18,1,0
+1,15,2,0,corridor,floor,3,party,target,"door (18,1)",0,toggle,0,0,1,1,3,18,1,0
+1,15,8,3,wall,wall,0,disabled,none,,0,set,0,0,0,1,8,,,
+1,15,8,3,wall,wall,13,"single object storage, rotate sensors",local,rotate sensors: clear,4,set,0,0,0,1,9,,,
+1,15,13,1,wall,wall,0,disabled,none,,0,set,0,0,0,1,8,,,
+1,15,13,1,wall,wall,13,"single object storage, rotate sensors",local,rotate sensors: clear,4,set,0,0,0,1,9,,,
+1,15,28,1,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,10,,,
+1,15,28,1,wall,wall,1,ornament click,target,"fake wall (14,29)",0,toggle,0,0,1,1,11,14,29,3
+1,15,28,3,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,10,,,
+1,15,28,3,wall,wall,1,ornament click,target,"door (16,27)",0,toggle,0,0,1,1,11,16,27,1
+1,16,0,0,corridor,floor,3,party,target,"door (19,1)",0,toggle,0,0,1,1,3,19,1,0
+1,16,1,0,corridor,floor,3,party,target,"door (18,1)",0,toggle,0,0,1,1,3,18,1,0
+1,16,2,0,corridor,floor,3,party,target,"door (19,1)",0,toggle,0,0,1,1,3,19,1,0
+1,17,0,0,corridor,floor,3,party,target,"door (19,1)",0,toggle,0,0,1,1,3,19,1,0
+1,17,1,0,corridor,floor,3,party,target,"door (19,1)",0,toggle,0,0,1,1,3,19,1,0
+1,17,2,0,corridor,floor,3,party,target,"door (19,1)",0,toggle,0,0,1,1,3,19,1,0
+1,17,20,2,wall,wall,5,and/or gate,target,"door (18,20)",48,hold,0,0,0,0,0,18,20,0
+1,18,25,2,wall,wall,4,click w/ specific object removed,target,"door (17,26)",125,set,0,0,1,1,3,17,26,0
+1,19,17,0,corridor,floor,3,party,target,"door (18,18)",0,clear,0,0,1,1,3,18,18,1
+1,20,18,0,wall,wall,1,ornament click,local,rotate sensors: clear,0,toggle,0,0,0,1,4,,,
+1,20,18,0,wall,wall,1,ornament click,target,"door (18,18)",0,toggle,0,0,1,1,5,18,18,1
+1,21,22,0,wall,wall,4,click w/ specific object removed,target,"door (22,21)",184,set,0,0,1,1,12,22,21,0
+1,23,5,3,wall,wall,4,click w/ specific object removed,target,"door (22,4)",184,set,0,0,1,1,12,22,4,0
+1,23,8,0,corridor,floor,1,theron/party/creature/object,target,"wall (21,8) cell 1",0,hold,0,0,1,0,3,21,8,1
+1,23,19,3,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,10,,,
+1,23,19,3,wall,wall,1,ornament click,target,"wall (17,20) cell 1",0,toggle,0,0,1,1,11,17,20,1
+1,24,11,0,wall,wall,4,click w/ specific object removed,target,"door (25,11)",177,set,0,0,1,1,12,25,11,0
+1,25,1,0,corridor,floor,1,theron/party/creature/object,target,"door (27,0)",0,hold,0,0,1,0,3,27,0,0
+1,25,3,0,corridor,floor,1,theron/party/creature/object,target,"pit (24,5)",0,hold,0,1,1,1,3,24,5,0
+1,27,27,0,corridor,floor,3,party,target,"door (29,27)",0,clear,0,0,0,1,0,29,27,0
+1,28,5,0,wall,wall,4,click w/ specific object removed,target,"door (27,4)",184,set,1,0,1,1,12,27,4,0
+1,30,8,0,wall,wall,4,click w/ specific object removed,target,"door (31,8)",176,set,0,0,1,1,12,31,8,0
+1,30,26,0,wall,wall,0,disabled,none,,0,set,0,0,0,1,8,,,
+1,30,26,0,wall,wall,13,"single object storage, rotate sensors",local,rotate sensors: clear,4,set,0,0,0,1,9,,,
+2,0,5,2,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,1,0,0,1,14,,,
+2,0,5,2,wall,wall,1,ornament click,target,"fake wall (0,9)",0,set,0,0,1,1,12,0,9,0
+2,0,12,2,wall,wall,4,click w/ specific object removed,target,"fake wall (1,13)",125,toggle,0,0,1,1,6,1,13,0
+2,1,14,0,wall,wall,1,ornament click,target,"fake wall (2,15)",0,set,0,0,1,0,4,2,15,0
+2,1,25,0,wall,wall,1,ornament click,target,"teleporter (0,26)",0,clear,0,0,1,6,11,0,26,0
+2,1,25,0,wall,wall,1,ornament click,target,"teleporter (0,26)",0,set,0,0,1,1,11,0,26,0
+2,3,25,0,wall,wall,1,ornament click,target,"teleporter (2,26)",0,clear,0,0,1,6,11,2,26,0
+2,3,25,0,wall,wall,1,ornament click,target,"teleporter (2,26)",0,set,0,0,1,1,11,2,26,0
+2,4,16,0,corridor,floor,1,theron/party/creature/object,target,"pit (6,16)",0,clear,0,0,1,1,1,6,16,0
+2,4,27,0,wall,wall,5,and/or gate,target,"teleporter (4,28)",0,toggle,0,0,0,1,0,4,28,0
+2,4,27,0,wall,wall,5,and/or gate,target,"wall (4,27) cell 0",0,clear,0,0,0,4,0,4,27,0
+2,5,17,3,wall,wall,1,ornament click,target,"door (5,18)",0,hold,0,0,1,0,7,5,18,0
+2,5,25,0,wall,wall,1,ornament click,target,"teleporter (4,26)",0,clear,0,0,1,6,11,4,26,0
+2,5,25,0,wall,wall,1,ornament click,target,"teleporter (4,26)",0,set,0,0,1,1,11,4,26,0
+2,6,23,2,wall,wall,3,click with specific object,target,"fake wall (7,23)",134,set,0,0,1,1,10,7,23,0
+2,7,19,3,wall,wall,4,click w/ specific object removed,target,"door (6,20)",126,set,1,0,1,1,6,6,20,0
+2,7,25,0,wall,wall,1,ornament click,target,"teleporter (6,26)",0,clear,0,0,1,6,11,6,26,0
+2,7,25,0,wall,wall,1,ornament click,target,"teleporter (6,26)",0,set,0,0,1,1,11,6,26,0
+2,8,14,1,wall,wall,4,click w/ specific object removed,target,"wall (10,13) cell 3",127,clear,0,0,1,1,6,10,13,3
+2,9,25,0,wall,wall,1,ornament click,target,"teleporter (8,26)",0,clear,0,0,1,6,11,8,26,0
+2,9,25,0,wall,wall,1,ornament click,target,"teleporter (8,26)",0,set,0,0,1,1,11,8,26,0
+2,9,29,2,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,1,1,14,,,
+2,9,29,2,wall,wall,1,ornament click,target,"fake wall (10,29)",0,toggle,0,0,0,2,12,10,29,1
+2,10,13,3,wall,wall,6,countdown,target,"door (9,13)",2,set,0,0,1,1,0,9,13,3
+2,10,28,0,corridor,floor,3,party,target,"wall (4,27) cell 0",0,clear,1,0,0,1,0,4,27,0
+2,11,25,0,wall,wall,1,ornament click,target,"teleporter (10,26)",0,clear,0,0,1,6,11,10,26,0
+2,11,25,0,wall,wall,1,ornament click,target,"teleporter (10,26)",0,set,0,0,1,1,11,10,26,0
+2,13,25,0,wall,wall,1,ornament click,target,"teleporter (12,26)",0,clear,0,0,1,6,11,12,26,0
+2,13,25,0,wall,wall,1,ornament click,target,"teleporter (12,26)",0,set,0,0,1,1,11,12,26,0
+2,14,1,3,wall,wall,1,ornament click,local,rotate sensors: clear,0,toggle,0,0,0,1,3,,,
+2,14,1,3,wall,wall,1,ornament click,target,"pit (15,3)",0,toggle,0,0,1,1,11,15,3,0
+2,14,6,0,corridor,floor,1,theron/party/creature/object,target,"fake wall (11,7)",0,set,0,0,1,1,1,11,7,0
+2,15,7,2,wall,wall,1,ornament click,target,"fake wall (11,7)",0,clear,0,0,1,12,11,11,7,2
+2,15,7,2,wall,wall,1,ornament click,target,"fake wall (11,7)",0,set,0,0,1,1,11,11,7,2
+2,17,3,3,wall,wall,1,ornament click,target,"pit (15,3)",0,set,0,0,1,7,11,15,3,2
+2,17,3,3,wall,wall,1,ornament click,target,"pit (15,3)",0,clear,0,0,1,0,11,15,3,2
+2,17,4,0,corridor,floor,1,theron/party/creature/object,target,"pit (16,5)",0,clear,0,0,1,1,1,16,5,0
+2,17,6,3,wall,wall,1,ornament click,target,"teleporter (16,4)",0,clear,0,0,1,10,11,16,4,2
+2,17,6,3,wall,wall,1,ornament click,target,"teleporter (16,4)",0,set,0,0,1,1,11,16,4,2
+2,20,14,0,teleporter,floor,1,theron/party/creature/object,target,"pit (20,13)",0,hold,0,1,1,1,1,20,13,0
+2,20,17,0,corridor,floor,3,party,target,"corridor (24,28)",0,set,0,0,0,1,0,24,28,0
+2,21,11,2,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,1,0,1,1,3,,,
+2,21,11,2,wall,wall,1,ornament click,target,"teleporter (20,14)",0,set,0,0,1,1,3,20,14,2
+2,21,11,2,wall,wall,1,ornament click,target,"teleporter (20,14)",0,clear,0,0,1,3,3,20,14,2
+2,21,11,2,wall,wall,1,ornament click,target,"door (22,12)",0,set,0,0,1,3,11,22,12,2
+2,21,15,0,wall,wall,4,click w/ specific object removed,target,"door (22,14)",129,set,0,0,1,3,9,22,14,2
+2,21,29,2,wall,wall,4,click w/ specific object removed,target,"door (22,30)",184,set,1,0,1,1,5,22,30,0
+2,23,29,2,wall,wall,4,click w/ specific object removed,target,"door (24,30)",184,set,1,0,1,1,5,24,30,0
+2,24,28,0,corridor,floor,6,group generator,generator,"health x0, 141 ticks",16,set,0,0,0,10,0,,,
+2,25,29,2,wall,wall,4,click w/ specific object removed,target,"door (26,30)",184,set,1,0,1,1,5,26,30,0
+2,26,2,1,wall,wall,1,ornament click,local,rotate sensors: clear,0,toggle,0,0,0,1,14,,,
+2,26,2,1,wall,wall,1,ornament click,target,"fake wall (27,1)",0,set,0,0,1,1,12,27,1,1
+2,27,27,2,wall,wall,0,disabled,none,,0,set,0,0,0,1,7,,,
+2,28,25,0,wall,wall,4,click w/ specific object removed,target,"door (27,25)",184,set,1,0,1,1,5,27,25,0
+2,28,26,3,wall,wall,1,ornament click,target,"fake wall (29,25)",0,set,1,0,1,1,4,29,25,0
+2,28,29,1,wall,wall,13,"single object storage, rotate sensors",local,rotate sensors: clear,4,set,0,0,0,1,13,,,
+2,28,29,1,wall,wall,0,disabled,none,,0,set,0,0,0,1,8,,,
+2,28,30,3,wall,wall,0,disabled,none,,0,set,0,0,0,1,2,,,
+2,30,26,1,wall,wall,4,click w/ specific object removed,target,"door (31,25)",184,set,1,0,1,1,5,31,25,0
+2,31,29,3,wall,wall,13,"single object storage, rotate sensors",local,rotate sensors: clear,4,set,0,0,0,1,13,,,
+2,31,29,3,wall,wall,0,disabled,none,,0,set,0,0,0,1,8,,,
+2,31,30,3,wall,wall,0,disabled,none,,0,set,0,0,0,1,7,,,
+3,0,11,0,corridor,floor,3,party,target,"door (1,13)",0,clear,0,0,0,12,0,1,13,0
+3,0,17,0,corridor,floor,6,group generator,generator,"health x0, 131 ticks",6,set,0,0,0,12,0,,,
+3,2,12,0,corridor,floor,3,party,target,"corridor (0,17)",0,set,0,0,0,1,0,0,17,0
+3,2,20,0,corridor,floor,3,party,target,"corridor (4,15)",0,set,0,0,0,1,0,4,15,0
+3,2,27,0,corridor,floor,3,party,target,"corridor (4,23)",0,set,0,0,0,1,0,4,23,0
+3,4,14,0,corridor,floor,3,party,target,"door (1,13)",0,clear,0,0,0,5,0,1,13,0
+3,4,15,0,corridor,floor,6,group generator,generator,"health x0, 155 ticks",15,set,0,0,0,2,0,,,
+3,4,23,0,corridor,floor,6,group generator,generator,"health x0, 145 ticks",15,set,0,0,0,2,0,,,
+3,6,11,2,wall,wall,2,click with any object,target,"fake wall (5,12)",0,set,0,1,1,1,11,5,12,0
+3,7,5,0,corridor,floor,2,theron/party/creature,target,"fake wall (6,5)",0,set,1,1,0,1,0,6,5,0
+3,7,5,0,corridor,floor,2,theron/party/creature,target,"wall (6,4) cell 0",0,set,0,1,1,1,5,6,4,0
+3,7,5,0,corridor,floor,2,theron/party/creature,target,"door (6,7)",0,set,0,1,1,1,5,6,7,0
+3,7,5,0,corridor,floor,2,theron/party/creature,target,"teleporter (6,1)",0,set,0,1,1,1,5,6,1,0
+3,7,5,0,corridor,floor,2,theron/party/creature,target,"teleporter (5,1)",0,set,0,1,1,1,5,5,1,0
+3,7,5,0,corridor,floor,2,theron/party/creature,target,"teleporter (3,1)",0,set,0,1,1,1,5,3,1,0
+3,7,5,0,corridor,floor,2,theron/party/creature,target,"teleporter (2,1)",0,set,0,1,1,1,5,2,1,0
+3,7,16,0,corridor,floor,3,party,target,"corridor (7,23)",0,set,0,0,0,1,0,7,23,0
+3,7,16,0,corridor,floor,3,party,target,"corridor (8,14)",0,set,0,0,0,1,0,8,14,0
+3,7,23,0,corridor,floor,6,group generator,generator,"health x0, 163 ticks",7,set,0,0,0,1,0,,,
+3,8,14,0,corridor,floor,6,group generator,generator,"health x0, 163 ticks",6,set,0,0,0,2,0,,,
+3,10,17,0,corridor,floor,6,group generator,generator,"health x0, 163 ticks",15,set,0,0,0,2,0,,,
+3,10,30,0,wall,wall,13,"single object storage, rotate sensors",local,rotate sensors: set,184,set,1,0,1,1,4,,,
+3,12,5,0,corridor,floor,3,party,target,"corridor (15,6)",0,set,0,0,0,1,0,15,6,0
+3,12,11,0,corridor,floor,3,party,target,"corridor (10,17)",0,set,0,0,0,1,0,10,17,0
+3,13,29,2,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,8,,,
+3,13,29,2,wall,wall,1,ornament click,target,"door (14,30)",0,toggle,0,0,1,1,9,14,30,0
+3,15,6,0,corridor,floor,6,group generator,generator,"health x0, 163 ticks",15,set,0,0,0,2,0,,,
+3,17,30,0,teleporter,floor,3,party,target,"door (14,30)",0,hold,0,0,1,2,4,14,30,0
+3,17,31,0,wall,wall,1,ornament click,target,"teleporter (17,30)",0,clear,0,0,1,2,11,17,30,0
+3,17,31,0,wall,wall,1,ornament click,target,"teleporter (17,30)",0,set,0,0,1,0,11,17,30,0
+3,20,8,0,corridor,floor,3,party,target,"corridor (15,6)",0,set,0,0,0,1,0,15,6,0
+3,24,5,0,corridor,floor,6,group generator,generator,"health x0, 145 ticks",15,set,0,0,0,2,0,,,
+3,24,13,1,wall,wall,4,click w/ specific object removed,target,"teleporter (23,15)",127,set,1,0,1,1,7,23,15,2
+3,27,2,0,corridor,floor,3,party,target,"corridor (24,5)",0,set,0,0,0,1,0,24,5,0
+3,28,8,0,wall,wall,3,click with specific object,target,"wall (15,17) cell 3",184,set,1,0,0,1,10,15,17,3
+3,28,8,0,wall,wall,3,click with specific object,target,"teleporter (15,18)",184,set,1,0,0,1,10,15,18,0
+3,28,8,0,wall,wall,4,click w/ specific object removed,target,"teleporter (30,7)",184,set,1,0,1,1,10,30,7,0
+4,0,17,0,corridor,floor,6,group generator,generator,"health x0, 131 ticks",1,set,0,0,0,12,0,,,
+4,5,9,0,corridor,floor,3,party,target,"corridor (0,17)",0,set,0,0,0,1,0,0,17,0
+4,7,6,0,wall,wall,2,click with any object,target,"fake wall (4,9)",0,set,0,1,1,1,12,4,9,0
+4,8,22,2,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,1,0,1,8,,,
+4,8,22,2,wall,wall,1,ornament click,target,"pit (8,25)",0,toggle,0,1,1,1,9,8,25,0
+4,8,27,0,corridor,floor,3,party,target,"pit (8,25)",0,toggle,0,0,1,1,4,8,25,0
+4,12,5,0,corridor,floor,6,group generator,generator,"health x0, 136 ticks",13,set,0,0,0,1,0,,,
+4,13,5,0,pit,floor,3,party,target,"pit (14,5)",0,clear,0,0,0,1,0,14,5,0
+4,13,8,0,pit,floor,3,party,target,"pit (13,9)",0,clear,0,0,0,1,0,13,9,0
+4,13,8,0,pit,floor,3,party,target,"pit (14,8)",0,set,0,0,0,1,0,14,8,0
+4,13,8,0,pit,floor,3,party,target,"pit (13,6)",0,toggle,0,0,0,1,0,13,6,0
+4,13,9,0,pit,floor,3,party,target,"pit (13,7)",0,toggle,0,0,0,1,0,13,7,0
+4,13,17,0,wall,wall,0,disabled,none,,0,set,0,0,0,1,10,,,
+4,13,17,0,wall,wall,13,"single object storage, rotate sensors",local,rotate sensors: clear,4,set,0,0,0,1,11,,,
+4,13,29,1,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,1,0,0,1,6,,,
+4,13,29,1,wall,wall,1,ornament click,target,"door (13,28)",0,set,1,0,1,1,7,13,28,0
+4,14,1,0,corridor,floor,3,party,target,"fake wall (22,11)",0,set,1,0,0,1,0,22,11,0
+4,14,5,0,pit,floor,3,party,target,"pit (15,5)",0,clear,0,0,0,1,0,15,5,0
+4,14,6,0,pit,floor,3,party,target,"pit (13,6)",0,set,0,0,0,1,0,13,6,0
+4,14,6,0,pit,floor,3,party,target,"pit (14,5)",0,set,0,0,0,1,0,14,5,0
+4,14,7,0,pit,floor,3,party,target,"pit (13,7)",0,set,0,0,0,1,0,13,7,0
+4,14,9,0,pit,floor,3,party,target,"pit (13,9)",0,toggle,0,0,0,1,0,13,9,0
+4,14,9,0,pit,floor,3,party,target,"pit (14,8)",0,toggle,0,0,0,1,0,14,8,0
+4,15,5,0,pit,floor,3,party,target,"pit (13,5)",0,toggle,0,0,0,1,0,13,5,0
+4,15,5,0,pit,floor,3,party,target,"pit (14,5)",0,set,0,0,0,1,0,14,5,0
+4,15,6,0,pit,floor,3,party,target,"pit (14,6)",0,set,0,0,0,1,0,14,6,0
+4,15,6,0,pit,floor,3,party,target,"pit (15,5)",0,set,0,0,0,1,0,15,5,0
+4,15,7,0,pit,floor,3,party,target,"corridor (12,5)",0,set,0,0,0,1,0,12,5,0
+4,15,7,0,pit,floor,3,party,target,"pit (15,8)",0,clear,0,0,0,1,0,15,8,0
+4,15,7,0,pit,floor,3,party,target,"pit (14,7)",0,set,0,0,0,1,0,14,7,0
+4,15,7,0,pit,floor,3,party,target,"pit (16,7)",0,set,0,0,0,1,0,16,7,0
+4,15,7,0,pit,floor,3,party,target,"pit (15,6)",0,set,0,0,0,1,0,15,6,0
+4,15,8,0,pit,floor,3,party,target,"pit (15,9)",0,clear,0,0,0,1,0,15,9,0
+4,15,9,0,pit,floor,3,party,target,"pit (16,9)",0,toggle,0,0,0,1,0,16,9,0
+4,15,9,0,pit,floor,3,party,target,"pit (14,9)",0,toggle,0,0,0,1,0,14,9,0
+4,15,10,0,corridor,floor,3,party,target,"pit (14,9)",0,set,0,0,0,1,0,14,9,0
+4,15,10,0,corridor,floor,3,party,target,"pit (16,9)",0,set,0,0,0,1,0,16,9,0
+4,15,10,0,corridor,floor,3,party,target,"pit (15,8)",0,set,0,0,0,1,0,15,8,0
+4,15,10,0,corridor,floor,3,party,target,"pit (15,9)",0,clear,0,0,0,1,0,15,9,0
+4,15,12,0,corridor,floor,3,party,target,"pit (13,5)",0,set,0,0,0,1,0,13,5,0
+4,16,5,0,pit,floor,3,party,target,"pit (17,5)",0,set,0,0,0,1,0,17,5,0
+4,16,6,0,pit,floor,3,party,target,"pit (15,6)",0,clear,0,0,0,1,0,15,6,0
+4,16,6,0,pit,floor,3,party,target,"pit (16,7)",0,set,0,0,0,1,0,16,7,0
+4,16,6,0,pit,floor,3,party,target,"pit (17,6)",0,set,0,0,0,1,0,17,6,0
+4,16,8,0,pit,floor,3,party,target,"pit (16,7)",0,clear,0,0,0,1,0,16,7,0
+4,16,8,0,pit,floor,3,party,target,"pit (17,7)",0,toggle,0,0,0,1,0,17,7,0
+4,16,8,0,pit,floor,3,party,target,"pit (16,9)",0,toggle,0,0,0,1,0,16,9,0
+4,16,9,0,pit,floor,3,party,target,"pit (17,9)",0,clear,0,0,0,1,0,17,9,0
+4,16,9,0,pit,floor,3,party,target,"pit (16,8)",0,toggle,0,0,0,1,0,16,8,0
+4,16,9,0,pit,floor,3,party,target,"pit (15,9)",0,toggle,0,0,0,1,0,15,9,0
+4,17,5,0,pit,floor,3,party,target,"pit (15,5)",0,clear,0,0,0,1,0,15,5,0
+4,17,6,0,pit,floor,3,party,target,"pit (17,7)",0,set,0,0,0,1,0,17,7,0
+4,17,7,0,pit,floor,3,party,target,"pit (17,6)",0,clear,0,0,0,1,0,17,6,0
+4,17,7,0,pit,floor,3,party,target,"pit (17,5)",0,toggle,0,0,0,1,0,17,5,0
+4,17,8,0,pit,floor,3,party,target,"pit (17,9)",0,set,0,0,0,1,0,17,9,0
+4,17,8,0,pit,floor,3,party,target,"pit (17,7)",0,toggle,0,0,0,1,0,17,7,0
+4,17,9,0,pit,floor,3,party,target,"pit (16,8)",0,toggle,0,0,0,1,0,16,8,0
+4,17,9,0,pit,floor,3,party,target,"pit (17,8)",0,toggle,0,0,0,1,0,17,8,0
+4,20,20,1,wall,wall,1,ornament click,target,"teleporter (24,14)",0,clear,0,0,1,1,12,24,14,0
+4,20,26,1,wall,wall,1,ornament click,target,"fake wall (21,27)",0,toggle,0,0,1,1,12,21,27,0
+4,20,26,1,wall,wall,1,ornament click,target,"fake wall (25,25)",0,toggle,0,0,1,1,12,25,25,0
+4,20,27,1,wall,wall,1,ornament click,target,"fake wall (25,25)",0,clear,0,0,1,1,12,25,25,0
+4,21,29,1,wall,wall,1,ornament click,target,"fake wall (21,26)",0,toggle,0,0,1,1,12,21,26,0
+4,21,29,1,wall,wall,1,ornament click,target,"fake wall (23,29)",0,toggle,0,0,1,1,12,23,29,0
+4,22,6,3,wall,wall,0,disabled,none,,0,set,0,0,0,1,10,,,
+4,22,6,3,wall,wall,13,"single object storage, rotate sensors",local,rotate sensors: clear,4,set,0,0,0,1,11,,,
+4,24,29,3,wall,wall,1,ornament click,target,"fake wall (21,26)",0,clear,0,0,1,1,12,21,26,0
+4,26,25,3,wall,wall,1,ornament click,target,"fake wall (25,27)",0,toggle,0,0,1,1,12,25,27,0
+5,0,19,0,corridor,floor,6,group generator,generator,"health x0, 141 ticks",3,set,0,0,0,10,0,,,
+5,2,8,0,corridor,floor,3,party,target,"corridor (0,19)",0,set,0,0,0,1,0,0,19,0
+5,2,26,0,wall,wall,13,"single object storage, rotate sensors",local,rotate sensors: clear,4,set,0,0,0,1,10,,,
+5,2,26,0,wall,wall,0,disabled,none,,0,set,0,0,0,1,9,,,
+5,3,12,1,wall,wall,0,disabled,none,,0,set,0,0,0,1,9,,,
+5,3,12,1,wall,wall,13,"single object storage, rotate sensors",local,rotate sensors: clear,4,set,0,0,0,1,10,,,
+5,4,14,2,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,5,,,
+5,4,14,2,wall,wall,1,ornament click,target,"door (5,15)",0,toggle,0,0,1,1,11,5,15,1
+5,4,15,0,corridor,floor,3,party,target,"fake wall (5,22)",0,set,0,0,0,1,0,5,22,0
+5,6,4,2,wall,wall,1,ornament click,target,"fake wall (8,4)",0,set,0,0,1,1,13,8,4,0
+5,6,15,0,corridor,floor,3,party,target,"fake wall (5,18)",0,set,0,0,0,1,0,5,18,0
+5,7,11,1,wall,wall,4,click w/ specific object removed,target,"door (7,10)",176,set,1,0,1,1,12,7,10,0
+5,7,25,0,corridor,floor,2,theron/party/creature,target,"door (8,25)",0,clear,0,0,1,4,3,8,25,0
+5,7,27,0,corridor,floor,3,party,target,"corridor (11,27)",0,set,0,0,0,1,0,11,27,0
+5,7,27,0,corridor,floor,3,party,target,"corridor (10,28)",0,set,0,0,0,1,0,10,28,0
+5,7,28,0,corridor,floor,6,group generator,generator,"health x0, 130 ticks",12,set,0,0,0,10,0,,,
+5,8,15,3,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,5,,,
+5,8,15,3,wall,wall,1,ornament click,target,"door (5,15)",0,toggle,0,0,1,1,11,5,15,0
+5,8,29,3,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,6,,,
+5,8,29,3,wall,wall,1,ornament click,target,"door (8,25)",0,toggle,0,0,1,1,7,8,25,0
+5,9,17,2,wall,wall,2,click with any object,target,"wall (13,23) cell 0",134,hold,0,1,1,1,14,13,23,0
+5,9,23,0,wall,wall,2,click with any object,target,"wall (13,23) cell 3",129,hold,0,1,1,1,14,13,23,3
+5,9,25,0,corridor,floor,2,theron/party/creature,target,"door (8,25)",0,clear,0,0,1,4,3,8,25,0
+5,10,2,3,wall,wall,13,"single object storage, rotate sensors",local,rotate sensors: clear,4,set,0,0,0,1,9,,,
+5,10,2,3,wall,wall,0,disabled,none,,0,set,0,0,0,1,10,,,
+5,10,10,0,corridor,floor,1,theron/party/creature/object,target,"door (10,9)",0,set,1,0,1,1,1,10,9,0
+5,10,15,2,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,5,,,
+5,10,15,2,wall,wall,1,ornament click,target,"fake wall (10,17)",0,toggle,0,0,1,1,11,10,17,0
+5,10,28,0,corridor,floor,6,group generator,generator,"health x0, 144 ticks",17,set,0,0,0,1,0,,,
+5,11,4,0,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,1,0,0,1,5,,,
+5,11,4,0,wall,wall,1,ornament click,target,"fake wall (12,3)",0,set,0,0,1,1,11,12,3,0
+5,11,10,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (11,10)",0,hold,0,0,1,1,0,11,10,0
+5,11,27,0,corridor,floor,6,group generator,generator,"health x0, 134 ticks",12,set,0,0,0,1,0,,,
+5,11,28,0,corridor,floor,3,party,target,"corridor (7,28)",0,set,0,0,0,1,0,7,28,0
+5,12,10,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (12,10)",0,hold,0,0,1,1,0,12,10,0
+5,12,17,2,wall,wall,2,click with any object,target,"wall (13,23) cell 1",127,hold,0,1,1,1,14,13,23,1
+5,12,23,0,wall,wall,2,click with any object,target,"wall (13,23) cell 2",49,hold,0,1,1,1,14,13,23,2
+5,12,27,1,wall,wall,1,ornament click,target,"teleporter (14,27)",0,toggle,0,0,1,1,6,14,27,1
+5,12,27,1,wall,wall,1,ornament click,local,rotate sensors: clear,0,toggle,0,0,0,1,7,,,
+5,12,28,3,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,5,,,
+5,12,28,3,wall,wall,1,ornament click,target,"door (8,25)",0,toggle,0,0,1,1,11,8,25,0
+5,13,10,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (13,10)",0,hold,0,0,1,1,0,13,10,0
+5,13,19,3,wall,wall,0,disabled,none,,0,set,0,0,0,1,14,,,
+5,13,19,3,wall,wall,5,and/or gate,local,rotate sensors: clear,0,set,0,0,0,1,0,,,
+5,13,23,3,wall,wall,6,countdown,target,"wall (13,19) cell 3",4,clear,0,0,0,1,0,13,19,3
+5,13,23,3,wall,wall,6,countdown,target,"door (13,20)",3,set,0,0,0,1,0,13,20,0
+5,14,10,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (14,10)",0,hold,0,0,1,1,0,14,10,0
+5,14,26,0,corridor,floor,3,party,target,"door (13,28)",0,clear,0,0,1,1,1,13,28,0
+5,14,28,1,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,1,0,0,1,5,,,
+5,14,28,1,wall,wall,1,ornament click,target,"pit (15,27)",0,clear,0,0,1,1,11,15,27,1
+5,15,10,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (15,10)",0,hold,0,0,1,1,0,15,10,0
+5,15,26,0,corridor,floor,3,party,target,"door (13,28)",0,set,0,0,1,1,1,13,28,0
+5,15,26,0,corridor,floor,3,party,target,"pit (15,27)",0,set,0,0,0,1,1,15,27,0
+5,15,28,0,corridor,floor,1,theron/party/creature/object,target,"door (13,28)",0,set,0,0,1,1,1,13,28,0
+5,16,10,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (16,10)",0,hold,0,0,1,1,0,16,10,0
+5,16,14,3,wall,wall,4,click w/ specific object removed,target,"door (16,13)",176,set,1,0,1,1,12,16,13,0
+5,17,10,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (17,10)",0,hold,0,0,1,1,0,17,10,0
+5,17,19,0,wall,wall,4,click w/ specific object removed,target,"fake wall (20,16)",127,set,1,0,1,1,3,20,16,0
+5,17,24,1,wall,wall,1,ornament click,target,"wall (21,24) cell 3",0,toggle,0,0,1,1,13,21,24,3
+5,18,8,0,corridor,floor,3,party,target,"door (24,8)",0,set,1,0,1,1,1,24,8,0
+5,18,14,3,wall,wall,4,click w/ specific object removed,target,"door (18,13)",176,set,1,0,1,1,12,18,13,0
+5,18,20,1,wall,wall,1,ornament click,target,"wall (21,24) cell 0",0,toggle,0,0,1,1,13,21,24,0
+5,19,4,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (19,4)",0,hold,0,0,0,3,0,19,4,0
+5,19,4,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (21,4)",0,hold,0,0,0,3,1,21,4,0
+5,19,4,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (21,6)",0,hold,0,0,0,3,1,21,6,0
+5,19,5,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (19,5)",0,hold,0,0,0,3,0,19,5,0
+5,20,9,0,wall,wall,3,click with specific object,target,"teleporter (18,5)",178,clear,1,0,1,1,12,18,5,0
+5,20,9,0,wall,wall,4,click w/ specific object removed,target,"door (19,8)",178,set,1,0,1,1,12,19,8,0
+5,20,22,2,wall,wall,1,ornament click,target,"wall (21,24) cell 1",0,toggle,0,0,1,1,13,21,24,1
+5,20,24,0,wall,wall,1,ornament click,target,"wall (21,24) cell 2",0,toggle,0,0,1,1,13,21,24,2
+5,21,24,3,wall,wall,5,and/or gate,target,"fake wall (20,21)",3,set,0,0,0,1,0,20,21,0
+5,22,8,0,corridor,floor,3,party,target,"teleporter (19,6)",0,set,1,0,1,1,1,19,6,0
+5,22,8,0,corridor,floor,3,party,target,"door (24,8)",0,clear,1,0,1,0,1,24,8,0
+5,22,11,2,wall,wall,4,click w/ specific object removed,target,"door (23,12)",176,set,1,0,1,1,12,23,12,2
+5,22,22,2,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,1,0,0,1,5,,,
+5,22,22,2,wall,wall,1,ornament click,target,"fake wall (23,23)",0,set,0,0,1,1,11,23,23,0
+5,24,11,1,wall,wall,4,click w/ specific object removed,target,"door (24,10)",176,set,1,0,1,1,12,24,10,0
+5,24,15,0,corridor,floor,3,party,target,"corridor (29,17)",0,set,0,0,0,1,0,29,17,0
+5,24,20,0,corridor,floor,2,theron/party/creature,target,"fake wall (23,23)",0,hold,0,0,1,1,2,23,23,0
+5,24,27,1,wall,wall,0,disabled,none,,0,set,0,0,1,1,8,,,
+5,25,3,0,wall,wall,1,ornament click,target,"fake wall (25,1)",0,set,1,0,1,1,13,25,1,0
+5,25,14,0,corridor,floor,3,party,target,"corridor (25,18)",0,set,0,0,0,1,0,25,18,0
+5,25,18,0,corridor,floor,6,group generator,generator,"health x0, 145 ticks",12,set,0,0,1,4,0,,,
+5,25,27,0,corridor,floor,3,party,target,"corridor (0,19)",0,set,0,0,0,1,0,0,19,0
+5,26,11,3,wall,wall,1,ornament click,target,"fake wall (26,10)",0,set,1,0,1,1,2,26,10,3
+5,28,15,2,wall,wall,1,ornament click,target,"fake wall (29,27)",0,set,1,0,1,1,13,29,27,0
+5,29,17,0,corridor,floor,6,group generator,generator,"health x0, 145 ticks",3,set,0,0,0,2,0,,,
+5,30,27,3,wall,wall,1,ornament click,target,"fake wall (29,16)",0,set,1,0,1,1,13,29,16,0
+6,1,10,3,wall,wall,1,ornament click,target,"fake wall (0,2)",0,set,1,0,1,1,7,0,2,0
+6,3,2,1,wall,wall,0,disabled,none,,0,set,0,0,1,1,8,,,
+6,3,4,2,wall,wall,4,click w/ specific object removed,target,"door (4,4)",189,set,0,0,1,1,5,4,4,0
+6,3,7,0,wall,wall,4,click w/ specific object removed,target,"door (2,7)",190,set,1,0,1,1,9,2,7,0
+6,4,19,0,wall,wall,0,disabled,none,,0,set,0,0,0,1,8,,,
+6,5,0,2,wall,wall,0,disabled,none,,0,set,0,0,1,1,8,,,
+6,6,2,3,wall,wall,0,disabled,none,,0,set,0,0,1,1,8,,,
+6,8,4,2,wall,wall,4,click w/ specific object removed,target,"door (7,4)",180,set,1,0,1,1,10,7,4,0
+6,9,4,0,wall,wall,0,disabled,none,,0,set,0,0,1,1,8,,,
+6,12,4,2,wall,wall,4,click w/ specific object removed,target,"door (11,4)",180,set,1,0,1,1,10,11,4,0
+6,13,4,0,wall,wall,0,disabled,none,,0,set,0,0,1,1,8,,,
+6,13,16,3,wall,wall,4,click w/ specific object removed,target,"door (13,15)",191,set,1,0,1,1,4,13,15,0
+6,14,16,0,wall,wall,2,click with any object,target,"door (13,15)",27,set,1,1,1,1,8,13,15,0
+6,14,16,0,wall,wall,2,click with any object,target,"door (15,15)",27,set,1,1,1,1,8,15,15,0
+6,14,16,0,wall,wall,2,click with any object,target,"fake wall (14,17)",27,set,1,1,1,6,8,14,17,0
+6,14,16,0,wall,wall,2,click with any object,target,"teleporter (16,17)",27,clear,1,1,1,6,8,16,17,0
+6,14,16,0,wall,wall,2,click with any object,target,"teleporter (12,17)",27,clear,1,1,1,6,8,12,17,0
+6,15,16,1,wall,wall,4,click w/ specific object removed,target,"door (15,15)",191,set,1,0,1,1,4,15,15,0
+6,16,4,2,wall,wall,4,click w/ specific object removed,target,"door (15,4)",180,set,1,0,1,1,10,15,4,0
+6,17,4,0,wall,wall,0,disabled,none,,0,set,0,0,1,1,8,,,
+6,19,0,2,wall,wall,1,ornament click,target,"fake wall (3,1)",0,set,1,0,1,1,7,3,1,0
+6,20,4,2,wall,wall,4,click w/ specific object removed,target,"door (19,4)",180,set,1,0,1,1,10,19,4,0
+6,21,4,0,wall,wall,0,disabled,none,,0,set,0,0,1,1,8,,,
+6,23,3,1,wall,wall,0,disabled,none,,0,set,0,0,0,0,8,,,
+6,25,20,1,wall,wall,0,disabled,none,,0,set,0,0,0,1,8,,,
+6,25,20,1,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,1,0,1,1,6,,,
+6,26,5,0,wall,wall,0,disabled,none,,0,set,0,0,0,1,8,,,
+6,27,5,0,wall,wall,1,ornament click,target,"fake wall (28,5)",0,toggle,0,0,1,1,6,28,5,0
+6,27,14,2,wall,wall,4,click w/ specific object removed,target,"door (26,14)",190,set,1,0,1,1,9,26,14,1
+6,27,19,2,wall,wall,4,click w/ specific object removed,target,"door (26,19)",190,set,1,0,1,1,9,26,19,1
+6,27,22,2,wall,wall,4,click w/ specific object removed,target,"door (26,22)",190,set,1,0,1,1,9,26,22,1
+6,28,8,0,wall,wall,0,disabled,none,,0,set,0,0,0,0,8,,,
+7,0,4,2,wall,wall,1,ornament click,target,"fake wall (1,6)",0,toggle,0,0,1,7,11,1,6,0
+7,1,11,1,wall,wall,4,click w/ specific object removed,target,"door (2,12)",178,set,1,0,1,1,7,2,12,0
+7,2,2,1,wall,wall,8,single launcher (explosion),launcher,"kinetic 25, step 0",0,set,0,0,0,1,9,,,
+7,2,10,0,corridor,floor,3,party,target,"corridor (2,19)",0,set,0,0,0,1,0,2,19,0
+7,2,19,0,corridor,floor,6,group generator,generator,"health x0, 217 ticks",12,set,0,0,0,12,0,,,
+7,2,26,0,corridor,floor,1,theron/party/creature/object,target,"wall (2,2) cell 1",0,set,0,0,0,1,5,2,2,1
+7,3,9,0,corridor,floor,6,group generator,generator,"health x0, 154 ticks",10,set,0,0,0,11,0,,,
+7,4,30,0,corridor,floor,3,party,target,"fake wall (5,29)",0,set,0,0,0,15,4,5,29,0
+7,6,21,3,wall,wall,3,click with specific object,target,"fake wall (6,20)",183,set,1,0,1,1,6,6,20,2
+7,6,21,3,wall,wall,4,click w/ specific object removed,target,"fake wall (10,18)",183,set,1,0,1,1,6,10,18,2
+7,8,1,2,wall,wall,1,ornament click,target,"fake wall (9,1)",0,set,1,0,1,1,11,9,1,0
+7,9,0,2,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,5,,,
+7,9,0,2,wall,wall,1,ornament click,target,"teleporter (9,2)",0,toggle,0,0,1,1,12,9,2,0
+7,9,22,3,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,5,,,
+7,9,22,3,wall,wall,1,ornament click,target,"fake wall (8,21)",0,toggle,0,0,1,1,12,8,21,0
+7,10,16,0,wall,wall,1,ornament click,target,"fake wall (6,15)",0,set,0,0,1,1,10,6,15,0
+7,10,24,2,wall,wall,1,ornament click,target,"fake wall (11,24)",0,set,1,0,1,1,10,11,24,0
+7,12,6,0,corridor,floor,6,group generator,generator,"health x0, 136 ticks",2,set,0,0,0,1,0,,,
+7,12,15,0,corridor,floor,3,party,target,"pit (10,15)",0,toggle,0,0,1,1,5,10,15,0
+7,13,14,0,corridor,floor,3,party,target,"pit (13,12)",0,toggle,0,0,1,1,4,13,12,0
+7,13,15,0,corridor,floor,6,group generator,generator,"health x0, 145 ticks",12,set,0,0,0,1,0,,,
+7,13,20,0,pit,floor,3,party,target,"corridor (13,15)",0,set,0,0,0,1,0,13,15,0
+7,14,19,0,corridor,floor,3,party,target,"corridor (17,8)",0,set,0,0,0,1,0,17,8,0
+7,14,20,0,corridor,floor,3,party,target,"corridor (12,6)",0,set,0,0,1,0,4,12,6,0
+7,14,20,0,corridor,floor,3,party,target,"corridor (3,9)",0,set,0,0,0,1,4,3,9,0
+7,14,20,0,corridor,floor,3,party,target,"pit (13,20)",0,toggle,0,0,1,0,4,13,20,0
+7,14,21,0,corridor,floor,3,party,target,"corridor (13,15)",0,set,0,0,0,1,0,13,15,0
+7,14,30,0,corridor,floor,3,party,target,"corridor (24,20)",0,set,0,0,0,1,0,24,20,0
+7,15,13,0,corridor,floor,3,party,target,"corridor (17,8)",0,set,0,0,0,1,0,17,8,0
+7,15,20,0,corridor,floor,3,party,target,"corridor (24,20)",0,set,0,0,0,1,0,24,20,0
+7,16,25,1,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,4,,,
+7,16,25,1,wall,wall,1,ornament click,target,"fake wall (15,24)",0,toggle,0,0,1,1,8,15,24,0
+7,17,8,0,corridor,floor,6,group generator,generator,"health x0, 163 ticks",8,set,0,0,0,10,0,,,
+7,17,15,0,corridor,floor,3,party,target,"pit (17,13)",0,toggle,0,0,1,1,4,17,13,0
+7,17,23,0,corridor,floor,3,party,target,"pit (18,24)",0,clear,0,0,0,1,4,18,24,0
+7,19,17,0,corridor,floor,3,party,target,"pit (21,17)",0,toggle,0,0,1,1,4,21,17,0
+7,20,17,0,corridor,floor,3,party,target,"corridor (24,20)",0,set,0,0,0,1,0,24,20,0
+7,22,27,0,wall,wall,1,ornament click,target,"fake wall (23,26)",0,set,1,0,1,1,11,23,26,0
+7,24,20,0,corridor,floor,6,group generator,generator,"health x0, 163 ticks",8,set,0,0,0,10,0,,,
+7,24,30,0,corridor,floor,3,party,target,"fake wall (5,29)",0,clear,0,0,0,1,4,5,29,0
+7,26,7,0,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,1,0,0,1,4,,,
+7,26,7,0,wall,wall,1,ornament click,target,"fake wall (29,7)",0,set,1,0,1,1,8,29,7,0
+7,28,18,3,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,4,,,
+7,28,18,3,wall,wall,1,ornament click,target,"fake wall (29,19)",0,toggle,0,0,1,1,8,29,19,0
+8,1,15,0,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,1,0,0,1,7,,,
+8,1,15,0,wall,wall,1,ornament click,target,"fake wall (1,12)",0,set,1,0,1,1,9,1,12,0
+8,1,28,3,wall,wall,0,disabled,none,,0,set,0,0,0,1,11,,,
+8,4,2,3,wall,wall,1,ornament click,target,"fake wall (2,1)",0,set,1,0,1,1,10,2,1,0
+8,8,13,0,corridor,floor,3,party,target,"corridor (9,27)",0,set,0,0,0,1,0,9,27,0
+8,9,7,0,pit,floor,4,object,target,"door (9,8)",131,set,1,0,1,1,0,9,8,0
+8,9,11,0,corridor,floor,1,theron/party/creature/object,target,"teleporter (28,0)",0,set,1,0,0,1,0,28,0,0
+8,9,27,0,corridor,floor,6,group generator,generator,"health x0, 150 ticks",4,set,0,0,0,1,0,,,
+8,10,8,0,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,5,,,
+8,10,8,0,wall,wall,1,ornament click,target,"door (9,8)",0,toggle,0,0,1,1,6,9,8,0
+8,10,8,2,wall,wall,1,ornament click,local,rotate sensors: clear,0,toggle,0,0,0,1,13,,,
+8,10,8,2,wall,wall,1,ornament click,target,"pit (9,7)",0,toggle,0,0,1,1,12,9,7,0
+8,11,16,2,wall,wall,0,disabled,none,,0,set,0,0,0,1,15,,,
+8,12,16,2,wall,wall,0,disabled,none,,0,set,0,0,0,1,11,,,
+8,15,25,3,wall,wall,4,click w/ specific object removed,target,"fake wall (15,26)",183,set,1,0,1,1,8,15,26,0
+8,18,3,0,corridor,floor,1,theron/party/creature/object,target,"wall (22,3) cell 3",0,set,0,0,1,1,3,22,3,3
+8,18,4,0,corridor,floor,1,theron/party/creature/object,target,"wall (22,4) cell 3",0,set,0,0,1,1,3,22,4,3
+8,19,3,0,corridor,floor,1,theron/party/creature/object,target,"wall (22,3) cell 3",0,set,0,0,1,1,3,22,3,3
+8,19,4,0,corridor,floor,1,theron/party/creature/object,target,"wall (22,4) cell 3",0,set,0,0,1,1,3,22,4,3
+8,20,3,0,corridor,floor,1,theron/party/creature/object,target,"wall (22,3) cell 3",0,set,0,0,1,1,3,22,3,3
+8,20,4,0,corridor,floor,1,theron/party/creature/object,target,"wall (22,4) cell 3",0,set,0,0,1,1,3,22,4,3
+8,22,3,3,wall,wall,8,single launcher (explosion),launcher,"kinetic 30, step 0",0,set,0,0,1,1,14,,,
+8,22,4,3,wall,wall,8,single launcher (explosion),launcher,"kinetic 30, step 0",0,set,0,0,1,1,14,,,
+8,23,0,0,corridor,floor,6,group generator,generator,"health x0, 127 ticks",4,set,0,0,0,10,0,,,
+8,23,16,0,wall,wall,2,click with any object,target,"door (22,15)",138,set,1,0,1,1,15,22,15,0
+8,24,26,1,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,1,0,0,1,7,,,
+8,24,26,1,wall,wall,1,ornament click,target,"fake wall (20,28)",0,set,1,0,1,1,9,20,28,0
+8,25,14,0,corridor,floor,3,party,target,"corridor (23,0)",0,set,0,0,0,1,0,23,0,0
+9,1,22,2,wall,wall,1,ornament click,target,"fake wall (0,22)",0,set,1,0,1,1,13,0,22,1
+9,1,31,0,corridor,floor,3,party,target,"teleporter (1,24)",0,clear,0,0,0,1,0,1,24,0
+9,1,31,0,corridor,floor,3,party,target,"teleporter (1,29)",0,clear,0,0,0,1,0,1,29,0
+9,2,11,1,wall,wall,4,click w/ specific object removed,target,"door (2,10)",177,set,1,0,1,1,11,2,10,1
+9,2,13,1,wall,wall,4,click w/ specific object removed,target,"door (2,14)",177,set,1,0,1,1,11,2,14,1
+9,2,31,0,corridor,floor,6,group generator,generator,"health x0, 138 ticks",2,set,0,0,0,1,0,,,
+9,5,12,0,corridor,floor,6,group generator,generator,"health x3, 134 ticks",3,set,0,0,0,12,0,,,
+9,6,23,0,corridor,floor,3,party,target,"corridor (2,31)",0,set,0,0,0,1,0,2,31,0
+9,6,24,0,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,1,1,6,,,
+9,6,24,0,wall,wall,1,ornament click,target,"teleporter (3,28)",0,clear,0,0,0,1,10,3,28,0
+9,6,24,0,wall,wall,1,ornament click,target,"teleporter (1,23)",0,clear,0,0,0,1,6,1,23,0
+9,6,24,0,wall,wall,1,ornament click,target,"teleporter (5,24)",0,clear,0,0,0,1,10,5,24,0
+9,9,29,0,corridor,floor,3,party,target,"corridor (16,29)",0,set,0,0,0,1,0,16,29,0
+9,11,26,0,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,1,0,1,1,5,,,
+9,11,26,0,wall,wall,1,ornament click,target,"fake wall (12,26)",0,set,1,0,1,1,4,12,26,0
+9,14,5,0,corridor,floor,3,party,target,"corridor (27,15)",0,set,0,0,0,1,0,27,15,0
+9,14,12,0,corridor,floor,3,party,target,"corridor (5,12)",0,set,0,0,0,1,0,5,12,0
+9,16,4,0,wall,wall,1,ornament click,target,"teleporter (14,24)",0,set,0,0,1,15,10,14,24,0
+9,16,4,0,wall,wall,1,ornament click,target,"teleporter (16,3)",0,set,0,0,1,1,10,16,3,0
+9,16,17,1,wall,wall,0,disabled,none,,0,set,0,0,0,1,8,,,
+9,16,17,1,wall,wall,13,"single object storage, rotate sensors",local,rotate sensors: clear,4,set,0,0,0,1,9,,,
+9,16,29,0,corridor,floor,6,group generator,generator,"health x0, 138 ticks",2,set,0,0,0,1,0,,,
+9,18,10,0,corridor,floor,3,party,target,"door (18,11)",0,set,1,0,1,1,3,18,11,0
+9,18,14,0,corridor,floor,3,party,target,"door (18,13)",0,set,1,0,1,1,3,18,13,0
+9,19,11,2,wall,wall,4,click w/ specific object removed,target,"door (20,12)",177,set,1,0,1,1,11,20,12,1
+9,19,22,1,wall,wall,4,click w/ specific object removed,target,"fake wall (19,23)",183,set,1,0,1,1,7,19,23,1
+9,19,25,2,wall,wall,1,ornament click,target,"fake wall (23,29)",0,set,1,0,1,1,12,23,29,0
+9,21,7,0,corridor,floor,6,group generator,generator,"health x0, 134 ticks",0,set,0,0,0,1,0,,,
+9,22,6,1,wall,wall,1,ornament click,target,"fake wall (26,1)",0,set,1,0,1,1,12,26,1,0
+9,22,6,2,wall,wall,1,ornament click,target,"fake wall (23,7)",0,set,1,0,1,1,13,23,7,0
+9,22,14,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (22,14)",0,hold,0,0,0,1,3,22,14,0
+9,22,15,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (22,15)",0,hold,0,0,0,1,3,22,15,0
+9,22,16,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (22,16)",0,hold,0,0,0,1,3,22,16,0
+9,22,17,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (22,17)",0,hold,0,0,0,1,3,22,17,0
+9,22,18,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (22,18)",0,hold,0,0,0,1,3,22,18,0
+9,23,14,0,teleporter,floor,3,party,target,"teleporter (23,14)",0,hold,0,0,0,1,3,23,14,0
+9,23,18,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (23,18)",0,hold,0,0,0,1,3,23,18,0
+9,24,14,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (24,14)",0,hold,0,0,0,1,3,24,14,0
+9,24,15,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (24,15)",0,hold,0,0,0,1,3,24,15,0
+9,24,16,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (24,16)",0,hold,0,0,0,1,3,24,16,0
+9,24,17,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (24,17)",0,hold,0,0,0,1,3,24,17,0
+9,24,18,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (24,18)",0,hold,0,0,0,1,3,24,18,0
+9,24,27,0,corridor,floor,3,party,target,"corridor (21,7)",0,set,0,0,0,1,0,21,7,0
+9,24,29,3,wall,wall,1,ornament click,target,"fake wall (18,26)",0,set,1,0,1,1,12,18,26,0
+9,27,15,0,corridor,floor,6,group generator,generator,"health x0, 129 ticks",3,set,0,0,0,12,0,,,
+10,0,0,0,teleporter,floor,3,party,target,"teleporter (0,0)",2,set,0,0,0,0,0,0,0,0
+10,0,0,0,teleporter,floor,3,party,target,"teleporter (0,0)",2,clear,0,0,0,2,0,0,0,0
+10,0,5,2,wall,wall,3,click with specific object,target,"teleporter (3,12)",178,set,1,0,1,1,13,3,12,0
+10,0,5,2,wall,wall,3,click with specific object,target,"teleporter (2,11)",178,set,1,0,1,1,13,2,11,0
+10,0,5,2,wall,wall,3,click with specific object,target,"teleporter (1,12)",178,set,1,0,1,1,13,1,12,0
+10,0,5,2,wall,wall,3,click with specific object,target,"teleporter (0,11)",178,set,1,0,1,1,13,0,11,0
+10,0,5,2,wall,wall,4,click w/ specific object removed,target,"fake wall (12,6)",178,set,1,0,1,1,13,12,6,0
+10,0,8,0,teleporter,floor,3,party,target,"teleporter (0,8)",1,clear,0,0,0,2,0,0,8,0
+10,0,8,0,teleporter,floor,3,party,target,"teleporter (0,8)",1,set,0,0,0,0,0,0,8,0
+10,0,14,1,wall,wall,2,click with any object,target,"wall (2,12) cell 0",39,set,1,1,1,0,7,2,12,0
+10,1,6,0,corridor,floor,3,party,target,"corridor (17,29)",0,set,0,0,0,1,0,17,29,0
+10,1,15,0,wall,wall,8,single launcher (explosion),launcher,"kinetic 140, step 0",7,set,0,1,0,0,10,,,
+10,1,28,2,wall,wall,1,ornament click,target,"fake wall (1,31)",0,set,1,0,1,1,9,1,31,0
+10,2,12,0,wall,wall,5,and/or gate,target,"door (8,12)",240,clear,0,0,0,0,0,8,12,0
+10,2,12,0,wall,wall,5,and/or gate,target,"wall (7,14) cell 0",240,set,0,0,0,0,0,7,14,0
+10,2,12,0,wall,wall,5,and/or gate,target,"wall (7,11) cell 2",240,set,0,0,0,0,0,7,11,2
+10,2,12,0,wall,wall,5,and/or gate,target,"wall (6,12) cell 1",240,set,0,0,0,1,0,6,12,1
+10,2,12,0,wall,wall,5,and/or gate,target,"wall (6,12) cell 2",112,set,0,0,0,0,0,6,12,2
+10,2,12,0,wall,wall,5,and/or gate,target,"wall (8,13) cell 3",112,set,0,0,0,0,0,8,13,3
+10,2,12,0,wall,wall,5,and/or gate,target,"wall (5,13) cell 1",112,set,0,0,0,0,0,5,13,1
+10,2,12,0,wall,wall,5,and/or gate,target,"wall (6,15) cell 0",112,set,0,0,0,0,0,6,15,0
+10,2,12,0,wall,wall,5,and/or gate,target,"wall (7,14) cell 3",48,set,0,0,0,0,0,7,14,3
+10,2,12,0,wall,wall,5,and/or gate,target,"wall (5,15) cell 0",48,set,0,0,0,0,0,5,15,0
+10,2,12,0,wall,wall,5,and/or gate,target,"wall (4,15) cell 0",48,set,0,0,0,0,0,4,15,0
+10,2,12,0,wall,wall,5,and/or gate,target,"wall (3,15) cell 0",16,set,0,0,0,0,0,3,15,0
+10,2,12,0,wall,wall,5,and/or gate,target,"wall (2,15) cell 0",16,set,0,0,0,0,0,2,15,0
+10,2,12,0,wall,wall,5,and/or gate,target,"wall (1,15) cell 0",16,set,0,0,0,0,0,1,15,0
+10,2,14,0,corridor,floor,8,party possession,target,"wall (2,12) cell 1",39,set,1,0,0,0,0,2,12,1
+10,2,15,0,wall,wall,8,single launcher (explosion),launcher,"kinetic 150, step 0",7,set,0,1,0,0,10,,,
+10,3,15,0,wall,wall,8,single launcher (explosion),launcher,"kinetic 160, step 0",7,set,0,1,0,0,10,,,
+10,3,16,0,corridor,floor,6,group generator,generator,"health x6, 129 ticks",16,set,0,0,0,12,0,,,
+10,4,14,0,corridor,floor,8,party possession,target,"wall (2,12) cell 2",39,set,1,0,0,0,0,2,12,2
+10,4,15,0,wall,wall,8,single launcher (explosion),launcher,"kinetic 160, step 0",7,set,0,1,0,0,10,,,
+10,5,13,1,wall,wall,8,single launcher (explosion),launcher,"kinetic 200, step 0",7,set,0,1,0,0,10,,,
+10,5,15,0,wall,wall,8,single launcher (explosion),launcher,"kinetic 170, step 0",7,set,0,1,0,0,10,,,
+10,6,12,1,wall,wall,8,single launcher (explosion),launcher,"kinetic 255, step 0",7,set,0,1,0,0,10,,,
+10,6,12,2,wall,wall,8,single launcher (explosion),launcher,"kinetic 190, step 0",7,set,0,1,0,0,10,,,
+10,6,14,0,corridor,floor,8,party possession,target,"wall (2,12) cell 3",39,set,1,0,0,0,0,2,12,3
+10,6,15,0,wall,wall,8,single launcher (explosion),launcher,"kinetic 180, step 0",7,set,0,1,0,0,10,,,
+10,6,22,0,corridor,floor,6,group generator,generator,"health x0, 134 ticks",20,set,0,0,0,1,0,,,
+10,7,11,2,wall,wall,8,single launcher (explosion),launcher,"kinetic 255, step 0",7,set,0,1,0,0,10,,,
+10,7,14,3,wall,wall,9,double launcher (new object),launcher,"kinetic 200, step 0",55,set,0,1,0,0,8,,,
+10,7,14,0,wall,wall,8,single launcher (explosion),launcher,"kinetic 255, step 0",7,set,0,1,0,0,10,,,
+10,8,9,0,teleporter,floor,3,party,target,"teleporter (8,9)",4,clear,0,0,0,2,0,8,9,0
+10,8,9,0,teleporter,floor,3,party,target,"teleporter (8,9)",4,set,0,0,0,0,0,8,9,0
+10,8,13,3,wall,wall,8,single launcher (explosion),launcher,"kinetic 210, step 0",7,set,0,1,0,0,10,,,
+10,9,1,0,teleporter,floor,3,party,target,"teleporter (9,1)",3,clear,0,0,0,2,0,9,1,0
+10,9,1,0,teleporter,floor,3,party,target,"teleporter (9,1)",3,set,0,0,0,0,0,9,1,0
+10,9,5,2,wall,wall,4,click w/ specific object removed,target,"door (10,6)",176,set,1,0,1,15,11,10,6,0
+10,9,9,0,corridor,floor,2,theron/party/creature,target,"wall (5,4) cell 0",0,set,0,0,0,1,0,5,4,0
+10,9,15,0,corridor,floor,3,party,target,"corridor (3,16)",0,set,0,0,0,1,0,3,16,0
+10,9,25,0,corridor,floor,3,party,target,"corridor (3,16)",0,set,0,0,0,1,0,3,16,0
+10,10,23,0,corridor,floor,3,party,target,"corridor (6,22)",0,set,0,0,0,1,0,6,22,0
+10,10,25,0,corridor,floor,3,party,target,"door (11,25)",0,set,1,0,1,1,1,11,25,0
+10,11,23,0,corridor,floor,3,party,target,"door (12,23)",0,set,1,0,1,1,1,12,23,0
+10,15,25,1,wall,wall,0,disabled,none,,0,set,0,0,0,1,7,,,
+10,15,25,1,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,1,0,1,1,9,,,
+10,17,11,2,wall,wall,4,click w/ specific object removed,target,"door (16,12)",181,set,1,0,1,1,14,16,12,1
+10,17,20,0,corridor,floor,3,party,target,"door (17,21)",0,set,1,0,1,1,1,17,21,0
+10,17,29,0,corridor,floor,6,group generator,generator,"health x0, 134 ticks",17,set,0,0,0,12,0,,,
+10,18,13,0,wall,wall,4,click w/ specific object removed,target,"door (19,13)",181,set,1,0,1,1,14,19,13,1
+10,18,20,0,corridor,floor,3,party,target,"corridor (29,3)",0,set,0,0,0,1,0,29,3,0
+10,18,20,0,corridor,floor,3,party,target,"corridor (25,20)",0,set,0,0,0,1,0,25,20,0
+10,19,14,0,teleporter,floor,3,party,target,"corridor (6,22)",0,set,0,0,0,1,0,6,22,0
+10,19,24,1,wall,wall,4,click w/ specific object removed,target,"fake wall (19,25)",183,set,1,0,1,1,4,19,25,1
+10,20,20,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (20,20)",0,hold,0,0,0,1,1,20,20,0
+10,20,21,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (20,21)",0,hold,0,0,0,1,1,20,21,0
+10,20,22,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (20,22)",0,hold,0,0,0,1,1,20,22,0
+10,20,23,0,corridor,floor,3,party,target,"teleporter (20,22)",0,set,0,0,0,1,0,20,22,0
+10,20,23,0,corridor,floor,3,party,target,"teleporter (22,20)",0,clear,0,0,0,1,0,22,20,0
+10,21,11,2,wall,wall,4,click w/ specific object removed,target,"door (22,12)",181,set,1,0,1,1,14,22,12,1
+10,21,20,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (21,20)",0,hold,0,0,0,1,1,21,20,0
+10,21,24,3,wall,wall,2,click with any object,target,"fake wall (21,23)",193,set,1,0,1,1,5,21,23,0
+10,22,19,2,wall,wall,2,click with any object,target,"teleporter (22,20)",189,set,1,1,1,1,7,22,20,0
+10,22,21,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (22,21)",0,hold,0,0,0,1,1,22,21,0
+10,22,22,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (22,22)",0,hold,0,0,0,1,1,22,22,0
+10,22,23,0,teleporter,floor,1,theron/party/creature/object,target,"teleporter (22,23)",0,hold,0,0,0,1,1,22,23,0
+10,23,1,0,corridor,floor,3,party,target,"fake wall (24,3)",4,set,1,0,1,3,0,24,3,0
+10,23,3,1,wall,wall,1,ornament click,target,"fake wall (24,4)",0,set,1,0,1,1,12,24,4,0
+10,23,10,0,corridor,floor,3,party,target,"corridor (25,20)",0,set,0,0,0,1,0,25,20,0
+10,23,10,0,corridor,floor,3,party,target,"corridor (29,3)",0,set,0,0,0,1,0,29,3,0
+10,25,20,0,corridor,floor,6,group generator,generator,"health x6, 129 ticks",17,set,0,0,0,12,0,,,
+10,25,27,1,wall,wall,0,disabled,none,,0,set,0,0,0,1,7,,,
+10,25,27,1,wall,wall,4,click w/ specific object removed,local,rotate sensors: clear,125,set,1,0,1,1,6,,,
+10,25,28,1,wall,wall,0,disabled,none,,0,set,0,0,0,1,7,,,
+10,25,28,1,wall,wall,4,click w/ specific object removed,local,rotate sensors: clear,125,set,1,0,1,1,6,,,
+10,26,26,2,wall,wall,0,disabled,none,,0,set,0,0,0,1,7,,,
+10,26,26,2,wall,wall,4,click w/ specific object removed,local,rotate sensors: clear,125,set,1,0,1,1,6,,,
+10,26,29,0,wall,wall,0,disabled,none,,0,set,0,0,0,1,7,,,
+10,26,29,0,wall,wall,4,click w/ specific object removed,local,rotate sensors: clear,125,set,1,0,1,1,6,,,
+10,27,26,2,wall,wall,0,disabled,none,,0,set,0,0,0,1,7,,,
+10,27,26,2,wall,wall,4,click w/ specific object removed,local,rotate sensors: clear,125,set,1,0,1,1,6,,,
+10,28,27,3,wall,wall,0,disabled,none,,0,set,0,0,0,1,7,,,
+10,28,27,3,wall,wall,4,click w/ specific object removed,local,rotate sensors: clear,125,set,1,0,1,1,6,,,
+10,28,28,3,wall,wall,0,disabled,none,,0,set,0,0,0,1,7,,,
+10,28,28,3,wall,wall,4,click w/ specific object removed,local,rotate sensors: clear,125,set,1,0,1,1,6,,,
+10,29,3,0,corridor,floor,6,group generator,generator,"health x6, 129 ticks",17,set,0,0,0,12,0,,,
+11,1,23,0,wall,wall,0,disabled,none,,0,set,0,0,0,1,9,,,
+11,3,16,2,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,1,0,0,1,4,,,
+11,3,16,2,wall,wall,1,ornament click,target,"door (28,3)",0,set,0,0,1,1,3,28,3,0
+11,3,22,1,wall,wall,4,click w/ specific object removed,target,"door (3,21)",188,set,1,0,1,1,12,3,21,0
+11,3,26,3,wall,wall,1,ornament click,target,"fake wall (1,25)",0,set,1,0,1,1,8,1,25,0
+11,4,28,2,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,10,,,
+11,4,28,2,wall,wall,1,ornament click,target,"door (19,22)",0,set,1,0,1,1,11,19,22,0
+11,5,25,2,wall,wall,4,click w/ specific object removed,target,"door (6,25)",186,set,1,0,1,1,13,6,25,0
+11,8,7,0,corridor,floor,3,party,target,"corridor (16,1)",0,set,0,0,0,1,0,16,1,0
+11,9,1,1,wall,wall,1,ornament click,target,"fake wall (10,2)",0,toggle,0,0,0,1,14,10,2,1
+11,10,16,2,wall,wall,4,click w/ specific object removed,target,"fake wall (9,17)",183,set,1,0,1,1,5,9,17,1
+11,11,12,1,wall,wall,0,disabled,none,,0,set,0,0,0,1,9,,,
+11,12,25,0,corridor,floor,3,party,target,"pit (10,29)",0,toggle,0,0,1,1,1,10,29,0
+11,12,25,0,corridor,floor,3,party,target,"pit (10,28)",0,toggle,0,0,1,1,1,10,28,0
+11,12,25,0,corridor,floor,3,party,target,"pit (10,27)",0,toggle,0,0,1,1,1,10,27,0
+11,12,25,0,corridor,floor,3,party,target,"pit (10,26)",0,toggle,0,0,1,1,1,10,26,0
+11,13,12,0,corridor,floor,3,party,target,"door (16,9)",0,set,1,0,0,1,0,16,9,0
+11,15,6,0,corridor,floor,6,group generator,generator,"health x0, 134 ticks",19,set,0,0,0,10,0,,,
+11,16,1,0,corridor,floor,6,group generator,generator,"health x0, 134 ticks",21,set,0,0,0,1,0,,,
+11,19,9,3,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,1,0,1,1,6,,,
+11,19,9,3,wall,wall,1,ornament click,target,"door (16,9)",0,clear,1,0,0,1,6,16,9,1
+11,19,9,3,wall,wall,1,ornament click,target,"door (18,10)",0,set,1,0,1,1,6,18,10,1
+11,19,9,3,wall,wall,1,ornament click,target,"wall (19,11) cell 0",0,clear,1,0,1,1,7,19,11,0
+11,19,11,2,wall,wall,5,and/or gate,target,"pit (15,12)",32,hold,0,0,0,1,0,15,12,1
+11,19,11,2,wall,wall,5,and/or gate,target,"pit (16,12)",48,hold,0,0,0,1,0,16,12,1
+11,19,11,2,wall,wall,5,and/or gate,target,"pit (16,11)",16,hold,0,0,0,1,0,16,11,1
+11,19,11,2,wall,wall,5,and/or gate,target,"pit (15,11)",0,hold,0,0,0,1,0,15,11,1
+11,19,11,0,wall,wall,5,and/or gate,target,"wall (19,11) cell 1",32,toggle,0,0,0,2,0,19,11,1
+11,19,11,0,wall,wall,5,and/or gate,target,"wall (19,11) cell 0",48,toggle,0,0,0,2,0,19,11,0
+11,19,11,0,wall,wall,5,and/or gate,target,"wall (19,11) cell 1",16,toggle,0,0,0,2,0,19,11,1
+11,19,11,0,wall,wall,5,and/or gate,target,"wall (19,11) cell 0",0,toggle,0,0,0,2,0,19,11,0
+11,21,7,0,wall,wall,1,ornament click,target,"fake wall (24,9)",0,toggle,0,0,1,1,14,24,9,0
+11,21,11,0,corridor,floor,6,group generator,generator,"health x0, 134 ticks",21,set,0,0,0,1,0,,,
+11,22,7,0,corridor,floor,3,party,target,"corridor (15,6)",0,set,0,0,0,1,0,15,6,0
+11,23,21,1,wall,wall,1,ornament click,target,"fake wall (26,22)",0,set,1,0,1,1,14,26,22,0
+11,24,11,0,corridor,floor,3,party,target,"corridor (27,11)",0,set,0,1,1,3,2,27,11,0
+11,24,11,0,corridor,floor,3,party,target,"corridor (21,11)",0,set,0,1,1,3,2,21,11,0
+11,24,11,0,corridor,floor,3,party,target,"door (23,11)",0,set,0,1,1,3,2,23,11,0
+11,24,11,0,corridor,floor,3,party,target,"door (24,12)",0,set,0,1,1,3,2,24,12,0
+11,24,11,0,corridor,floor,3,party,target,"door (25,11)",0,set,0,1,1,3,2,25,11,0
+11,26,7,0,corridor,floor,2,theron/party/creature,target,"wall (27,7) cell 3",0,clear,0,0,0,1,0,27,7,3
+11,27,7,3,wall,wall,6,countdown,target,"fake wall (27,6)",3,set,1,0,1,1,0,27,6,0
+11,27,11,0,corridor,floor,6,group generator,generator,"health x0, 134 ticks",21,set,0,0,0,1,0,,,
+12,1,8,3,wall,wall,4,click w/ specific object removed,target,"fake wall (1,9)",183,set,1,0,1,1,3,1,9,0
+12,2,18,0,corridor,floor,6,group generator,generator,"health x3, 137 ticks",11,set,0,0,0,1,1,,,
+12,3,18,0,corridor,floor,3,party,target,"corridor (2,18)",0,set,0,0,0,1,0,2,18,0
+12,5,9,0,corridor,floor,1,theron/party/creature/object,target,"fake wall (3,9)",0,clear,1,0,0,1,0,3,9,0
+12,5,9,0,corridor,floor,1,theron/party/creature/object,target,"fake wall (8,8)",0,clear,1,0,1,1,0,8,8,0
+12,7,1,0,corridor,floor,6,group generator,generator,"health x5, 170 ticks",11,set,0,0,0,1,1,,,
+12,7,5,0,wall,wall,1,ornament click,local,rotate sensors: clear,0,set,0,0,0,1,4,,,
+12,7,5,0,wall,wall,1,ornament click,target,"fake wall (6,4)",0,toggle,0,0,1,1,2,6,4,1
+12,8,1,0,corridor,floor,3,party,target,"corridor (7,1)",0,set,0,0,0,1,0,7,1,0
+12,11,11,0,teleporter,floor,3,party,target,"corridor (13,12)",0,set,0,0,0,1,0,13,12,0
+12,11,11,0,teleporter,floor,3,party,target,"corridor (13,10)",0,set,0,0,0,1,0,13,10,0
+12,11,11,0,teleporter,floor,3,party,target,"corridor (12,12)",0,set,0,0,0,1,0,12,12,0
+12,11,11,0,teleporter,floor,3,party,target,"corridor (19,4)",0,set,0,0,0,1,0,19,4,0
+12,11,11,0,teleporter,floor,3,party,target,"corridor (14,10)",0,set,0,0,0,1,0,14,10,0
+12,12,10,0,corridor,floor,6,group generator,generator,"health x0, 145 ticks",11,set,0,0,0,1,1,,,
+12,12,11,0,corridor,floor,3,party,target,"corridor (14,10)",0,set,0,0,0,1,0,14,10,0
+12,12,12,0,corridor,floor,6,group generator,generator,"health x0, 145 ticks",11,set,0,0,0,1,1,,,
+12,13,10,0,corridor,floor,6,group generator,generator,"health x0, 145 ticks",11,set,0,0,0,1,1,,,
+12,13,12,0,corridor,floor,6,group generator,generator,"health x0, 145 ticks",11,set,0,0,0,1,1,,,
+12,14,3,0,corridor,floor,3,party,target,"corridor (14,3)",0,set,0,0,0,1,1,14,3,0
+12,14,10,0,corridor,floor,6,group generator,generator,"health x0, 145 ticks",11,set,0,0,0,1,1,,,
+12,18,2,0,wall,wall,0,disabled,none,,0,set,0,0,0,1,5,,,
+12,18,11,0,corridor,floor,6,group generator,generator,"health x0, 134 ticks",11,set,0,0,0,1,1,,,
+12,18,13,0,corridor,floor,3,party,target,"corridor (20,9)",0,set,0,0,0,1,0,20,9,0
+12,18,13,0,corridor,floor,3,party,target,"corridor (19,10)",0,set,0,0,0,1,0,19,10,0
+12,18,13,0,corridor,floor,3,party,target,"corridor (18,11)",0,set,0,0,0,1,0,18,11,0
+12,18,16,0,corridor,floor,3,party,target,"corridor (18,16)",0,set,0,0,0,1,1,18,16,0
+12,19,4,0,corridor,floor,6,group generator,generator,"health x0, 145 ticks",11,set,0,0,0,1,1,,,
+12,19,10,0,corridor,floor,6,group generator,generator,"health x0, 134 ticks",11,set,0,0,0,1,1,,,
+12,20,9,0,corridor,floor,6,group generator,generator,"health x0, 134 ticks",11,set,0,0,0,1,1,,,
+13,4,9,3,wall,wall,4,click w/ specific object removed,target,"fake wall (2,9)",185,set,1,0,1,1,5,2,9,1
+13,12,1,1,wall,wall,0,disabled,none,,0,set,0,0,0,1,6,,,
+13,18,5,3,wall,wall,1,ornament click,local,rotate sensors: clear,0,toggle,0,0,1,1,11,,,
+13,18,5,3,wall,wall,1,ornament click,target,"fake wall (17,6)",0,toggle,0,0,1,1,12,17,6,1
+13,21,5,0,corridor,floor,2,theron/party/creature,target,"door (22,5)",0,set,0,0,0,1,0,22,5,0
+13,22,6,1,wall,wall,4,click w/ specific object removed,target,"door (22,5)",127,set,0,0,1,1,7,22,5,0
+13,22,6,1,wall,wall,4,click w/ specific object removed,target,"door (22,5)",126,set,0,0,1,1,7,22,5,0
+13,22,6,1,wall,wall,4,click w/ specific object removed,target,"door (22,5)",125,set,0,0,1,1,7,22,5,0
+13,23,4,1,wall,wall,0,disabled,none,,0,set,0,0,0,1,3,,,
+13,23,8,2,wall,wall,4,click w/ specific object removed,target,"door (24,8)",179,set,1,0,1,1,4,24,8,0
+13,24,3,2,wall,wall,0,disabled,none,,0,set,1,0,0,1,8,,,
+13,24,3,2,wall,wall,16,object exchanger,local,rotate sensors: clear,27,set,1,0,0,1,9,,,
+13,24,3,2,wall,wall,17,"click w/ obj removed, remove sensor",local,rotate sensors: set,197,set,0,0,0,1,10,,,
+13,24,7,0,corridor,floor,3,party,target,"door (22,5)",0,clear,0,0,0,1,0,22,5,0
+13,24,7,0,corridor,floor,8,party possession,target,"teleporter (23,1)",28,set,1,0,1,1,0,23,1,0

@@ -1,0 +1,223 @@
+=== scroll  0  text thing  33  closed  level 0 (4,15) floor
+INVOKE FUL
+FOR A MAGIC
+TORCH
+
+=== scroll  1  text thing  35  closed  level 1 (19,11) floor
+CASTING VI BRO
+INTO A FLASK
+CREATES A
+SERUM FOR
+CURING POISON.
+
+=== scroll  2  text thing  36  closed  level 1 (19,11) floor
+CASTING VI
+INTO A FLASK
+CREATES A
+SERUM THAT
+HEALS WOUNDS.
+
+=== scroll  3  text thing  38  closed  level 1 (2,31) in chest
+DES VEN WILL
+CONJURE A
+POISON SPELL.
+
+=== scroll  4  text thing  39  closed  level 2 (16,13) in chest
+SOME DOORS CAN
+BE OPENED WITH
+A ZO SPELL.
+
+=== scroll  5  text thing  41  closed  level 2 (16,13) in chest
+YA WILL CREATE
+A STAMINA
+POTION.
+
+=== scroll  6  text thing  24  closed  level 3 (26,20) floor
+YA BRO
+CREATES A
+MAGICAL SHIELD
+POTION
+
+=== scroll  7  text thing  46  closed  level 3 (26,20) floor
+THE SPELL
+OH VEN
+CAST A CLOUD
+OF POISON.
+
+=== scroll  8  text thing  49  closed  level 6 (28,23) floor
+FIREBALL
+
+FUL IR.
+
+FIRE SHIELD
+
+FUL BRO NETA.
+
+=== scroll  9  text thing  50  closed  level 6 (28,24) floor
+LIGHT
+OH IR RA.
+
+DARKNESS
+DES IR SAR.
+
+=== scroll 10  text thing  56  closed  level 7 (15,28) floor
+FOUR POTIONS
+FOR BOOSTING
+SKILLS
+
+FUL BRO KU
+OH BRO ROS
+YA BRO DAIN
+YA BRO NETA
+
+=== scroll 11  text thing  58  closed  level 7 (5,21) in chest
+THE SPELL
+YA BRO ROS
+LEAVES A TRAIL
+OF MAGIC
+FOOTPRINTS.
+
+=== scroll 12  text thing  26  closed  level 8 (28,0) in chest
+PUT THE GEM
+BACK...
+
+=== scroll 13  text thing  62  closed  level 8 (10,23) floor
+LIGHTNING BOLT
+
+OH KATH RA.
+
+=== scroll 14  text thing  63  closed  level 8 (18,14) floor
+THE SPELL
+OH EW RA
+BESTOWS MAGIC
+VISION.
+
+=== scroll 15  text thing  64  closed  level 9 (22,30) floor
+SHIELD POTION
+
+YA BRO.
+
+MAGIC SHIELD
+
+YA IR.
+
+=== scroll 16  text thing  65  closed  level 9 (23,6) floor
+MANA POTION
+
+ZO BRO RA
+CREATES A PURE
+MANA POTION.
+
+=== scroll 17  text thing  66  closed  level 11 (28,7) floor
+INVISIBILITY
+
+OH EW SAR
+
+=== scroll 18  text thing  76  closed  level 6 (6,2) floor
+NEITHER CHAOS
+NOR ORDER IS
+TRULY BALANCED
+
+=== scroll 19  text thing  80  closed  level 6 (23,3) floor
+BALANCE IS THE
+ULTIMATE GOOD
+
+=== scroll 20  text thing  83  closed  level 6 (6,2) floor
+THE FIRESTAFF
+CAN RESTORE
+BALANCE OR
+DESTROY IT.
+
+=== scroll 21  text thing  85  closed  level 6 (6,2) floor
+THE POWER GEM
+IS SEALED IN
+THE MOUNTAIN
+BY A STRANGE
+MAGICAL FORCE.
+
+=== scroll 22  text thing  90  closed  level 6 (28,8) floor
+ZOKATHRA MIGHT
+CREATE A
+PLASMA THAT
+COULD BURN
+THROUGH THE
+AMALGAM
+ENCASING THE
+GEM.
+
+=== scroll 23  text thing  25  closed  level 1 (27,29) in chest
+DRINK THESE TO
+GAIN MAGICAL
+DEFENSE
+
+=== scroll 24  text thing  92  closed  level 6 (28,8) floor
+I FEAR FOR THE
+PEOPLE OF THE
+WORLD SHOULD
+THE POWER GEM
+AND FIRESTAFF
+GET IN THE
+WRONG HANDS
+
+=== scroll 25  text thing  97  closed  level 6 (28,8) floor
+I HAVE GIVEN
+THE FIRESTAFF
+MUCH POWER.
+POWER TO DO
+AND UNDO.
+POWER TO BREAK
+AND MEND.
+
+=== scroll 26  text thing  98  closed  level 6 (28,8) floor
+THE FIRESTAFF
+CAN CONTAIN A
+BEING OF PURE
+ALIGNMENT WITH
+ITS FLUXCAGE.
+
+=== scroll 27  text thing 100  closed  level 6 (28,8) floor
+ONCE FLUXCAGED
+A BEING CAN BE
+TRANSMUTED
+BY THE POWER
+OF THE STAFF
+WHICH SHOULD
+ALWAYS BE USED
+FOR BALANCE.
+
+=== scroll 28  text thing 106  closed  level 2 (27,27) floor
+THE SPELL
+DES EW
+WEAKENS
+NONMATERIAL
+BEINGS
+
+=== scroll 29  text thing 109  closed  level 1 (6,3) floor
+SMALL DETAILS
+CAN HIDE GREAT
+REWARDS
+
+=== scroll 30  text thing 112  closed  level 10 (15,25) floor
+THE ONLY WAY
+OUT IS ANOTHER
+WAY IN.
+
+=== scroll 31  text thing  44  closed  level 13 (23,4) floor
+ONLY THE TOUCH
+OF THE PROPER
+SPELL WILL
+FREE THE GEM
+AND ONLY THE
+FIRESTAFF CAN
+POSSESS IT.
+
+=== scroll 32  text thing 121  closed  level 0 (4,18) floor
+NEW LIVES
+FOR
+OLD BONES
+
+=== scroll 34  text thing 124  closed  level 6 (25,20) floor
+THE KEYS TO
+PASSAGE LIE
+HIDDEN DEEP.
+

@@ -1,0 +1,26 @@
+spell,runes,kind,effect,type,duration,skill,minLevel,manaLowestPower,manaHighestPower,symbols
+0,YA IR,other,shield,4,30,Defend,2,10,37,0x00666F00
+1,YA BRO ROS,other,footprints,6,18,Earth,1,12,44,0x00667073
+2,OH EW SAR,other,invisibility,3,45,Air,3,17,61,0x00686D77
+3,OH VEN,projectile,poison cloud,7,27,Water,3,9,34,0x00686C00
+4,OH EW RA,other,see through walls,2,33,Earth,3,16,58,0x00686D76
+5,OH KATH RA,projectile,lightning bolt,2,30,Air,4,17,62,0x00686E76
+6,OH IR RA,other,light,0,22,Air,4,18,65,0x00686F76
+7,FUL,other,magic torch,5,15,Fire,1,6,23,0x00690000
+8,FUL IR,projectile,fireball,0,42,Fire,3,13,47,0x00696F00
+9,FUL BRO KU,potion,KU,7,15,Heal,4,15,54,0x00697072
+10,FUL BRO NETA,other,fire shield,8,28,Defend,4,17,61,0x00697075
+11,DES EW,projectile,harm non-material,3,20,Earth,1,12,44,0x006A6D00
+12,DES VEN,projectile,poison bolt,6,16,Water,1,11,41,0x006A6C00
+13,DES IR SAR,other,darkness,1,12,Defend,1,21,75,0x006A6F77
+14,ZO,projectile,open door,4,15,Air,1,8,30,0x006B0000
+15,YA BRO,potion,YA,12,25,Defend,2,10,37,0x00667000
+16,YA,potion,MA,11,15,Heal,2,3,13,0x00660000
+17,YA BRO DAIN,potion,DANE,8,15,Heal,4,13,47,0x00667074
+18,YA BRO NETA,potion,NETA,9,15,Heal,4,14,51,0x00667075
+19,VI,potion,VI,14,32,Heal,1,4,16,0x00670000
+20,VI BRO,potion,BRO,10,26,Heal,1,11,40,0x00677000
+21,OH BRO ROS,potion,ROS,6,15,Heal,4,14,51,0x00687073
+22,ZO BRO RA,potion,EE,13,63,Priest,3,21,75,0x006B7076
+23,ZO VEN,potion,VEN,3,30,Water,2,12,44,0x006B6C00
+24,ZO KATH RA,other,zokathra spell,7,15,Wizard,0,20,72,0x006B6E76

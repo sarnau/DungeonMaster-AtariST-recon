@@ -1,0 +1,181 @@
+thingType,type,name,icon,aspect,actionSet,allowedSlots,slots,placedInDungeon,weight,defense,sharpDefense,isShield,aattr,wclass,wclassKind,strength,kineticEnergy,shootAttack,projectileAspectOrdinal,wattr
+scroll,0,OPEN SCROLL,30,1,0,0x0500,pouch backpack,34,,,,,,,,,,,,
+container,0,CHEST,144,0,0,0x0200,shield,12,,,,,,,,,,,,
+potion,0,MON POTION,148,67,0,0x0500,pouch backpack,0,,,,,,,,,,,,
+potion,1,UM POTION,149,67,0,0x0500,pouch backpack,0,,,,,,,,,,,,
+potion,2,DES POTION,150,67,0,0x0500,pouch backpack,0,,,,,,,,,,,,
+potion,3,VEN POTION,151,67,42,0x0500,pouch backpack,8,,,,,,,,,,,,
+potion,4,SAR POTION,152,67,0,0x0500,pouch backpack,0,,,,,,,,,,,,
+potion,5,ZO POTION,153,67,0,0x0500,pouch backpack,0,,,,,,,,,,,,
+potion,6,ROS POTION,154,2,0,0x0501,mouth pouch backpack,1,,,,,,,,,,,,
+potion,7,KU POTION,155,2,0,0x0501,mouth pouch backpack,1,,,,,,,,,,,,
+potion,8,DANE POTION,156,2,0,0x0501,mouth pouch backpack,1,,,,,,,,,,,,
+potion,9,NETA POTION,157,2,0,0x0501,mouth pouch backpack,1,,,,,,,,,,,,
+potion,10,BRO POTION,158,2,0,0x0501,mouth pouch backpack,2,,,,,,,,,,,,
+potion,11,MA POTION,159,2,0,0x0501,mouth pouch backpack,0,,,,,,,,,,,,
+potion,12,YA POTION,160,2,0,0x0501,mouth pouch backpack,4,,,,,,,,,,,,
+potion,13,EE POTION,161,2,0,0x0501,mouth pouch backpack,0,,,,,,,,,,,,
+potion,14,VI POTION,162,2,0,0x0501,mouth pouch backpack,5,,,,,,,,,,,,
+potion,15,WATER FLASK,163,2,0,0x0501,mouth pouch backpack,4,,,,,,,,,,,,
+potion,16,KATH BOMB,164,68,0,0x0500,pouch backpack,0,,,,,,,,,,,,
+potion,17,PEW BOMB,165,68,0,0x0500,pouch backpack,0,,,,,,,,,,,,
+potion,18,RA BOMB,166,68,0,0x0500,pouch backpack,0,,,,,,,,,,,,
+potion,19,FUL BOMB,167,68,42,0x0500,pouch backpack,12,,,,,,,,,,,,
+potion,20,EMPTY FLASK,195,80,0,0x0500,pouch backpack,16,,,,,,,,,,,,
+weapon,0,EYE OF TIME,16,38,43,0x0500,pouch backpack,1,1,,,,,130,magic/special,2,0,0,0,0x2000
+weapon,1,STORMRING,18,38,7,0x0500,pouch backpack,1,1,,,,,131,magic/special,2,0,0,0,0x2000
+weapon,2,TORCH,4,35,5,0x0400,backpack,23,11,,,,,0,swing,8,2,0,0,0x2000
+weapon,3,FLAMITT,14,37,6,0x0400,backpack,1,12,,,,,112,magic/special,10,80,40,0,0x2028
+weapon,4,STAFF OF CLAWS,20,11,8,0x0040,hand/quiver1,1,9,,,,,129,magic/special,16,7,0,0,0x2000
+weapon,5,BOLT BLADE,23,12,9,0x0040,hand/quiver1,1,30,,,,,113,magic/special,49,110,66,9,0x0942
+weapon,6,FURY,25,12,10,0x0040,hand/quiver1,1,47,,,,,0,swing,55,20,0,9,0x0900
+weapon,7,THE FIRESTAFF,27,39,11,0x0040,hand/quiver1,1,24,,,,,255,magic/special,25,10,255,0,0x20FF
+weapon,8,DAGGER,32,17,12,0x05C0,hand/quiver1 quiver2 pouch backpack,5,5,,,,,2,throw,10,19,0,2,0x0200
+weapon,9,FALCHION,33,12,13,0x0040,hand/quiver1,3,33,,,,,0,swing,30,8,0,9,0x0900
+weapon,10,SWORD,34,12,13,0x0040,hand/quiver1,2,32,,,,,0,swing,34,10,0,9,0x0900
+weapon,11,RAPIER,35,12,14,0x0040,hand/quiver1,1,26,,,,,0,swing,38,10,0,9,0x0900
+weapon,12,SABRE,36,12,15,0x0040,hand/quiver1,2,35,,,,,0,swing,42,11,0,9,0x0900
+weapon,13,SAMURAI SWORD,37,12,15,0x0040,hand/quiver1,1,36,,,,,0,swing,46,12,0,9,0x0900
+weapon,14,DELTA,38,12,16,0x0040,hand/quiver1,1,33,,,,,0,swing,50,14,0,9,0x0900
+weapon,15,DIAMOND EDGE,39,12,17,0x0040,hand/quiver1,1,37,,,,,0,swing,62,14,0,9,0x0900
+weapon,16,VORPAL BLADE,40,42,18,0x0040,hand/quiver1,2,30,,,,,0,swing,48,13,0,0,0x0000
+weapon,17,THE INQUISITOR,41,12,19,0x0040,hand/quiver1,1,39,,,,,0,swing,58,15,0,9,0x0900
+weapon,18,AXE,42,13,20,0x0040,hand/quiver1,2,43,,,,,2,throw,49,33,0,3,0x0300
+weapon,19,HARDCLEAVE,43,13,21,0x0040,hand/quiver1,1,65,,,,,2,throw,70,44,0,3,0x0300
+weapon,20,MACE,44,21,22,0x0040,hand/quiver1,1,31,,,,,0,swing,32,10,0,0,0x2000
+weapon,21,MACE OF ORDER,45,21,22,0x0040,hand/quiver1,1,41,,,,,0,swing,42,13,0,0,0x2000
+weapon,22,MORNINGSTAR,46,33,23,0x0440,hand/quiver1 backpack,2,50,,,,,0,swing,60,15,0,0,0x2000
+weapon,23,CLUB,47,43,24,0x0040,hand/quiver1,2,36,,,,,0,swing,19,10,0,7,0x2700
+weapon,24,STONE CLUB,48,44,24,0x0040,hand/quiver1,0,110,,,,,0,swing,44,22,0,6,0x2600
+weapon,25,BOW,49,14,27,0x0040,hand/quiver1,2,10,,,,,20,bow,1,50,50,0,0x2032
+weapon,26,CROSSBOW,50,45,27,0x0040,hand/quiver1,1,28,,,,,30,bow,1,180,120,0,0x2078
+weapon,27,ARROW,51,16,26,0x05C0,hand/quiver1 quiver2 pouch backpack,8,2,,,,,10,throw,2,10,0,1,0x0100
+weapon,28,SLAYER,52,46,26,0x05C0,hand/quiver1 quiver2 pouch backpack,4,2,,,,,10,throw,2,28,0,5,0x0500
+weapon,29,SLING,53,11,27,0x0440,hand/quiver1 backpack,2,19,,,,,39,sling,5,20,50,0,0x2032
+weapon,30,ROCK,54,47,42,0x05C0,hand/quiver1 quiver2 pouch backpack,3,10,,,,,11,throw,6,18,0,0,0x2000
+weapon,31,POISON DART,55,48,40,0x05C0,hand/quiver1 quiver2 pouch backpack,5,3,,,,,12,throw,7,23,0,8,0x0800
+weapon,32,THROWING STAR,56,49,42,0x05C0,hand/quiver1 quiver2 pouch backpack,9,1,,,,,1,throw,3,19,0,10,0x0A00
+weapon,33,STICK,57,50,5,0x0040,hand/quiver1,0,8,,,,,0,swing,4,4,0,0,0x2000
+weapon,34,STAFF,58,11,5,0x0040,hand/quiver1,2,26,,,,,129,magic/special,12,4,0,0,0x2000
+weapon,35,WAND,59,31,28,0x0540,hand/quiver1 pouch backpack,2,1,,,,,130,magic/special,0,0,0,0,0x2000
+weapon,36,TEOWAND,60,31,29,0x0540,hand/quiver1 pouch backpack,1,2,,,,,140,magic/special,1,20,0,0,0x2000
+weapon,37,YEW STAFF,61,11,30,0x0040,hand/quiver1,2,35,,,,,128,magic/special,18,6,0,0,0x2000
+weapon,38,STAFF OF MANAR,62,11,31,0x0040,hand/quiver1,1,29,,,,,159,magic/special,0,4,0,0,0x2000
+weapon,39,SNAKE STAFF,63,11,32,0x0040,hand/quiver1,1,21,,,,,131,magic/special,0,3,0,0,0x2000
+weapon,40,THE CONDUIT,64,51,33,0x0040,hand/quiver1,0,33,,,,,136,magic/special,0,7,0,0,0x2000
+weapon,41,DRAGON SPIT,65,32,5,0x0440,hand/quiver1 backpack,1,8,,,,,132,magic/special,3,1,0,0,0x2000
+weapon,42,SCEPTRE OF LYF,66,30,35,0x0040,hand/quiver1,1,18,,,,,131,magic/special,9,4,0,0,0x2000
+weapon,43,HORN OF FEAR,135,65,36,0x0440,hand/quiver1 backpack,1,8,,,,,192,magic/special,1,1,0,0,0x2000
+weapon,44,SPEEDBOW,143,45,27,0x0040,hand/quiver1,1,30,,,,,26,bow,1,220,125,0,0x207D
+weapon,45,THE FIRESTAFF,28,82,1,0x0040,hand/quiver1,1,36,,,,,255,magic/special,100,50,255,0,0x20FF
+armour,0,CAPE,80,23,0,0x040C,neck torso backpack,0,3,5,1,0,0x01,,,,,,,
+armour,1,CLOAK OF NIGHT,81,23,0,0x040C,neck torso backpack,1,4,10,1,0,0x01,,,,,,,
+armour,2,BARBARIAN HIDE,82,23,0,0x0410,legs backpack,2,3,4,1,0,0x01,,,,,,,
+armour,3,SANDALS,112,55,0,0x0420,feet backpack,8,6,5,2,0,0x02,,,,,,,
+armour,4,LEATHER BOOTS,114,8,0,0x0420,feet backpack,6,16,25,4,0,0x04,,,,,,,
+armour,5,ROBE,67,24,0,0x0408,torso backpack,2,4,5,0,0,0x00,,,,,,,
+armour,6,ROBE,83,24,0,0x0410,legs backpack,2,4,5,0,0,0x00,,,,,,,
+armour,7,FINE ROBE,68,24,0,0x0408,torso backpack,1,3,7,1,0,0x01,,,,,,,
+armour,8,FINE ROBE,84,24,0,0x0410,legs backpack,1,3,7,1,0,0x01,,,,,,,
+armour,9,KIRTLE,69,69,0,0x0408,torso backpack,1,4,6,1,0,0x01,,,,,,,
+armour,10,SILK SHIRT,70,24,0,0x0408,torso backpack,3,2,4,0,0,0x00,,,,,,,
+armour,11,TABARD,85,24,0,0x0410,legs backpack,2,4,5,1,0,0x01,,,,,,,
+armour,12,GUNNA,86,69,0,0x0410,legs backpack,3,5,7,1,0,0x01,,,,,,,
+armour,13,ELVEN DOUBLET,71,7,0,0x0408,torso backpack,3,3,11,2,0,0x02,,,,,,,
+armour,14,ELVEN HUKE,87,7,0,0x0410,legs backpack,2,3,13,2,0,0x02,,,,,,,
+armour,15,ELVEN BOOTS,119,57,0,0x0420,feet backpack,2,4,13,2,0,0x02,,,,,,,
+armour,16,LEATHER JERKIN,72,23,0,0x0408,torso backpack,8,6,17,3,0,0x03,,,,,,,
+armour,17,LEATHER PANTS,88,23,0,0x0410,legs backpack,10,8,20,3,0,0x03,,,,,,,
+armour,18,SUEDE BOOTS,113,29,0,0x0420,feet backpack,4,14,20,3,0,0x03,,,,,,,
+armour,19,BLUE PANTS,89,69,0,0x0410,legs backpack,3,6,12,2,0,0x02,,,,,,,
+armour,20,TUNIC,73,69,0,0x0408,torso backpack,3,5,9,1,0,0x01,,,,,,,
+armour,21,GHI,74,24,0,0x0408,torso backpack,1,5,8,1,0,0x01,,,,,,,
+armour,22,GHI TROUSERS,90,24,0,0x0410,legs backpack,2,5,9,1,0,0x01,,,,,,,
+armour,23,CALISTA,103,53,0,0x0402,head backpack,1,4,1,4,0,0x04,,,,,,,
+armour,24,CROWN OF NERRA,104,53,0,0x0402,head backpack,1,6,5,4,0,0x04,,,,,,,
+armour,25,BEZERKER HELM,96,9,0,0x0402,head backpack,3,11,12,5,0,0x05,,,,,,,
+armour,26,HELMET,97,9,0,0x0402,head backpack,3,14,17,5,0,0x05,,,,,,,
+armour,27,BASINET,98,9,0,0x0402,head backpack,1,15,20,5,0,0x05,,,,,,,
+armour,28,BUCKLER,105,54,41,0x0400,backpack,1,11,22,5,1,0x85,,,,,,,
+armour,29,HIDE SHIELD,106,54,41,0x0200,shield,1,10,16,2,1,0x82,,,,,,,
+armour,30,WOODEN SHIELD,108,10,41,0x0200,shield,1,14,20,3,1,0x83,,,,,,,
+armour,31,SMALL SHIELD,107,54,41,0x0200,shield,1,21,35,4,1,0x84,,,,,,,
+armour,32,MAIL AKETON,75,19,0,0x0408,torso backpack,4,65,35,5,0,0x05,,,,,,,
+armour,33,LEG MAIL,91,19,0,0x0410,legs backpack,2,53,35,5,0,0x05,,,,,,,
+armour,34,MITHRAL AKETON,76,19,0,0x0408,torso backpack,1,52,70,7,0,0x07,,,,,,,
+armour,35,MITHRAL MAIL,92,19,0,0x0410,legs backpack,1,41,55,7,0,0x07,,,,,,,
+armour,36,CASQUE 'N COIF,99,9,0,0x0402,head backpack,2,16,25,6,0,0x06,,,,,,,
+armour,37,HOSEN,115,19,0,0x0420,feet backpack,3,16,30,6,0,0x06,,,,,,,
+armour,38,ARMET,100,52,0,0x0402,head backpack,1,19,40,7,0,0x07,,,,,,,
+armour,39,TORSO PLATE,77,20,0,0x0008,torso,2,120,65,4,0,0x04,,,,,,,
+armour,40,LEG PLATE,93,22,0,0x0010,legs,1,80,56,4,0,0x04,,,,,,,
+armour,41,FOOT PLATE,116,56,0,0x0420,feet backpack,2,28,37,5,0,0x05,,,,,,,
+armour,42,LARGE SHIELD,109,10,41,0x0200,shield,2,34,56,4,1,0x84,,,,,,,
+armour,43,HELM OF LYTE,101,52,0,0x0402,head backpack,1,17,62,5,0,0x05,,,,,,,
+armour,44,PLATE OF LYTE,78,20,0,0x0008,torso,1,108,125,4,0,0x04,,,,,,,
+armour,45,POLEYN OF LYTE,94,22,0,0x0010,legs,1,72,90,4,0,0x04,,,,,,,
+armour,46,GREAVE OF LYTE,117,56,0,0x0420,feet backpack,1,24,50,5,0,0x05,,,,,,,
+armour,47,SHIELD OF LYTE,110,10,41,0x0200,shield,1,30,85,4,1,0x84,,,,,,,
+armour,48,HELM OF DARC,102,52,0,0x0402,head backpack,1,35,76,4,0,0x04,,,,,,,
+armour,49,PLATE OF DARC,79,20,0,0x0008,torso,1,141,160,4,0,0x04,,,,,,,
+armour,50,POLEYN OF DARC,95,22,0,0x0010,legs,1,90,101,4,0,0x04,,,,,,,
+armour,51,GREAVE OF DARC,118,56,0,0x0420,feet backpack,1,31,60,5,0,0x05,,,,,,,
+armour,52,SHIELD OF DARC,111,10,41,0x0200,shield,1,40,100,4,1,0x84,,,,,,,
+armour,53,DEXHELM,140,52,0,0x0402,head backpack,0,14,54,6,0,0x06,,,,,,,
+armour,54,FLAMEBAIN,141,19,0,0x0408,torso backpack,1,57,60,7,0,0x07,,,,,,,
+armour,55,POWERTOWERS,142,22,0,0x0010,legs,0,81,88,4,0,0x04,,,,,,,
+armour,56,BOOTS OF SPEED,194,81,0,0x0420,feet backpack,4,3,16,2,0,0x02,,,,,,,
+armour,57,HALTER,196,84,0,0x0408,torso backpack,2,2,3,3,0,0x03,,,,,,,
+junk,0,COMPASS,0,34,0,0x0500,pouch backpack,1,,,,,,,,,,,,
+junk,1,WATERSKIN,8,6,0,0x0501,mouth pouch backpack,4,,,,,,,,,,,,
+junk,2,JEWEL SYMAL,10,15,0,0x0504,neck pouch backpack,1,,,,,,,,,,,,
+junk,3,ILLUMULET,12,15,0,0x0504,neck pouch backpack,2,,,,,,,,,,,,
+junk,4,ASHES,146,40,0,0x0500,pouch backpack,8,,,,,,,,,,,,
+junk,5,BONES,147,41,0,0x0400,backpack,0,,,,,,,,,,,,
+junk,6,COPPER COIN,125,4,37,0x0500,pouch backpack,21,,,,,,,,,,,,
+junk,7,SILVER COIN,126,83,37,0x0500,pouch backpack,6,,,,,,,,,,,,
+junk,8,GOLD COIN,127,4,37,0x0500,pouch backpack,10,,,,,,,,,,,,
+junk,9,IRON KEY,176,18,0,0x0500,pouch backpack,8,,,,,,,,,,,,
+junk,10,KEY OF B,177,18,0,0x0500,pouch backpack,4,,,,,,,,,,,,
+junk,11,SOLID KEY,178,18,0,0x0500,pouch backpack,4,,,,,,,,,,,,
+junk,12,SQUARE KEY,179,18,0,0x0500,pouch backpack,1,,,,,,,,,,,,
+junk,13,TOURQUOISE KEY,180,18,0,0x0500,pouch backpack,1,,,,,,,,,,,,
+junk,14,CROSS KEY,181,18,0,0x0500,pouch backpack,2,,,,,,,,,,,,
+junk,15,ONYX KEY,182,18,0,0x0500,pouch backpack,0,,,,,,,,,,,,
+junk,16,SKELETON KEY,183,18,0,0x0500,pouch backpack,5,,,,,,,,,,,,
+junk,17,GOLD KEY,184,62,0,0x0500,pouch backpack,13,,,,,,,,,,,,
+junk,18,WINGED KEY,185,62,0,0x0500,pouch backpack,1,,,,,,,,,,,,
+junk,19,TOPAZ KEY,186,62,0,0x0500,pouch backpack,2,,,,,,,,,,,,
+junk,20,SAPPHIRE KEY,187,62,0,0x0500,pouch backpack,0,,,,,,,,,,,,
+junk,21,EMERALD KEY,188,62,0,0x0500,pouch backpack,2,,,,,,,,,,,,
+junk,22,RUBY KEY,189,62,0,0x0500,pouch backpack,1,,,,,,,,,,,,
+junk,23,RA KEY,190,62,0,0x0500,pouch backpack,4,,,,,,,,,,,,
+junk,24,MASTER KEY,191,62,0,0x0500,pouch backpack,1,,,,,,,,,,,,
+junk,25,BOULDER,128,76,0,0x0200,shield,8,,,,,,,,,,,,
+junk,26,BLUE GEM,129,3,0,0x0500,pouch backpack,5,,,,,,,,,,,,
+junk,27,ORANGE GEM,130,60,0,0x0500,pouch backpack,1,,,,,,,,,,,,
+junk,28,GREEN GEM,131,61,0,0x0500,pouch backpack,3,,,,,,,,,,,,
+junk,29,APPLE,168,27,0,0x0501,mouth pouch backpack,27,,,,,,,,,,,,
+junk,30,CORN,169,28,0,0x0501,mouth pouch backpack,16,,,,,,,,,,,,
+junk,31,BREAD,170,25,0,0x0501,mouth pouch backpack,16,,,,,,,,,,,,
+junk,32,CHEESE,171,26,0,0x0501,mouth pouch backpack,27,,,,,,,,,,,,
+junk,33,SCREAMER SLICE,172,71,0,0x0401,mouth backpack,2,,,,,,,,,,,,
+junk,34,WORM ROUND,173,70,0,0x0401,mouth backpack,0,,,,,,,,,,,,
+junk,35,DRUMSTICK,174,5,0,0x0501,mouth pouch backpack,30,,,,,,,,,,,,
+junk,36,DRAGON STEAK,175,66,0,0x0501,mouth pouch backpack,1,,,,,,,,,,,,
+junk,37,GEM OF AGES,120,15,0,0x0504,neck pouch backpack,2,,,,,,,,,,,,
+junk,38,EKKHARD CROSS,121,15,0,0x0504,neck pouch backpack,1,,,,,,,,,,,,
+junk,39,MOONSTONE,122,58,0,0x0504,neck pouch backpack,2,,,,,,,,,,,,
+junk,40,THE HELLION,123,59,0,0x0504,neck pouch backpack,1,,,,,,,,,,,,
+junk,41,PENDANT FERAL,124,59,0,0x0504,neck pouch backpack,1,,,,,,,,,,,,
+junk,42,MAGICAL BOX,132,79,38,0x0500,pouch backpack,9,,,,,,,,,,,,
+junk,43,MAGICAL BOX,133,63,38,0x0500,pouch backpack,10,,,,,,,,,,,,
+junk,44,MIRROR OF DAWN,134,64,0,0x0500,pouch backpack,2,,,,,,,,,,,,
+junk,45,ROPE,136,72,39,0x0400,backpack,2,,,,,,,,,,,,
+junk,46,RABBIT'S FOOT,137,73,0,0x0500,pouch backpack,4,,,,,,,,,,,,
+junk,47,CORBAMITE,138,74,0,0x0500,pouch backpack,2,,,,,,,,,,,,
+junk,48,CHOKER,139,75,0,0x0504,neck pouch backpack,2,,,,,,,,,,,,
+junk,49,LOCK PICKS,192,77,0,0x0500,pouch backpack,0,,,,,,,,,,,,
+junk,50,MAGNIFIER,193,78,0,0x0500,pouch backpack,2,,,,,,,,,,,,
+junk,51,ZOKATHRA SPELL,197,74,0,0x0000,,0,,,,,,,,,,,,
+junk,52,BONES,198,41,0,0x0400,backpack,0,,,,,,,,,,,,

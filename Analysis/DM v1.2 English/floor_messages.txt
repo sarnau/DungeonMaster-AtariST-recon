@@ -1,0 +1,34 @@
+Dungeon Master v1.2 English - 6 floor message texts
+Visible TEXT things on non-wall squares. Stepping onto the square prints the
+text in the message area (SENSOR.C:428), decoded as C1_TEXT_TYPE_MESSAGE where
+code 28 becomes a space rather than a newline.
+
+--- level 0 (1,4) on corridor, cell 0, text thing 31  [invisible until a sensor sets it]
+    message  : WELCOME BACK BRAVE ADVENTURERS.
+    as stored: WELCOME BACK | BRAVE | ADVENTURERS.
+    sensors  : party possession (effect set, once only)
+
+--- level 0 (9,1) on teleporter, cell 0, text thing 118
+    message  : IT IS TOO BAD YOU DID NOT DISCOVER THE TRUE SECRET OF THE FIRESTAFF. NOW THAT I HAVE IT I HAVE NO FURTHER NEED FOR YOU!
+    as stored: IT IS TOO BAD YOU | DID NOT DISCOVER | THE TRUE SECRET | OF THE FIRESTAFF. | NOW THAT I HAVE | IT I HAVE NO | FURTHER NEED FOR | YOU!
+    sensors  : party (effect hold); theron/party/creature/object (effect set)
+
+
+=== ENDGAME SEQUENCE - level 12, square (0,0) ===
+STARTND2.C collects every TEXT thing at (0,0) of the final map and prints them
+in the order given by their first letter, which is overwritten with a newline
+before printing. All four are invisible; the endgame decodes them with
+MASK0x8000_DECODE_EVEN_IF_INVISIBLE.
+
+[A] text thing 102
+    THANK YOU MY FRIENDS.  YOU HAVE BANISHED CHAOS AND REJECTED THE FALSE PATH OF UNCOMPROMISING ORDER.
+
+[B] text thing 104
+    ONLY BY LEARNING THE TRUTH AND SEEKING THE PATH OF BALANCE DID YOU GUESS THE TRUE NATURE OF THE FIRESTAFF.
+
+[C] text thing 93
+    BY YOUR BRAVE DEEDS I AM MADE WHOLE AGAIN AND HARMONY IS RESTORED TO THE WORLD.
+
+[D] text thing 119
+    YOUR NAMES WILL BE RECORDED IN THE GREAT HALL AND REMEMBERED BY THE FUTURE GENERATIONS YOU HAVE MADE POSSIBLE.
+

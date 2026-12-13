@@ -1,0 +1,26 @@
+index,runes,name,skill,kind,type,target,baseRequiredSkillLevel,levelLO,levelMON,freezeTicks,mana_LO,mana_UM,mana_ON,mana_EE,mana_PAL,mana_MON,chars,attributes
+0,YA IR,Shield,Defend,other,4,PARTY SHIELD,2,3,8,30,10,15,21,26,32,37,102 111,0x7843
+1,YA BRO ROS,Footprints,Earth,other,6,FOOTPRINTS,1,2,7,18,12,18,25,31,38,44,102 112 115,0x4863
+2,OH EW SAR,Invisibility,Air,other,3,INVISIBILITY,3,4,9,45,17,25,35,43,53,61,104 109 119,0xB433
+3,OH VEN,Poison Cloud,Water,projectile,7,POISON CLOUD,3,4,9,27,9,14,19,24,29,34,104 108,0x6C72
+4,OH EW RA,Thieves' Eye,Earth,other,2,THIEVES EYE,3,4,9,33,16,24,33,41,50,58,104 109 118,0x8423
+5,OH KATH RA,Lightning Bolt,Air,projectile,2,LIGHTNING BOLT,4,5,10,30,17,26,35,44,53,62,104 110 118,0x7822
+6,OH IR RA,Light,Air,other,0,LIGHT,4,5,10,22,18,27,37,46,56,65,104 111 118,0x5803
+7,FUL,Torch,Fire,other,5,MAGIC TORCH,1,2,7,15,6,9,13,16,20,23,105,0x3C53
+8,FUL IR,Fireball,Fire,projectile,0,FIREBALL,3,4,9,42,13,19,27,33,41,47,105 111,0xA802
+9,FUL BRO KU,Strength potion,Heal,potion,7,KU POTION,4,5,10,15,15,22,31,38,47,54,105 112 114,0x3C71
+10,FUL BRO NETA,Fire Shield,Defend,other,8,FIRE SHIELD,4,5,10,28,17,25,35,43,53,61,105 112 117,0x7083
+11,DES EW,Harm Non-Material,Earth,projectile,3,HARM NON-MATERIAL,1,2,7,20,12,18,25,31,38,44,106 109,0x5032
+12,DES VEN,Poison Bolt,Water,projectile,6,POISON BOLT,1,2,7,16,11,17,23,29,35,41,106 108,0x4062
+13,DES IR SAR,Darkness,Defend,other,1,DARKNESS,1,2,7,12,21,31,43,53,65,75,106 111 119,0x3013
+14,ZO,Open Door,Air,projectile,4,OPEN DOOR,1,2,7,15,8,12,17,21,26,30,107,0x3C42
+15,YA BRO,Shield potion,Defend,potion,12,YA POTION,2,3,8,25,10,15,21,26,32,37,102 112,0x64C1
+16,YA,Stamina potion,Heal,potion,11,MA POTION,2,3,8,15,3,5,7,9,11,13,102,0x3CB1
+17,YA BRO DAIN,Wisdom potion,Heal,potion,8,DANE POTION,4,5,10,15,13,19,27,33,41,47,102 112 116,0x3C81
+18,YA BRO NETA,Vitality potion,Heal,potion,9,NETA POTION,4,5,10,15,14,21,29,36,44,51,102 112 117,0x3C91
+19,VI,Health potion,Heal,potion,14,VI POTION,1,2,7,32,4,6,9,11,14,16,103,0x80E1
+20,VI BRO,Antidote potion,Heal,potion,10,BRO POTION,1,2,7,26,11,16,23,28,35,40,103 112,0x68A1
+21,OH BRO ROS,Dexterity potion,Heal,potion,6,ROS POTION,4,5,10,15,14,21,29,36,44,51,104 112 115,0x3C61
+22,ZO BRO RA,Mana potion,Priest,potion,13,EE POTION,3,4,9,63,21,31,43,53,65,75,107 112 118,0xFCD1
+23,ZO VEN,Poison potion,Water,potion,3,VEN POTION,2,3,8,30,12,18,25,31,38,44,107 108,0x7831
+24,ZO KATH RA,Zokathra,Wizard,other,7,ZOKATHRA,0,1,6,15,20,30,41,51,62,72,107 110 118,0x3C73

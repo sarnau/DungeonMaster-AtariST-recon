@@ -1,0 +1,28 @@
+type,name,attackType,baseHealth,attack,defense,dexterity,poisonAttack,movementTicks,attackTicks,sightRange,smellRange,attackRange,experience,wariness,fearResistance,fireResistance,poisonResistance,size,height,nonMaterial,levitation,archenemy,nightVision,seeInvisible,sideAttack,preferBackRow,attackAnyChampion,dropFixedPossessions,keepThrownSharp,woundHead,woundTorso,woundLegs,woundFeet,behaviorTicks,nonAttackAspectTicks,attackAspectTicks,attackSoundOrdinal,aspect
+0,Giant Scorpion / Scorpion,sharp,150,150,55,55,240,8,20,3,1,1,9,2,9,7,8,full square,1,0,0,0,0,0,0,0,0,0,1,15,4,13,0,4,5,2,4,0
+1,Swamp Slime / Slime Devil,blunt,110,80,20,20,15,15,32,2,1,3,3,3,10,4,14,quarter square,1,0,0,0,0,0,0,0,0,0,1,15,4,12,1,4,8,3,0,1
+2,Giggler,normal,10,10,50,110,0,3,5,6,3,1,1,7,0,3,2,quarter square,2,0,0,0,0,0,0,0,1,0,1,15,2,13,0,2,2,2,6,2
+3,Wizard Eye / Flying Eye,magic,40,58,30,80,0,10,21,10,2,3,6,9,10,3,11,quarter square,1,0,1,0,0,0,1,0,1,0,1,15,1,9,0,3,1,1,0,3
+4,Pain Rat / Hellhound,sharp,101,90,45,65,0,9,8,4,5,1,8,5,15,3,10,half square,2,0,0,0,0,0,0,0,0,1,1,15,9,14,3,3,4,1,1,4
+5,Ruster,blunt,60,30,100,30,0,20,18,2,2,1,3,4,3,8,5,half square,3,0,0,0,0,0,0,0,0,0,1,15,13,15,6,5,6,2,0,5
+6,Screamer,psychic,165,5,5,5,0,120,10,1,1,1,0,1,15,6,7,quarter square,2,0,0,0,0,0,1,1,0,1,1,15,8,12,4,2,15,2,3,6
+7,Rock / Rockpile,sharp,50,40,170,10,5,185,15,3,4,1,5,2,12,14,6,quarter square,2,0,0,0,0,0,0,0,0,1,0,15,9,13,3,4,15,1,0,7
+8,Ghost / Rive,psychic,30,55,15,80,0,11,16,3,4,1,6,4,6,12,15,quarter square,0,1,1,0,1,1,1,0,0,0,0,15,3,11,0,6,1,1,2,8
+9,Stone Golem,blunt,120,219,240,35,0,21,14,3,0,1,11,3,15,15,15,full square,1,0,0,0,0,0,0,0,0,1,0,15,2,9,0,3,15,4,7,9
+10,Mummy,blunt,33,20,25,40,0,17,12,4,2,1,4,5,9,1,15,quarter square,1,0,0,0,1,0,0,0,0,0,1,15,2,11,0,3,8,4,2,10
+11,Black Flame,fire,80,105,45,60,0,255,8,4,3,1,5,5,10,15,15,full square,1,1,0,0,1,1,1,0,0,0,0,15,9,13,5,4,1,1,0,11
+12,Skeleton,sharp,20,22,22,80,0,7,7,3,0,1,5,6,9,6,15,quarter square,1,0,0,0,1,0,0,0,0,1,0,15,3,10,0,2,3,1,8,12
+13,Couatl,sharp,39,90,42,88,100,5,10,3,3,1,7,5,3,3,6,full square,1,0,1,0,1,0,0,0,0,0,1,15,3,10,0,2,1,1,0,13
+14,Vexirk,magic,44,75,47,90,0,10,20,5,3,4,9,13,5,5,3,quarter square,3,0,1,0,0,0,0,1,1,0,1,15,6,13,0,4,6,6,0,14
+15,Magenta Worm / Worm,sharp,70,45,72,35,35,18,19,1,10,1,5,1,10,9,11,half square,3,0,0,0,0,0,0,0,0,1,0,15,12,15,5,3,5,2,5,15
+16,Trolin / Ant Man,blunt,20,25,28,41,0,13,8,3,3,1,1,2,4,2,3,quarter square,1,0,0,0,0,0,0,0,0,1,1,15,3,12,0,2,3,3,7,16
+17,Giant Wasp / Muncher,sharp,8,28,180,150,20,1,16,2,4,1,9,1,15,0,0,quarter square,1,0,1,0,0,0,0,0,0,0,1,15,1,7,0,2,1,1,0,17
+18,Animated Armour / Deth Knight,sharp,60,105,140,70,0,14,6,5,0,1,10,7,15,15,15,quarter square,1,0,0,0,0,0,0,0,0,1,0,15,3,10,0,3,4,1,8,18
+19,Materializer / Zytaz,magic,33,61,15,65,0,5,18,8,2,3,12,10,7,5,15,quarter square,0,1,1,0,0,0,0,0,0,0,0,15,4,12,0,7,1,1,0,19
+20,Water Elemental,blunt,144,66,75,50,0,25,25,1,3,1,6,7,7,10,14,full square,1,1,0,0,1,0,1,1,1,0,0,15,9,13,3,5,4,3,0,20
+21,Oitu,sharp,77,130,33,60,0,7,15,2,5,1,9,6,6,5,8,full square,1,0,0,0,0,0,0,0,0,0,0,15,3,12,0,4,2,2,3,21
+22,Demon,blunt,100,100,68,75,0,10,14,4,3,4,13,11,15,5,10,quarter square,1,0,0,0,1,0,0,0,0,0,1,15,2,9,0,4,2,1,0,22
+23,Lord Chaos,magic,180,210,255,130,0,12,22,9,3,6,15,15,3,11,15,full square,1,0,1,1,1,1,0,1,0,0,0,15,5,11,2,4,6,5,0,23
+24,Red Dragon,sharp,255,255,110,70,0,13,28,5,6,3,15,11,7,12,6,full square,1,0,0,0,0,0,0,1,0,1,1,15,3,12,0,5,4,4,1,24
+25,Lord Order,magic,180,210,255,130,0,12,22,9,3,6,15,15,3,11,15,full square,1,0,1,1,1,1,0,1,0,0,0,15,5,11,2,4,6,5,0,25
+26,Grey Lord,magic,180,210,255,130,0,12,22,9,3,6,15,15,3,11,15,full square,1,0,1,1,1,1,0,1,0,0,0,15,5,11,2,4,6,5,0,26

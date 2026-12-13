@@ -1,0 +1,196 @@
+kind,v1.0a,v1.0b,v1.1,v1.2E
+door,169,169,170,170
+teleporter,178,179,179,179
+text,91,91,91,91
+sensor,678,679,683,683
+creature group,178,178,182,182
+weapon    EYE OF TIME,2,2,1,1
+weapon    STORMRING,1,1,1,1
+weapon    TORCH,22,22,22,22
+weapon    FLAMITT,1,1,1,1
+weapon    STAFF OF CLAWS,1,1,1,1
+weapon    BOLT BLADE,1,1,1,1
+weapon    FURY,1,1,1,1
+weapon    THE FIRESTAFF,1,1,1,1
+weapon    DAGGER,5,5,5,5
+weapon    FALCHION,3,3,3,3
+weapon    SWORD,2,2,2,2
+weapon    RAPIER,1,1,1,1
+weapon    SABRE,2,2,2,2
+weapon    SAMURAI SWORD,1,1,1,1
+weapon    DELTA,1,1,1,1
+weapon    DIAMOND EDGE,1,1,1,1
+weapon    VORPAL BLADE,2,2,2,2
+weapon    THE INQUISITOR,1,1,1,1
+weapon    AXE,2,2,2,2
+weapon    HARDCLEAVE,1,1,1,1
+weapon    MACE,1,1,1,1
+weapon    MACE OF ORDER,1,1,1,1
+weapon    MORNINGSTAR,2,2,2,2
+weapon    CLUB,2,2,2,2
+weapon    BOW,2,2,2,2
+weapon    CROSSBOW,1,1,1,1
+weapon    ARROW,8,8,8,8
+weapon    SLAYER,4,4,4,4
+weapon    SLING,1,1,2,2
+weapon    ROCK,1,1,3,3
+weapon    POISON DART,5,5,5,5
+weapon    THROWING STAR,7,7,7,7
+weapon    STAFF,1,2,2,2
+weapon    WAND,2,2,2,2
+weapon    TEOWAND,1,1,1,1
+weapon    YEW STAFF,2,2,2,2
+weapon    STAFF OF MANAR,1,1,1,1
+weapon    SNAKE STAFF,1,1,1,1
+weapon    DRAGON SPIT,1,1,1,1
+weapon    SCEPTRE OF LYF,1,1,1,1
+weapon    HORN OF FEAR,1,1,1,1
+weapon    SPEEDBOW,1,1,1,1
+weapon    THE FIRESTAFF,1,1,1,1
+armour    CLOAK OF NIGHT,1,1,1,1
+armour    BARBARIAN HIDE,2,2,2,2
+armour    SANDALS,7,8,8,8
+armour    LEATHER BOOTS,6,6,6,6
+armour    ROBE,2,2,2,2
+armour    ROBE,2,2,2,2
+armour    FINE ROBE,1,1,1,1
+armour    FINE ROBE,1,1,1,1
+armour    KIRTLE,1,1,1,1
+armour    SILK SHIRT,3,3,3,3
+armour    TABARD,2,2,2,2
+armour    GUNNA,3,3,3,3
+armour    ELVEN DOUBLET,3,3,3,3
+armour    ELVEN HUKE,2,2,2,2
+armour    ELVEN BOOTS,2,2,2,2
+armour    LEATHER JERKIN,8,8,8,8
+armour    LEATHER PANTS,10,10,10,10
+armour    SUEDE BOOTS,4,4,4,4
+armour    BLUE PANTS,2,3,3,3
+armour    TUNIC,2,3,3,3
+armour    GHI,1,1,1,1
+armour    GHI TROUSERS,2,2,2,2
+armour    CALISTA,1,1,1,1
+armour    CROWN OF NERRA,1,1,1,1
+armour    BEZERKER HELM,3,3,3,3
+armour    HELMET,3,3,3,3
+armour    BASINET,1,1,1,1
+armour    BUCKLER,1,1,1,1
+armour    HIDE SHIELD,1,1,1,1
+armour    WOODEN SHIELD,1,1,1,1
+armour    SMALL SHIELD,1,1,1,1
+armour    MAIL AKETON,4,4,4,4
+armour    LEG MAIL,2,2,2,2
+armour    MITHRAL AKETON,1,1,1,1
+armour    MITHRAL MAIL,1,1,1,1
+armour    CASQUE 'N COIF,2,2,2,2
+armour    HOSEN,3,3,3,3
+armour    ARMET,1,1,1,1
+armour    TORSO PLATE,2,2,2,2
+armour    LEG PLATE,1,1,1,1
+armour    FOOT PLATE,2,2,2,2
+armour    LARGE SHIELD,2,2,2,2
+armour    HELM OF LYTE,1,1,1,1
+armour    PLATE OF LYTE,1,1,1,1
+armour    POLEYN OF LYTE,1,1,1,1
+armour    GREAVE OF LYTE,1,1,1,1
+armour    SHIELD OF LYTE,1,1,1,1
+armour    HELM OF DARC,1,1,1,1
+armour    PLATE OF DARC,1,1,1,1
+armour    POLEYN OF DARC,1,1,1,1
+armour    GREAVE OF DARC,1,1,1,1
+armour    SHIELD OF DARC,1,1,1,1
+armour    FLAMEBAIN,1,1,1,1
+armour    BOOTS OF SPEED,4,4,4,4
+armour    HALTER,2,2,2,2
+scroll    ?24,1,1,1,1
+scroll    ?25,1,1,1,1
+scroll    ?26,1,1,1,1
+scroll    ?33,1,1,1,1
+scroll    ?35,1,1,1,1
+scroll    ?36,1,1,1,1
+scroll    ?38,1,1,1,1
+scroll    ?39,1,1,1,1
+scroll    ?41,1,1,1,1
+scroll    ?44,1,1,1,1
+scroll    ?46,1,1,1,1
+scroll    ?49,1,1,1,1
+scroll    ?50,1,1,1,1
+scroll    ?56,1,1,1,1
+scroll    ?58,1,1,1,1
+scroll    ?62,1,1,1,1
+scroll    ?63,1,1,1,1
+scroll    ?64,1,1,1,1
+scroll    ?65,1,1,1,1
+scroll    ?66,1,1,1,1
+scroll    ?76,1,1,1,1
+scroll    ?80,1,1,1,1
+scroll    ?83,1,1,1,1
+scroll    ?85,1,1,1,1
+scroll    ?90,1,1,1,1
+scroll    ?92,1,1,1,1
+scroll    ?97,1,1,1,1
+scroll    ?98,1,1,1,1
+scroll    ?100,1,1,1,1
+scroll    ?106,1,1,1,1
+scroll    ?109,1,1,1,1
+scroll    ?112,1,1,1,1
+scroll    ?121,1,1,1,1
+scroll    ?124,1,1,1,1
+potion    VEN POTION,7,7,7,7
+potion    ROS POTION,1,1,1,1
+potion    KU POTION,1,1,1,1
+potion    DANE POTION,1,1,1,1
+potion    NETA POTION,1,1,1,1
+potion    BRO POTION,2,2,2,2
+potion    YA POTION,4,4,4,4
+potion    VI POTION,5,5,5,5
+potion    WATER FLASK,4,4,4,4
+potion    FUL BOMB,12,12,12,12
+potion    EMPTY FLASK,15,15,15,15
+container CHEST,12,12,12,12
+junk      COMPASS,1,1,1,1
+junk      WATERSKIN,4,4,4,4
+junk      JEWEL SYMAL,1,1,1,1
+junk      ILLUMULET,2,2,2,2
+junk      ASHES,8,8,8,8
+junk      COPPER COIN,21,21,21,21
+junk      SILVER COIN,6,6,6,6
+junk      GOLD COIN,6,6,6,6
+junk      IRON KEY,8,8,8,8
+junk      KEY OF B,2,2,2,2
+junk      SOLID KEY,4,4,4,4
+junk      SQUARE KEY,1,1,1,1
+junk      TOURQUOISE KEY,1,1,1,1
+junk      CROSS KEY,2,2,2,2
+junk      SKELETON KEY,3,3,3,3
+junk      GOLD KEY,13,13,13,13
+junk      WINGED KEY,1,1,1,1
+junk      TOPAZ KEY,2,2,2,2
+junk      EMERALD KEY,1,1,1,1
+junk      RUBY KEY,1,1,1,1
+junk      RA KEY,4,4,4,4
+junk      MASTER KEY,1,1,1,1
+junk      BOULDER,8,8,8,8
+junk      BLUE GEM,5,5,5,5
+junk      ORANGE GEM,1,1,1,1
+junk      GREEN GEM,3,3,3,3
+junk      APPLE,26,26,26,26
+junk      CORN,14,14,14,14
+junk      BREAD,15,15,15,15
+junk      CHEESE,23,23,23,23
+junk      DRUMSTICK,30,30,30,30
+junk      DRAGON STEAK,1,1,1,1
+junk      GEM OF AGES,2,2,2,2
+junk      EKKHARD CROSS,1,1,1,1
+junk      MOONSTONE,2,2,2,2
+junk      THE HELLION,1,1,1,1
+junk      PENDANT FERAL,1,1,1,1
+junk      MAGICAL BOX,9,9,9,9
+junk      MAGICAL BOX,9,9,9,9
+junk      MIRROR OF DAWN,2,2,2,2
+junk      ROPE,2,2,2,2
+junk      RABBIT'S FOOT,4,4,4,4
+junk      CORBAMITE,2,2,2,2
+junk      CHOKER,2,2,2,2
+junk      LOCK PICKS,2,2,0,0
+junk      MAGNIFIER,2,2,2,2

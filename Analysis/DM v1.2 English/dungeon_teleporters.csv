@@ -1,0 +1,180 @@
+level,x,y,visible,open,targetLevel,targetMapIndex,targetX,targetY,targetSquare,sameLevel,rotation,absoluteRotation,scope,audible,sensorsTargeting
+0,1,3,0,0,0,0,9,1,teleporter,1,0,1,objects + groups + party,0,1
+0,9,1,0,0,0,0,9,1,teleporter,1,0,1,objects + groups + party,0,1
+1,13,16,1,1,1,1,14,14,corridor,1,0,0,objects,0,0
+1,18,21,0,1,1,1,19,21,corridor,1,0,0,groups,0,0
+1,20,4,0,1,1,1,19,4,corridor,1,0,0,groups,0,0
+1,26,29,1,1,1,1,25,29,corridor,1,0,0,objects + groups + party,1,0
+1,30,3,1,1,1,1,30,1,corridor,1,0,1,objects + groups + party,1,0
+1,31,1,1,1,1,1,29,4,corridor,1,90,1,objects + groups + party,1,0
+1,31,20,0,1,1,1,30,20,corridor,1,0,0,groups,0,0
+2,0,26,1,0,2,2,6,26,teleporter,1,0,0,objects + groups + party,0,2
+2,2,11,1,1,1,1,7,7,corridor,0,0,0,objects + groups + party,1,0
+2,2,26,1,0,2,2,8,26,teleporter,1,0,0,objects + groups + party,0,2
+2,3,4,0,1,2,2,3,4,teleporter,1,90,0,objects + groups + party,0,0
+2,3,6,0,1,2,2,3,6,teleporter,1,90,0,objects + groups + party,0,0
+2,3,8,0,1,2,2,3,8,teleporter,1,90,0,objects + groups + party,0,0
+2,4,26,1,0,2,2,10,26,teleporter,1,0,0,objects + groups + party,0,2
+2,4,28,1,1,2,2,10,28,corridor,1,0,0,objects + groups + party,1,1
+2,5,0,0,1,2,2,5,0,teleporter,1,270,0,objects + groups + party,0,0
+2,5,4,0,1,2,2,5,4,teleporter,1,180,1,objects + groups + party,0,0
+2,5,6,0,1,2,2,5,6,teleporter,1,90,0,objects + groups + party,0,0
+2,6,26,1,0,2,2,12,26,teleporter,1,0,0,objects + groups + party,0,2
+2,8,19,0,1,1,1,12,16,corridor,0,0,0,objects,0,0
+2,8,20,1,1,1,1,13,16,teleporter,0,0,0,objects + groups + party,1,0
+2,8,26,1,0,2,2,4,26,teleporter,1,0,0,objects + groups + party,0,2
+2,10,26,1,0,2,2,0,24,corridor,1,0,0,objects + groups + party,0,2
+2,12,26,1,0,2,2,2,26,teleporter,1,0,0,objects + groups + party,0,2
+2,16,4,1,0,2,2,17,4,corridor,1,0,0,objects,0,2
+2,19,8,1,1,1,1,24,4,corridor,0,0,0,objects + groups + party,1,0
+2,20,14,0,0,2,2,20,12,corridor,1,0,0,objects,0,2
+3,2,1,0,0,3,3,1,6,corridor,1,0,0,objects + groups + party,0,1
+3,3,1,0,0,3,3,2,6,corridor,1,0,0,objects + groups + party,0,1
+3,5,1,0,0,3,3,4,6,corridor,1,0,0,objects + groups + party,0,1
+3,6,1,0,0,3,3,5,6,corridor,1,0,0,objects + groups + party,0,1
+3,11,26,0,1,2,2,7,15,corridor,0,0,0,objects,0,0
+3,12,26,1,1,2,2,7,16,corridor,0,0,0,objects + groups + party,1,0
+3,15,18,1,0,3,3,29,6,corridor,1,0,0,objects + groups + party,1,1
+3,17,30,1,0,3,3,15,30,corridor,1,0,0,objects + groups + party,1,2
+3,21,16,1,1,2,2,16,6,corridor,0,0,0,objects + groups + party,1,0
+3,23,15,1,0,3,3,23,16,corridor,1,0,0,groups,1,1
+3,25,24,1,1,2,2,20,14,teleporter,0,0,0,objects + groups + party,1,0
+3,30,7,1,0,3,3,14,18,corridor,1,0,0,objects + groups + party,1,1
+4,2,3,1,1,3,3,7,3,corridor,0,0,0,objects + groups + party,1,0
+4,3,14,1,1,4,4,9,17,corridor,1,0,0,objects + groups + party,1,0
+4,3,16,1,1,4,4,5,17,corridor,1,0,0,objects + groups + party,1,0
+4,3,17,1,1,4,4,9,17,corridor,1,0,0,objects + groups + party,1,0
+4,3,19,1,1,4,4,9,17,corridor,1,0,0,objects + groups + party,1,0
+4,4,15,1,1,4,4,5,19,corridor,1,0,0,objects + groups + party,1,0
+4,4,17,1,1,4,4,3,18,corridor,1,0,0,objects + groups + party,1,0
+4,4,18,1,1,4,4,6,18,corridor,1,0,0,objects + groups + party,1,0
+4,4,19,1,1,4,4,3,18,corridor,1,0,0,objects + groups + party,1,0
+4,5,14,1,1,4,4,3,20,corridor,1,0,0,objects + groups + party,1,0
+4,5,16,1,1,4,4,4,14,corridor,1,0,0,objects + groups + party,1,0
+4,5,18,1,1,4,4,9,17,corridor,1,0,0,objects + groups + party,1,0
+4,6,0,0,1,4,4,6,0,teleporter,1,270,0,objects + groups + party,0,0
+4,6,14,1,1,4,4,3,15,corridor,1,0,0,objects + groups + party,1,0
+4,6,15,1,1,4,4,3,18,corridor,1,0,0,objects + groups + party,1,0
+4,6,17,1,1,4,4,3,18,corridor,1,0,0,objects + groups + party,1,0
+4,6,19,1,1,4,4,9,17,corridor,1,0,0,objects + groups + party,1,0
+4,7,15,1,1,4,4,3,18,corridor,1,0,0,objects + groups + party,1,0
+4,7,16,1,1,4,4,9,17,corridor,1,0,0,objects + groups + party,1,0
+4,7,17,1,1,4,4,3,18,corridor,1,0,0,objects + groups + party,1,0
+4,7,18,1,1,4,4,3,18,corridor,1,0,0,objects + groups + party,1,0
+4,8,14,1,1,4,4,9,17,corridor,1,0,0,objects + groups + party,1,0
+4,8,16,1,1,4,4,7,19,corridor,1,0,0,objects + groups + party,1,0
+4,8,18,1,1,4,4,9,17,corridor,1,0,0,objects + groups + party,1,0
+4,8,19,1,1,4,4,7,14,corridor,1,0,0,objects + groups + party,1,0
+4,11,0,0,1,4,4,10,0,corridor,1,0,0,groups,0,0
+4,18,5,0,1,4,4,19,6,corridor,1,0,0,groups,0,0
+4,24,14,0,1,4,4,22,14,corridor,1,0,0,objects + groups + party,0,1
+4,24,15,0,1,4,4,22,15,corridor,1,0,0,objects + groups + party,0,0
+4,24,16,0,1,4,4,22,16,corridor,1,0,0,objects + groups + party,0,0
+4,24,17,0,1,4,4,22,17,corridor,1,0,0,objects + groups + party,0,0
+4,24,18,0,1,4,4,22,18,corridor,1,0,0,objects + groups + party,0,0
+4,24,19,0,1,4,4,22,19,corridor,1,0,0,objects + groups + party,0,0
+4,24,20,0,1,4,4,22,20,corridor,1,0,0,objects + groups + party,0,0
+4,28,20,0,1,4,4,28,19,corridor,1,0,0,groups,0,0
+5,4,2,1,1,5,5,6,25,corridor,1,0,0,objects + groups + party,1,0
+5,6,24,1,1,5,5,3,1,corridor,1,0,0,objects + groups + party,1,0
+5,10,11,0,1,5,5,10,8,corridor,1,0,0,objects,0,0
+5,10,12,0,1,5,5,10,8,corridor,1,0,0,objects,0,0
+5,11,10,1,0,5,5,18,10,corridor,1,0,0,objects + groups + party,1,1
+5,12,10,1,0,5,5,18,10,corridor,1,0,0,objects + groups + party,1,1
+5,13,10,1,0,5,5,18,10,corridor,1,0,0,objects + groups + party,1,1
+5,14,10,1,0,5,5,18,10,corridor,1,0,0,objects + groups + party,1,1
+5,14,27,1,0,5,5,15,28,corridor,1,0,1,objects + groups + party,1,1
+5,15,5,1,1,4,4,15,10,corridor,0,0,0,objects + groups + party,1,0
+5,15,10,1,0,5,5,18,10,corridor,1,0,0,objects + groups + party,1,1
+5,15,23,0,1,5,5,15,22,corridor,1,0,0,groups,0,0
+5,16,10,1,0,5,5,18,10,corridor,1,0,0,objects + groups + party,1,1
+5,17,10,1,0,5,5,18,10,corridor,1,0,0,objects + groups + party,1,1
+5,18,5,0,1,5,5,19,4,teleporter,1,0,0,objects + groups + party,0,1
+5,19,4,0,0,5,5,19,5,teleporter,1,0,0,objects + groups + party,0,1
+5,19,5,0,0,5,5,18,5,teleporter,1,0,0,objects + groups + party,0,1
+5,19,6,0,0,5,5,19,5,teleporter,1,0,0,objects + groups + party,0,1
+5,21,4,1,0,5,5,21,7,corridor,1,0,0,objects + groups + party,1,1
+5,21,6,1,0,5,5,21,7,corridor,1,0,0,objects + groups + party,1,1
+6,12,17,0,1,6,6,13,17,corridor,1,270,1,groups,0,1
+6,15,26,1,1,5,5,15,25,corridor,0,0,0,objects + groups + party,1,0
+6,16,17,0,1,6,6,15,17,corridor,1,90,1,groups,0,1
+7,3,30,0,1,7,7,29,30,corridor,1,0,0,objects + groups + party,0,0
+7,6,6,1,1,7,7,6,6,teleporter,1,270,0,objects + groups + party,0,0
+7,6,12,1,1,7,7,6,12,teleporter,1,270,0,objects + groups + party,0,0
+7,9,2,1,1,7,7,9,2,teleporter,1,90,0,objects + groups + party,0,1
+7,9,17,1,1,7,7,9,17,teleporter,1,270,0,objects + groups + party,0,0
+7,14,0,1,1,7,7,14,0,teleporter,1,270,0,objects + groups + party,0,0
+7,14,22,1,1,7,7,14,22,teleporter,1,270,0,objects + groups + party,0,0
+7,17,22,1,1,7,7,17,22,teleporter,1,90,0,objects + groups + party,0,0
+7,17,26,1,1,7,7,17,26,teleporter,1,270,0,objects + groups + party,0,0
+7,18,0,1,1,7,7,18,0,teleporter,1,270,0,objects + groups + party,0,0
+7,18,12,1,1,7,7,18,12,teleporter,1,270,0,objects + groups + party,0,0
+7,22,26,1,1,7,7,22,26,teleporter,1,270,0,objects + groups + party,0,0
+7,27,6,1,1,7,7,27,6,teleporter,1,270,0,objects + groups + party,0,0
+7,27,17,1,1,7,7,27,17,teleporter,1,270,0,objects + groups + party,0,0
+8,2,30,0,1,8,8,2,30,teleporter,1,180,0,objects + groups + party,0,0
+8,12,5,0,1,8,8,12,6,corridor,1,0,0,groups,0,0
+8,21,1,0,1,8,8,20,1,corridor,1,0,0,groups,0,0
+8,21,6,0,1,8,8,21,5,corridor,1,0,0,groups,0,0
+8,23,21,1,1,7,7,15,18,corridor,0,0,0,objects + groups + party,1,0
+8,28,0,0,0,8,8,9,7,pit,1,0,0,objects + groups + party,0,1
+9,1,23,0,1,9,9,0,23,corridor,1,0,0,groups,0,1
+9,1,24,0,1,9,9,0,24,corridor,1,0,0,groups,0,1
+9,1,29,0,1,9,9,2,29,corridor,1,0,0,groups,0,1
+9,2,28,0,1,9,9,2,29,corridor,1,0,0,groups,0,0
+9,3,28,0,1,9,9,3,29,corridor,1,0,0,groups,0,1
+9,4,25,0,1,9,9,5,25,corridor,1,0,0,groups,0,0
+9,4,26,0,1,9,9,5,26,corridor,1,0,0,groups,0,0
+9,4,27,0,1,9,9,4,28,corridor,1,0,0,groups,0,0
+9,5,24,0,1,9,9,5,25,corridor,1,0,0,groups,0,1
+9,8,9,0,1,9,9,14,12,corridor,1,0,0,objects + groups + party,0,0
+9,8,11,0,1,9,9,14,12,corridor,1,0,0,objects + groups + party,0,0
+9,8,13,0,1,9,9,14,12,corridor,1,0,0,objects + groups + party,0,0
+9,10,12,0,1,9,9,14,12,corridor,1,0,0,objects + groups + party,0,0
+9,10,14,0,1,9,9,14,12,corridor,1,0,0,objects + groups + party,0,0
+9,12,9,0,1,9,9,14,12,corridor,1,0,0,objects + groups + party,0,0
+9,12,11,0,1,9,9,14,12,corridor,1,0,0,objects + groups + party,0,0
+9,12,13,0,1,9,9,14,12,corridor,1,0,0,objects + groups + party,0,0
+9,14,24,1,0,9,9,16,2,corridor,1,0,0,objects + party,1,1
+9,16,3,1,0,9,9,13,25,corridor,1,0,0,objects + party,1,1
+9,20,14,1,1,7,7,8,3,corridor,0,0,1,objects + groups + party,1,0
+9,22,14,0,0,9,9,22,15,teleporter,1,0,0,objects + groups + party,1,1
+9,22,15,0,0,9,9,22,16,teleporter,1,0,0,objects + groups + party,1,1
+9,22,16,0,0,9,9,22,17,teleporter,1,0,0,objects + groups + party,1,1
+9,22,17,0,0,9,9,22,18,teleporter,1,270,0,objects + groups + party,1,1
+9,22,18,0,0,9,9,23,18,teleporter,1,0,0,objects + groups + party,1,1
+9,23,14,0,0,9,9,22,14,teleporter,1,270,0,objects + groups + party,1,1
+9,23,18,0,0,9,9,24,18,teleporter,1,270,0,objects + groups + party,1,1
+9,24,14,0,0,9,9,23,14,teleporter,1,0,0,objects + groups + party,1,1
+9,24,15,0,0,9,9,24,14,teleporter,1,270,0,objects + groups + party,1,1
+9,24,16,0,0,9,9,24,15,teleporter,1,0,0,objects + groups + party,1,1
+9,24,17,0,0,9,9,24,16,teleporter,1,0,0,objects + groups + party,1,1
+9,24,18,0,0,9,9,24,17,teleporter,1,0,0,objects + groups + party,1,1
+9,25,16,1,1,9,9,15,12,corridor,1,90,1,objects + groups + party,1,0
+10,0,0,1,0,10,10,6,0,corridor,1,0,0,objects + groups + party,0,2
+10,0,8,1,0,10,10,0,2,corridor,1,0,0,objects + groups + party,0,2
+10,0,11,0,0,10,10,0,9,corridor,1,0,0,objects + groups + party,0,1
+10,1,12,0,0,10,10,3,1,corridor,1,0,0,objects + groups + party,0,1
+10,2,11,0,0,10,10,9,3,corridor,1,0,0,objects + groups + party,0,1
+10,3,12,0,0,10,10,11,6,corridor,1,0,0,objects + groups + party,0,1
+10,8,9,1,0,10,10,2,9,corridor,1,0,0,objects + groups + party,0,2
+10,9,1,1,0,10,10,9,7,corridor,1,0,0,objects + groups + party,0,2
+10,19,14,0,1,10,10,18,14,corridor,1,0,0,groups,0,0
+10,20,20,0,0,10,10,20,21,teleporter,1,180,1,objects + groups + party,1,1
+10,20,21,0,0,10,10,20,22,teleporter,1,0,0,objects + groups + party,1,1
+10,20,22,0,0,10,10,20,23,corridor,1,0,0,objects + groups + party,1,2
+10,21,20,0,0,10,10,20,20,teleporter,1,0,0,objects + groups + party,1,1
+10,22,20,0,0,10,10,21,20,teleporter,1,270,1,objects + groups + party,1,2
+10,22,21,0,0,10,10,22,20,teleporter,1,0,0,objects + groups + party,1,1
+10,22,22,0,0,10,10,22,21,teleporter,1,0,0,objects + groups + party,1,1
+10,22,23,0,0,10,10,22,22,teleporter,1,0,1,objects + groups + party,1,1
+11,6,7,0,1,11,11,6,6,corridor,1,0,0,groups,0,0
+11,18,1,0,1,11,11,18,2,corridor,1,0,0,groups,0,0
+11,24,26,0,1,11,11,24,25,corridor,1,0,0,groups,0,0
+12,1,11,1,1,11,11,12,27,corridor,0,0,0,objects + groups + party,1,0
+12,9,2,1,1,11,11,18,12,corridor,0,0,0,objects + groups + party,1,0
+12,10,11,0,1,12,12,13,12,corridor,1,0,0,groups,0,0
+12,10,13,0,1,12,12,13,12,corridor,1,0,0,groups,0,0
+12,11,11,0,1,12,12,12,11,corridor,1,0,0,groups,0,0
+12,11,13,0,1,12,12,12,13,corridor,1,0,0,groups,0,0
+13,23,1,0,0,12,12,5,9,corridor,0,0,0,objects + groups + party,0,1

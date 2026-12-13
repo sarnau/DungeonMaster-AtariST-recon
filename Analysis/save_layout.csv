@@ -1,0 +1,28 @@
+offset,size,section,group
+0,512,SAVE_HEADER,header
+512,128,GLOBAL_DATA,state
+640,960,ACTIVE_GROUP,state
+1600,3328,PARTY,state
+4928,5604,EVENTS,state
+10532,934,TIMELINE,state
+11466,44,DUNGEON_HEADER,dungeon
+11510,224,MAP[14],dungeon
+11734,824,ColumnsCumulativeSquareThingCount[412],dungeon
+12558,3964,SquareFirstThings[1982],dungeon
+16522,3498,TextData[1749],dungeon
+20020,680,ThingData DOOR x170,dungeon
+20700,1074,ThingData TELEPORTER x179,dungeon
+21774,500,ThingData TEXT x125,dungeon
+22274,5464,ThingData SENSOR x683,dungeon
+27738,4112,ThingData GROUP x257,dungeon
+31850,828,ThingData WEAPON x207,dungeon
+32678,964,ThingData ARMOUR x241,dungeon
+33642,140,ThingData SCROLL x35,dungeon
+33782,244,ThingData POTION x61,dungeon
+34026,96,ThingData CONTAINER x12,dungeon
+34122,1680,ThingData JUNK x420,dungeon
+35802,480,ThingData PROJECTILE x60,dungeon
+36282,200,ThingData EXPLOSION x50,dungeon
+36482,12366,RawMapData,dungeon
+48848,2,dungeon checksum,dungeon
+48850,0,end of file,-

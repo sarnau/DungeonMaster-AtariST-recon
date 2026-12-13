@@ -1,0 +1,47 @@
+type,name,icon,aspect,actionSet,class,classKind,weight,strength,kineticEnergy,shootAttack,projectileAspect,allowedSlots,slots,action1,action2,min2,charge2,action3,min3,charge3,placed,totalRecords,levels
+0,EYE OF TIME,16,38,43,130,magic/special,1,2,0,0,0,0x0500,pouch chest,PUNCH,FREEZE LIFE,0,1,,,,1,1,13
+1,STORMRING,18,38,7,131,magic/special,1,2,0,0,0,0x0500,pouch chest,SWING,LIGHTNING,3,1,,,,1,1,8
+2,TORCH,4,35,5,0,swing,11,8,2,0,0,0x0400,chest,SWING,,,,,,,23,23,0 1 2 3 4 5 6 7 8 9 11
+3,FLAMITT,14,37,6,112,magic/special,12,10,80,40,0,0x0400,chest,SWING,FIREBALL,7,1,,,,1,1,12
+4,STAFF OF CLAWS,20,11,8,129,magic/special,9,16,7,0,0,0x0040,quiver big,SLASH,BRANDISH,2,0,CONFUSE,3,1,1,1,4
+5,BOLT BLADE,23,12,9,113,magic/special,30,49,110,66,9,0x0040,quiver big,JAB,CHOP,0,0,LIGHTNING,4,1,1,1,6
+6,FURY,25,12,10,0,swing,47,55,20,0,9,0x0040,quiver big,CHOP,MELEE,2,0,FIREBALL,6,1,1,1,10
+7,THE FIRESTAFF,27,39,11,255,magic/special,24,25,10,255,0,0x0040,quiver big,PARRY,BRANDISH,3,0,FIRESHIELD,5,0,1,1,6
+8,DAGGER,32,17,12,2,throw,5,10,19,0,2,0x05C0,quiver big quiver small pouch chest,THROW,STAB,0,0,SLASH,2,0,5,5,0 1 4
+9,FALCHION,33,12,13,0,swing,33,30,8,0,9,0x0040,quiver big,SWING,PARRY,2,0,CHOP,3,0,3,3,1
+10,SWORD,34,12,13,0,swing,32,34,10,0,9,0x0040,quiver big,SWING,PARRY,2,0,CHOP,3,0,2,2,0 2
+11,RAPIER,35,12,14,0,swing,26,38,10,0,9,0x0040,quiver big,JAB,PARRY,1,0,THRUST,5,0,1,1,3
+12,SABRE,36,12,15,0,swing,35,42,11,0,9,0x0040,quiver big,SLASH,PARRY,1,0,MELEE,5,0,2,2,2 10
+13,SAMURAI SWORD,37,12,15,0,swing,36,46,12,0,9,0x0040,quiver big,SLASH,PARRY,1,0,MELEE,5,0,1,1,0
+14,DELTA,38,12,16,0,swing,33,50,14,0,9,0x0040,quiver big,CHOP,MELEE,5,0,THRUST,6,0,1,1,7
+15,DIAMOND EDGE,39,12,17,0,swing,37,62,14,0,9,0x0040,quiver big,STAB,CHOP,2,0,CLEAVE,5,0,1,1,10
+16,VORPAL BLADE,40,42,18,0,swing,30,48,13,0,0,0x0040,quiver big,JAB,CLEAVE,2,0,DISRUPT,4,0,2,2,5
+17,THE INQUISITOR,41,12,19,0,swing,39,58,15,0,9,0x0040,quiver big,SWING,THRUST,5,0,BERZERK,7,0,1,1,6
+18,AXE,42,13,20,2,throw,43,49,33,0,3,0x0040,quiver big,SWING,CHOP,0,0,MELEE,5,0,2,2,0 3
+19,HARDCLEAVE,43,13,21,2,throw,65,70,44,0,3,0x0040,quiver big,CHOP,CLEAVE,3,0,BERZERK,8,0,1,1,9
+20,MACE,44,21,22,0,swing,31,32,10,0,0,0x0040,quiver big,SWING,BASH,2,0,STUN,4,0,1,1,4
+21,MACE OF ORDER,45,21,22,0,swing,41,42,13,0,0,0x0040,quiver big,SWING,BASH,2,0,STUN,4,0,1,1,7
+22,MORNINGSTAR,46,33,23,0,swing,50,60,15,0,0,0x0440,quiver big chest,SWING,STUN,3,0,MELEE,6,0,2,2,10 11
+23,CLUB,47,43,24,0,swing,36,19,10,0,7,0x0040,quiver big,THROW,BASH,0,0,,,,2,2,0 1
+24,STONE CLUB,48,44,24,0,swing,110,44,22,0,6,0x0040,quiver big,THROW,BASH,0,0,,,,0,0,
+25,BOW,49,14,27,20,bow,10,1,50,50,0,0x0040,quiver big,SHOOT,,,,,,,2,2,0 3
+26,CROSSBOW,50,45,27,30,bow,28,1,180,120,0,0x0040,quiver big,SHOOT,,,,,,,1,1,5
+27,ARROW,51,16,26,10,throw,2,2,10,0,1,0x05C0,quiver big quiver small pouch chest,THROW,STAB,0,0,,,,8,8,0 1 2
+28,SLAYER,52,46,26,10,throw,2,2,28,0,5,0x05C0,quiver big quiver small pouch chest,THROW,STAB,0,0,,,,4,4,5 11
+29,SLING,53,11,27,39,sling,19,5,20,50,0,0x0440,quiver big chest,SHOOT,,,,,,,2,2,0 2
+30,ROCK,54,47,42,11,throw,10,6,18,0,0,0x05C0,quiver big quiver small pouch chest,THROW,,,,,,,3,4,1 6
+31,POISON DART,55,48,40,12,throw,3,7,23,0,8,0x05C0,quiver big quiver small pouch chest,THROW,STAB,0,0,,,,5,5,0 4
+32,THROWING STAR,56,49,42,1,throw,1,3,19,0,10,0x05C0,quiver big quiver small pouch chest,THROW,,,,,,,9,9,0 1 5 7
+33,STICK,57,50,5,0,swing,8,4,4,0,0,0x0040,quiver big,SWING,,,,,,,0,0,
+34,STAFF,58,11,5,129,magic/special,26,12,4,0,0,0x0040,quiver big,SWING,,,,,,,2,2,0 10
+35,WAND,59,31,28,130,magic/special,1,0,0,0,0,0x0540,quiver big pouch chest,CALM,SPELLSHIELD,2,1,HEAL,3,0,2,2,0 2
+36,TEOWAND,60,31,29,140,magic/special,2,1,20,0,0,0x0540,quiver big pouch chest,CALM,SPELLSHIELD,3,1,FIRESHIELD,4,1,1,1,3
+37,YEW STAFF,61,11,30,128,magic/special,35,18,6,0,0,0x0040,quiver big,PARRY,LIGHT,0,1,DISPELL,3,1,2,2,5 9
+38,STAFF OF MANAR,62,11,31,159,magic/special,29,0,4,0,0,0x0040,quiver big,SWING,DISPELL,3,1,FIRESHIELD,4,1,1,1,7
+39,SNAKE STAFF,63,11,32,131,magic/special,21,0,3,0,0,0x0040,quiver big,HEAL,CALM,2,0,BRANDISH,3,0,1,1,11
+40,THE CONDUIT,64,51,33,136,magic/special,33,0,7,0,0,0x0040,quiver big,SWING,LIGHTNING,2,1,WINDOW,4,1,0,0,
+41,DRAGON SPIT,65,32,5,132,magic/special,8,3,1,0,0,0x0440,quiver big chest,SWING,,,,,,,1,1,6
+42,SCEPTRE OF LYF,66,30,35,131,magic/special,18,9,4,0,0,0x0040,quiver big,PARRY,HEAL,3,0,LIGHT,4,1,1,1,6
+43,HORN OF FEAR,135,65,36,192,magic/special,8,1,1,0,0,0x0440,quiver big chest,BLOW HORN,,,,,,,1,1,3
+44,SPEEDBOW,143,45,27,26,bow,30,1,220,125,0,0x0040,quiver big,SHOOT,,,,,,,1,1,9
+45,THE FIRESTAFF,28,82,1,255,magic/special,36,100,50,255,0,0x0040,quiver big,INVOKE,FUSE,0,0,FLUXCAGE,0,0,1,1,13

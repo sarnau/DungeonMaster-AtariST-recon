@@ -1,0 +1,39 @@
+event,name,handler,subsystem,description
+0,NONE,—,system,free slot marker
+1,DOOR_ANIMATION,F241,doors,"door opens/closes one quarter, re-queues itself"
+2,DOOR_DESTRUCTION,F243,doors,"sets door state 5, permanently inert"
+5,CORRIDOR,F245,sensors and squares,floor sensor fired at a corridor square
+6,WALL,F248,sensors and squares,"wall sensor: and/or gate, countdown, launchers"
+7,FAKEWALL,F242,sensors and squares,open/close; refuses to close on party or creature
+8,TELEPORTER,F250,sensors and squares,"open/close, then moves everything on the square"
+9,PIT,F251,sensors and squares,"open/close, then drops everything on the square"
+10,DOOR,F244,doors,schedules the door animation
+11,ENABLE_CHAMPION_ACTION,F253,champions,action cooldown expires; refills quiver
+12,HIDE_DAMAGE_RECEIVED,F254,champions,clears the red damage flash
+13,VI_ALTAR_REBIRTH,F255,champions,three-step resurrection at a Vi altar
+20,PLAY_SOUND,—,system,deferred sound request
+22,COPYPROTECTIONE,—,system,copy protection check
+24,REMOVE_FLUXCAGE,—,spell timers,fluxcage expires
+25,EXPLOSION,F220,projectiles,explosion animation step
+29,GROUP_REACTION_DANGER_ON_SQUARE,F209,creatures,creature AI reaction
+30,GROUP_REACTION_HIT_BY_PROJECTILE,F209,creatures,creature AI reaction
+31,GROUP_REACTION_PARTY_IS_ADJACENT,F209,creatures,creature AI reaction
+32,UPDATE_ASPECT_GROUP,F209,creatures,group animation frame
+33,UPDATE_ASPECT_CREATURE_0..3,F209,creatures,per-creature animation while attacking
+37,UPDATE_BEHAVIOR_GROUP,F209,creatures,group AI think
+38,UPDATE_BEHAVIOR_CREATURE_0..3,F209,creatures,per-creature AI while attacking
+48,MOVE_PROJECTILE_IGNORE_IMPACTS,F219,projectiles,"first step only, ignores impact"
+49,MOVE_PROJECTILE,F219,projectiles,projectile advances one square
+53,WATCHDOG,F256,system,re-arms itself; keeps the queue non-empty
+60,MOVE_GROUP_SILENT,F252,creatures,group moves without sound
+61,MOVE_GROUP_AUDIBLE,F252,creatures,group moves with sound
+65,ENABLE_GROUP_GENERATOR,F246,sensors and squares,generator sensor re-arms
+70,LIGHT,F257,spell timers,light spell / torch level decays
+71,INVISIBILITY,—,spell timers,spell expires
+72,CHAMPION_SHIELD,—,spell timers,spell expires
+73,THIEVES_EYE,—,spell timers,spell expires
+74,PARTY_SHIELD,—,spell timers,spell expires
+75,POISON_CHAMPION,—,champions,poison tick
+77,SPELLSHIELD,—,spell timers,spell expires
+78,FIRESHIELD,—,spell timers,spell expires
+79,FOOTPRINTS,—,spell timers,footprints fade

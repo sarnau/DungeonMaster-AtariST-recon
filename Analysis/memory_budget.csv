@@ -1,0 +1,34 @@
+allocatedIn,structure,bytes
+F475 MEMORY_Initialize,FloppyDiskReadBuffer,1024
+F475 MEMORY_Initialize,Blocks[563+712],5100
+F475 MEMORY_Initialize,DerivedBitmapBlockIndices[730],1460
+F475 MEMORY_Initialize,DerivedBitmapByteCount[730],1460
+F479 ReadGraphicsDatHeader,GraphicCompressedByteCount[563],1126
+F479 ReadGraphicsDatHeader,GraphicDecompressedByteCount[563],1126
+F479 ReadGraphicsDatHeader,Graphics[563],2252
+F479 ReadGraphicsDatHeader,NativeBitmapBlockIndices[563],1126
+F479 ReadGraphicsDatHeader,Graphic_DialogBox,240
+F460 InitializeGraphicData,Bitmap_Ceiling 224x29,3248
+F460 InitializeGraphicData,Bitmap_Floor 224x70,7840
+F460 InitializeGraphicData,Bitmap_WallSet[15],36048
+F460 InitializeGraphicData,Bitmap_Viewport 224x136,15232
+F066 MOUSE_Initialize,mouse pointer bitmaps x6,1952
+F031 OBJECT_LoadNames,object icon bitmap 16x16,128
+F031 OBJECT_LoadNames,object names buffer,2046
+F054 TEXT_Initialize,message row bitmap 320x7,1120
+F054 TEXT_Initialize,font bitmap 1024x6 @1bpp,768
+F233 TIMELINE_Initialize,Events[467],5604
+F233 TIMELINE_Initialize,Timeline[467],934
+F196 InitializeActiveGroups,ActiveGroups[60],960
+F434 LoadDungeon,DungeonHeader,44
+F434 LoadDungeon,DungeonMaps[14],224
+F434 LoadDungeon,MapsFirstColumnIndex[14],28
+F434 LoadDungeon,ColumnsCumulative[412],824
+F434 LoadDungeon,SquareFirstThings[1982],3964
+F434 LoadDungeon,TextData[1749],3498
+F434 LoadDungeon,"ThingData, 13 pools",16462
+F434 LoadDungeon,RawMapData,12366
+F434 LoadDungeon,DungeonMapData pointers,1704
+F461 (only if LargeHeapMemory),flipped wall bitmaps x5,26936
+,TOTAL,156844
+,TOTAL without flipped wall bitmaps,129908

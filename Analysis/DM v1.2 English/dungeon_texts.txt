@@ -1,0 +1,758 @@
+Dungeon Master v1.2 English - all 125 TEXT things from DUNGEON.DAT
+Decoded with the 5-bit codec (DUNGEON.C F168), scroll separator = newline.
+
+=== text   0  wordOffset=   0  visible=0  level 0 (6,13) on corridor  [champion definition]
+DAROOU
+
+
+M
+AAGEACIKAAAG
+CDDCBOCDCNBOCN
+DADAAAAAAAAAAABB
+
+=== text   1  wordOffset=  19  visible=0  level 0 (7,9) on corridor  [champion definition]
+HALK
+THE BARBARIAN
+
+M
+AAFKACOOAAAA
+CIDHCLBOCOCGDA
+EAEAAAAAAAAAAAAA
+
+=== text   2  wordOffset=  41  visible=0  level 0 (7,13) on corridor  [champion definition]
+WU TSE
+SON OF HEAVEN
+
+F
+AACNABNGAABE
+CICGCDDFCNCPCI
+AAAABCADCBEDAAAA
+
+=== text   3  wordOffset=  64  visible=0  level 0 (7,16) on corridor  [champion definition]
+AZIZI
+JOHARI
+
+F
+AADNADACAAAH
+CPCPDACKCNBOCD
+CBDACCDDAAAAAAAA
+
+=== text   4  wordOffset=  85  visible=1  level 0 (8,5) on wall  [wall inscription]
+HALL OF
+CHAMPIONS
+
+=== text   5  wordOffset=  91  visible=0  level 0 (8,15) on corridor  [champion definition]
+LEIF
+THE VALIANT
+
+M
+AAELACLMAAAH
+CDCOCICHDCCNCN
+DCCAAAAAACBBAAAA
+
+=== text   6  wordOffset= 112  visible=0  level 0 (9,7) on corridor  [champion definition]
+ELIJA
+LION OF YAITOPYA
+
+M
+AADMACEEAABG
+DCCKCICKCEDFCI
+BBCAAAAACBECAAAA
+
+=== text   7  wordOffset= 136  visible=0  level 0 (9,9) on corridor  [champion definition]
+SYRA
+CHILD OF NATURE
+
+F
+AADFACNAAAAP
+DHCGCDCLCNCKCI
+AAAAAAAAADBBACDD
+
+=== text   8  wordOffset= 159  visible=0  level 0 (9,13) on corridor  [champion definition]
+TIGGY
+TAMAL
+
+F
+AABJABMCAACD
+CNBOCNDCCDDLCI
+AAAABDBBBAAACDDC
+
+=== text   9  wordOffset= 179  visible=0  level 0 (10,4) on corridor  [champion definition]
+IAIDO
+RUYITO CHIBURI
+
+M
+AADAACIKAAAL
+CICLDHCICDCNDC
+CDACAAAABBBCAAAA
+
+=== text  10  wordOffset= 202  visible=0  level 0 (10,5) on corridor  [champion definition]
+ZED
+DUKE OF BANVILLE
+
+M
+AADMACFIAAAK
+DKCICICIDCCICI
+CBBCCBCBBCBBBCBB
+
+=== text  11  wordOffset= 225  visible=0  level 0 (11,10) on corridor  [champion definition]
+GANDO
+THURFOOT
+
+M
+AACHACHGAABK
+DCCHCNCPCBDACL
+AAAADACDAAAABCBC
+
+=== text  12  wordOffset= 246  visible=1  level 5 (17,9) on wall  [wall inscription]
+TEST YOUR
+STRENGTH
+
+=== text  13  wordOffset= 253  visible=1  level 1 (28,28) on wall  [wall inscription]
+NONE SHALL
+PASS
+
+=== text  14  wordOffset= 259  visible=0  level 0 (11,15) on corridor  [champion definition]
+STAMM
+BLADECASTER
+
+M
+AAELADCAAAAA
+CDDECLCDDCCDDH
+DECCAAAAAAAAAAAA
+
+=== text  15  wordOffset= 281  visible=0  level 0 (12,9) on corridor  [champion definition]
+LINFLAS
+
+
+M
+AAEBABPEAAAM
+CNCNCNCPCDDCCD
+ABCEAABAABAAABCC
+
+=== text  16  wordOffset= 300  visible=0  level 0 (12,13) on corridor  [champion definition]
+WUUF
+THE BIKA
+
+F
+AACIABPEAABO
+DMCBDJCNCICDCI
+AAAABCDEADCBAAAA
+
+=== text  17  wordOffset= 320  visible=0  level 0 (13,12) on corridor  [champion definition]
+LEYLA
+SHADOWSEEK
+
+F
+AADAACFIAAAD
+DCCIDFCNCPCNCD
+AAAADDDEAAAAAAAA
+
+=== text  18  wordOffset= 342  visible=0  level 0 (13,14) on corridor  [champion definition]
+MOPHUS
+THE HEALER
+
+M
+AADHACCGAABD
+CICKCDCIDACICN
+AAAAAAAACEDCAAAA
+
+=== text  19  wordOffset= 364  visible=0  level 0 (14,3) on corridor  [champion definition]
+CHANI
+SAYYADINA SIHAYA
+
+F
+AACPACJOAABB
+DJCFCPDJCFCPCF
+BDACAAAAAAAADCDB
+
+=== text  20  wordOffset= 388  visible=0  level 0 (14,6) on corridor  [champion definition]
+BORIS
+WIZARD OF BALDOR
+
+M
+AACDACIKAABM
+BJCDCNDHCICNCI
+AAAADCBAAAAACDDD
+
+=== text  21  wordOffset= 412  visible=0  level 0 (14,12) on corridor  [champion definition]
+SONJA
+SHE DEVIL
+
+F
+AAEBACLMAAAC
+CIDGCNCHDBCICI
+DECDAAAAAAAAAAAA
+
+=== text  22  wordOffset= 434  visible=0  level 0 (15,4) on corridor  [champion definition]
+HAWK
+THE FEARLESS
+
+M
+AAEGADFCAAAK
+CICNCDCGDHCDCD
+CAACAAAAADADAAAA
+
+=== text  23  wordOffset= 456  visible=0  level 0 (16,8) on corridor  [champion definition]
+ALEX
+ANDER
+
+M
+AADCACDKAAAN
+CPCMDHCNCICDCI
+AAAADCDCAAAACCBC
+
+=== text  24  wordOffset= 476  visible=1  level 3 (26,20) floor  [scroll 6]
+YA BRO
+CREATES A
+MAGICAL SHIELD
+POTION
+
+=== text  25  wordOffset= 489  visible=1  level 1 (27,29) in chest  [scroll 23]
+DRINK THESE TO
+GAIN MAGICAL
+DEFENSE
+
+=== text  26  wordOffset= 501  visible=1  level 8 (28,0) in chest  [scroll 12]
+PUT THE GEM
+BACK...
+
+=== text  27  wordOffset= 507  visible=1  level 1 (21,8) on wall  [wall inscription]
+THIS WALL SAYS
+NOTHING
+
+=== text  28  wordOffset= 515  visible=1  level 1 (30,2) on wall  [wall inscription]
+STEP INSIDE
+TAKE A RIDE
+
+=== text  29  wordOffset= 523  visible=1  level 3 (29,8) on wall  [wall inscription]
+SHORTCUT
+
+=== text  30  wordOffset= 526  visible=1  level 1 (14,16) on wall  [wall inscription]
+TO CLOSE PIT
+LEAVE A
+VALUABLE
+ON FLOOR
+
+=== text  31  wordOffset= 539  visible=0  level 0 (1,4) on corridor  [floor sensor message]
+WELCOME BACK
+BRAVE
+ADVENTURERS.
+
+=== text  32  wordOffset= 550  visible=1  level 10 (0,4) on wall  [wall inscription]
+TURN BACK
+
+=== text  33  wordOffset= 554  visible=1  level 0 (4,15) floor  [scroll 0]
+INVOKE FUL
+FOR A MAGIC
+TORCH
+
+=== text  34  wordOffset= 564  visible=1  level 1 (18,27) on wall  [wall inscription]
+THIS FOUNTAIN
+ACCEPTS ONE
+WISH.
+
+=== text  35  wordOffset= 575  visible=1  level 1 (19,11) floor  [scroll 1]
+CASTING VI BRO
+INTO A FLASK
+CREATES A
+SERUM FOR
+CURING POISON.
+
+=== text  36  wordOffset= 596  visible=1  level 1 (19,11) floor  [scroll 2]
+CASTING VI
+INTO A FLASK
+CREATES A
+SERUM THAT
+HEALS WOUNDS.
+
+=== text  37  wordOffset= 616  visible=1  level 2 (13,18) on wall  [wall inscription]
+CHOOSE YOUR
+DOOR
+CHOOSE YOUR
+FATE
+
+=== text  38  wordOffset= 628  visible=1  level 1 (2,31) in chest  [scroll 3]
+DES VEN WILL
+CONJURE A
+POISON SPELL.
+
+=== text  39  wordOffset= 641  visible=1  level 2 (16,13) in chest  [scroll 4]
+SOME DOORS CAN
+BE OPENED WITH
+A ZO SPELL.
+
+=== text  40  wordOffset= 655  visible=1  level 2 (12,12) on wall  [wall inscription]
+THE MATRIX
+
+=== text  41  wordOffset= 658  visible=1  level 2 (16,13) in chest  [scroll 5]
+YA WILL CREATE
+A STAMINA
+POTION.
+
+=== text  42  wordOffset= 669  visible=1  level 2 (9,15) on wall  [wall inscription]
+YOU MUST PAY
+FOR YOUR
+ENTRANCE.
+
+=== text  43  wordOffset= 679  visible=1  level 2 (7,17) on wall  [wall inscription]
+CAST YOUR
+INFLUENCE
+CAST YOUR
+MIGHT
+
+=== text  44  wordOffset= 691  visible=1  level 13 (23,4) floor  [scroll 31]
+ONLY THE TOUCH
+OF THE PROPER
+SPELL WILL
+FREE THE GEM
+AND ONLY THE
+FIRESTAFF CAN
+POSSESS IT.
+
+=== text  45  wordOffset= 720  visible=1  level 2 (14,12) on wall  [wall inscription]
+TIME IS OF
+THE ESSENCE
+
+=== text  46  wordOffset= 727  visible=1  level 3 (26,20) floor  [scroll 7]
+THE SPELL
+OH VEN
+CAST A CLOUD
+OF POISON.
+
+=== text  47  wordOffset= 740  visible=1  level 2 (16,8) on wall  [wall inscription]
+HIT AND RUN
+
+=== text  48  wordOffset= 744  visible=1  level 2 (28,29) on wall  [wall inscription]
+VI
+ALTAR OF
+REBIRTH
+
+=== text  49  wordOffset= 751  visible=1  level 6 (28,23) floor  [scroll 8]
+FIREBALL
+
+FUL IR.
+
+FIRE SHIELD
+
+FUL BRO NETA.
+
+=== text  50  wordOffset= 767  visible=1  level 6 (28,24) floor  [scroll 9]
+LIGHT
+OH IR RA.
+
+DARKNESS
+DES IR SAR.
+
+=== text  51  wordOffset= 780  visible=1  level 3 (30,29) on wall  [wall inscription]
+PREPARE TO
+MEET YOUR DOOM
+
+=== text  52  wordOffset= 789  visible=1  level 3 (22,31) on wall  [wall inscription]
+DONT LET A
+CLOSED DOOR
+STOP YOU
+
+=== text  53  wordOffset= 800  visible=1  level 6 (5,4) on wall  [wall inscription]
+DANGER
+
+ENTER WITH
+CAUTION
+
+=== text  54  wordOffset= 809  visible=1  level 6 (3,3) on wall  [wall inscription]
+CLEAN FLASKS
+
+=== text  55  wordOffset= 814  visible=1  level 6 (6,3) on wall  [wall inscription]
+NOTES
+SCROLLS
+FORMULAS
+SPELLS
+
+=== text  56  wordOffset= 824  visible=1  level 7 (15,28) floor  [scroll 10]
+FOUR POTIONS
+FOR BOOSTING
+SKILLS
+
+FUL BRO KU
+OH BRO ROS
+YA BRO DAIN
+YA BRO NETA
+
+=== text  57  wordOffset= 851  visible=1  level 3 (8,4) on wall  [wall inscription]
+THIS IS MY
+PRISONER. LET
+HIM SUFFER.
+
+=== text  58  wordOffset= 864  visible=1  level 7 (5,21) in chest  [scroll 11]
+THE SPELL
+YA BRO ROS
+LEAVES A TRAIL
+OF MAGIC
+FOOTPRINTS.
+
+=== text  59  wordOffset= 883  visible=0  level 3 (6,4) on wall  [wall inscription]
+YOU WILL
+REGRET THAT.
+
+=== text  60  wordOffset= 890  visible=1  level 4 (13,12) on wall  [wall inscription]
+TREASURE
+STORES
+
+=== text  61  wordOffset= 896  visible=1  level 2 (17,15) on wall  [wall inscription]
+CREATURE
+CAVERN
+
+=== text  62  wordOffset= 902  visible=1  level 8 (10,23) floor  [scroll 13]
+LIGHTNING BOLT
+
+OH KATH RA.
+
+=== text  63  wordOffset= 912  visible=1  level 8 (18,14) floor  [scroll 14]
+THE SPELL
+OH EW RA
+BESTOWS MAGIC
+VISION.
+
+=== text  64  wordOffset= 925  visible=1  level 9 (22,30) floor  [scroll 15]
+SHIELD POTION
+
+YA BRO.
+
+MAGIC SHIELD
+
+YA IR.
+
+=== text  65  wordOffset= 940  visible=1  level 9 (23,6) floor  [scroll 16]
+MANA POTION
+
+ZO BRO RA
+CREATES A PURE
+MANA POTION.
+
+=== text  66  wordOffset= 957  visible=1  level 11 (28,7) floor  [scroll 17]
+INVISIBILITY
+
+OH EW SAR
+
+=== text  67  wordOffset= 965  visible=1  level 2 (17,13) on wall  [wall inscription]
+ROOM OF THE
+GEM
+
+=== text  68  wordOffset= 971  visible=1  level 4 (7,27) on wall  [wall inscription]
+STORE ROOMS
+
+=== text  69  wordOffset= 975  visible=1  level 5 (7,21) on wall  [wall inscription]
+THE RIDDLE
+ROOM
+
+=== text  70  wordOffset= 980  visible=1  level 5 (8,23) on wall  [wall inscription]
+HARD AS ROCKS
+BLUE AS SKY
+TWINKLE IN
+WOMANS EYE
+
+=== text  71  wordOffset= 996  visible=1  level 5 (11,23) on wall  [wall inscription]
+I ARCH YET
+HAVE NO BACK
+
+=== text  72  wordOffset=1004  visible=1  level 5 (8,17) on wall  [wall inscription]
+I AM ALL
+I AM NONE
+
+=== text  73  wordOffset=1011  visible=1  level 5 (11,17) on wall  [wall inscription]
+A GOLDEN
+HEAD AND TAIL
+BUT NO
+BODY
+
+=== text  74  wordOffset=1023  visible=1  level 9 (2,12) on wall  [wall inscription]
+CHOOSE A DOOR
+
+=== text  75  wordOffset=1028  visible=1  level 2 (11,15) on wall  [wall inscription]
+THE VAULT
+
+=== text  76  wordOffset=1031  visible=1  level 6 (6,2) floor  [scroll 18]
+NEITHER CHAOS
+NOR ORDER IS
+TRULY BALANCED
+
+=== text  77  wordOffset=1045  visible=1  level 5 (20,17) on wall  [wall inscription]
+THE GRAVE OF
+KING MILIAS
+THE GOLDEN
+WHO EVEN
+
+=== text  78  wordOffset=1059  visible=1  level 5 (20,18) on wall  [wall inscription]
+IN DEATH
+THIRSTS FOR
+BULLION.
+
+=== text  79  wordOffset=1069  visible=1  level 5 (17,20) on wall  [wall inscription]
+THE GRAVE OF
+KING FILIUS
+EXPLORER OF
+COMBINATIONS
+
+=== text  80  wordOffset=1085  visible=1  level 6 (23,3) floor  [scroll 19]
+BALANCE IS THE
+ULTIMATE GOOD
+
+=== text  81  wordOffset=1095  visible=1  level 2 (20,15) on wall  [wall inscription]
+STEP RIGHT UP
+GOING DOWN...
+
+=== text  82  wordOffset=1105  visible=1  level 5 (14,5) on wall  [wall inscription]
+HA HA HA
+
+=== text  83  wordOffset=1108  visible=1  level 6 (6,2) floor  [scroll 20]
+THE FIRESTAFF
+CAN RESTORE
+BALANCE OR
+DESTROY IT.
+
+=== text  84  wordOffset=1124  visible=1  level 5 (21,13) on wall  [wall inscription]
+IF YOU WANT TO
+STAY ALIVE YOU
+BETTER TURN
+AND RUN
+
+=== text  85  wordOffset=1140  visible=1  level 6 (6,2) floor  [scroll 21]
+THE POWER GEM
+IS SEALED IN
+THE MOUNTAIN
+BY A STRANGE
+MAGICAL FORCE.
+
+=== text  86  wordOffset=1162  visible=1  level 5 (20,11) on wall  [wall inscription]
+I HATE COWARDS
+
+=== text  87  wordOffset=1167  visible=1  level 5 (20,15) on wall  [wall inscription]
+I DONT LIKE TO
+BE IGNORED
+
+=== text  88  wordOffset=1176  visible=1  level 6 (25,23) on wall  [wall inscription]
+THE TOMB OF
+THE FIRESTAFF
+
+=== text  89  wordOffset=1184  visible=1  level 6 (4,0) on wall  [wall inscription]
+SUNDRY
+SUPPLIES
+
+=== text  90  wordOffset=1190  visible=1  level 6 (28,8) floor  [scroll 22]
+ZOKATHRA MIGHT
+CREATE A
+PLASMA THAT
+COULD BURN
+THROUGH THE
+AMALGAM
+ENCASING THE
+GEM.
+
+=== text  91  wordOffset=1219  visible=1  level 2 (11,17) on wall  [wall inscription]
+CHAMBERS OF
+THE GUARDIAN
+
+=== text  92  wordOffset=1227  visible=1  level 6 (28,8) floor  [scroll 24]
+I FEAR FOR THE
+PEOPLE OF THE
+WORLD SHOULD
+THE POWER GEM
+AND FIRESTAFF
+GET IN THE
+WRONG HANDS
+
+=== text  93  wordOffset=1258  visible=0  level 12 (0,0) on corridor  [floor sensor message]
+CBY YOUR BRAVE
+DEEDS I AM MADE
+WHOLE AGAIN AND
+HARMONY IS
+RESTORED TO THE
+WORLD.
+
+=== text  94  wordOffset=1285  visible=1  level 10 (10,0) on wall  [wall inscription]
+CLOCKWISE
+
+=== text  95  wordOffset=1289  visible=0  level 0 (16,14) on corridor  [champion definition]
+HISSSSA
+LIZAR OF MAKAN
+
+M
+AAFAACGCAAAF
+CIDKDACDCDCLDH
+EDAAADBAAAAAAAAA
+
+=== text  96  wordOffset=1313  visible=0  level 0 (16,17) on corridor  [champion definition]
+GOTHMOG
+
+
+M
+AADMACCGAABC
+BOCICDDACCDCDL
+AAAAAAAAAAAAEDCC
+
+=== text  97  wordOffset=1332  visible=1  level 6 (28,8) floor  [scroll 25]
+I HAVE GIVEN
+THE FIRESTAFF
+MUCH POWER.
+POWER TO DO
+AND UNDO.
+POWER TO BREAK
+AND MEND.
+
+=== text  98  wordOffset=1360  visible=1  level 6 (28,8) floor  [scroll 26]
+THE FIRESTAFF
+CAN CONTAIN A
+BEING OF PURE
+ALIGNMENT WITH
+ITS FLUXCAGE.
+
+=== text  99  wordOffset=1383  visible=0  level 0 (17,9) on corridor  [champion definition]
+NABI
+THE PROPHET
+
+M
+AADHACIKAAAN
+CICJCECNCNDHDH
+AAAAAAAABBECBBBB
+
+=== text 100  wordOffset=1404  visible=1  level 6 (28,8) floor  [scroll 27]
+ONCE FLUXCAGED
+A BEING CAN BE
+TRANSMUTED
+BY THE POWER
+OF THE STAFF
+WHICH SHOULD
+ALWAYS BE USED
+FOR BALANCE.
+
+=== text 101  wordOffset=1439  visible=1  level 8 (7,30) on wall  [wall inscription]
+WHEN IS ROCK
+NOT ROCK
+
+=== text 102  wordOffset=1447  visible=0  level 12 (0,0) on corridor  [floor sensor message]
+ATHANK YOU MY
+FRIENDS.  YOU
+HAVE BANISHED
+CHAOS AND
+REJECTED THE
+FALSE PATH OF
+UNCOMPROMISING
+ORDER.
+
+=== text 103  wordOffset=1480  visible=1  level 8 (17,5) on wall  [wall inscription]
+WHAT IS UNDER
+FOOT IS SOON
+OVERHEAD
+
+=== text 104  wordOffset=1492  visible=0  level 12 (0,0) on corridor  [floor sensor message]
+BONLY BY LEARNING
+THE TRUTH AND
+SEEKING THE PATH
+OF BALANCE
+DID YOU GUESS THE
+TRUE NATURE OF
+THE FIRESTAFF.
+
+=== text 105  wordOffset=1526  visible=1  level 8 (23,14) on wall  [wall inscription]
+LIGHTER THAN
+A FEATHER
+
+=== text 106  wordOffset=1534  visible=1  level 2 (27,27) floor  [scroll 28]
+THE SPELL
+DES EW
+WEAKENS
+NONMATERIAL
+BEINGS
+
+=== text 107  wordOffset=1548  visible=1  level 0 (5,17) on wall  [wall inscription]
+VI
+ALTAR OF
+REBIRTH
+
+=== text 108  wordOffset=1555  visible=1  level 9 (14,11) on wall  [wall inscription]
+BEWARE MY
+TWISTED HUMOR
+THE DECEIVER
+THE SNAKE
+
+=== text 109  wordOffset=1570  visible=1  level 1 (6,3) floor  [scroll 29]
+SMALL DETAILS
+CAN HIDE GREAT
+REWARDS
+
+=== text 110  wordOffset=1583  visible=1  level 9 (23,13) on wall  [wall inscription]
+ZOOOOOM
+
+=== text 111  wordOffset=1586  visible=0  level 3 (15,17) on wall  [wall inscription]
+SHORTCUT BACK
+
+=== text 112  wordOffset=1591  visible=1  level 10 (15,25) floor  [scroll 30]
+THE ONLY WAY
+OUT IS ANOTHER
+WAY IN.
+
+=== text 113  wordOffset=1603  visible=1  level 6 (10,2) on wall  [wall inscription]
+FIRE
+ELEMENTS
+
+=== text 114  wordOffset=1608  visible=1  level 6 (14,2) on wall  [wall inscription]
+EARTH
+ELEMENTS
+
+=== text 115  wordOffset=1613  visible=1  level 6 (18,2) on wall  [wall inscription]
+AIR
+ELEMENTS
+
+=== text 116  wordOffset=1618  visible=1  level 6 (22,2) on wall  [wall inscription]
+WATER
+ELEMENTS
+
+=== text 117  wordOffset=1623  visible=1  level 5 (24,28) on wall  [wall inscription]
+ALTAR OF VI
+
+=== text 118  wordOffset=1627  visible=1  level 0 (9,1) on teleporter  [floor sensor message]
+IT IS TOO BAD YOU
+DID NOT DISCOVER
+THE TRUE SECRET
+OF THE FIRESTAFF.
+NOW THAT I HAVE
+IT I HAVE NO
+FURTHER NEED FOR
+YOU!
+
+=== text 119  wordOffset=1666  visible=0  level 12 (0,0) on corridor  [floor sensor message]
+DYOUR NAMES WILL
+BE RECORDED IN
+THE GREAT HALL
+AND REMEMBERED BY
+THE FUTURE
+GENERATIONS YOU
+HAVE MADE
+POSSIBLE.
+
+=== text 120  wordOffset=1702  visible=0  level 6 (27,6) on wall  [wall inscription]
+READING ROOM
+
+KEEP OUT
+
+=== text 121  wordOffset=1710  visible=1  level 0 (4,18) floor  [scroll 32]
+NEW LIVES
+FOR
+OLD BONES
+
+=== text 122  wordOffset=1718  visible=1  level 10 (21,25) on wall  [wall inscription]
+ENLARGE
+MY
+VIEW
+
+=== text 123  wordOffset=1724  visible=1  level 11 (25,10) on wall  [wall inscription]
+COWARDS WILL
+BE HUNTED DOWN
+AND
+KILLED
+
+=== text 124  wordOffset=1737  visible=1  level 6 (25,20) floor  [scroll 34]
+THE KEYS TO
+PASSAGE LIE
+HIDDEN DEEP.
+

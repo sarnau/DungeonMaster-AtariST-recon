@@ -1,0 +1,45 @@
+action,name,skill,skillIndex,damageFactor,hitProbability,stamina,defenseModifier,disabledTicks,experienceGain
+0,N,Fighter,0,0,0,0,0,0,0
+1,BLOCK,Parry,7,15,22,4,36,8,6
+2,CHOP,Club,6,48,48,10,0,10,8
+3,X,Fighter,0,0,0,0,0,0,0
+4,BLOW HORN,Influence,14,0,0,1,-4,0,6
+5,FLIP,Identify,12,0,0,0,-10,0,3
+6,PUNCH,Fight,9,32,38,1,-10,8,1
+7,KICK,Fight,9,48,28,3,-5,13,5
+8,WAR CRY,Parry,7,0,0,1,4,7,3
+9,STAB,Fight,9,48,30,3,-20,15,5
+10,CLIMB DOWN,Steal,8,0,0,40,-15,15,35
+11,FREEZE LIFE,Influence,14,0,0,3,-10,22,20
+12,HIT,Fight,9,20,20,3,16,10,4
+13,SWING,Swing,4,16,32,2,5,6,6
+14,STAB,Thrust,5,60,42,4,-15,12,10
+15,THRUST,Thrust,5,66,57,17,-17,19,16
+16,JAB,Thrust,5,8,70,3,-5,11,2
+17,PARRY,Parry,7,8,18,1,29,17,18
+18,HACK,Swing,4,25,27,6,10,9,8
+19,BERZERK,Swing,4,96,46,40,-10,40,30
+20,FIREBALL,Fire,16,0,0,5,-7,35,42
+21,DISPELL,Air,17,0,0,2,-7,25,31
+22,CONFUSE,Influence,14,0,0,2,-7,0,10
+23,LIGHTNING,Air,17,0,0,4,-7,30,38
+24,DISRUPT,Air,17,55,46,5,-7,10,9
+25,MELEE,Club,6,60,64,25,-5,24,20
+26,X,Steal,8,0,0,1,-15,0,10
+27,INVOKE,Wizard,3,0,0,2,-9,25,16
+28,SLASH,Swing,4,16,26,2,4,9,4
+29,CLEAVE,Swing,4,48,40,10,0,12,12
+30,BASH,Club,6,50,32,9,0,11,20
+31,STUN,Club,6,16,50,2,5,10,7
+32,SHOOT,Shoot,11,0,0,3,-15,20,14
+33,SPELLSHIELD,Defend,15,0,0,1,-7,20,30
+34,FIRESHIELD,Defend,15,0,0,2,-7,20,35
+35,FLUXCAGE,Wizard,3,0,0,6,8,12,2
+36,HEAL,Heal,13,0,0,1,-20,0,19
+37,CALM,Influence,14,0,0,1,-5,0,9
+38,LIGHT,Air,17,0,0,3,0,20,10
+39,WINDOW,Earth,18,0,0,2,-15,30,15
+40,SPIT,Fire,16,0,0,3,-7,25,22
+41,BRANDISH,Influence,14,0,0,2,-4,0,10
+42,THROW,Throw,10,0,0,0,0,5,0
+43,FUSE,Wizard,3,0,0,2,8,1,2

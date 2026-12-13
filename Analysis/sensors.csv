@@ -1,0 +1,684 @@
+level,x,y,cell,squareElement,family,type,typeName,data,effect,value,onceOnly,audible,revertEffect,localEffect,ornamentOrdinal,targetX,targetY,targetCell,targetElement,targetEventType,multiple
+0,1,1,2,wall,wall,0,disabled,0,set,1,0,0,0,0,6,1,1,2,wall,wall,134
+0,1,3,0,teleporter,floor,8,party possession,27,set,8,1,0,0,0,0,1,3,0,teleporter,teleporter,388
+0,1,3,0,teleporter,floor,8,party possession,27,set,2,1,0,0,0,0,1,2,0,door,door,260
+0,1,4,0,corridor,floor,8,party possession,27,set,1,1,0,0,0,0,1,4,0,corridor,corridor,516
+0,3,9,1,wall,wall,0,disabled,0,set,1,0,0,0,0,9,3,9,1,wall,wall,1165
+0,3,14,1,wall,wall,0,disabled,0,set,1,0,0,0,1,7,,,,,,0
+0,3,14,1,wall,wall,13,"single object storage, rotate sensors",4,set,1,0,0,0,1,8,,,,,,1
+0,4,18,0,wall,wall,0,disabled,0,set,1,0,0,0,1,5,,,,,,0
+0,5,13,1,wall,wall,127,champion portrait,23,set,1,0,0,0,0,10,5,13,1,wall,wall,1685
+0,6,9,0,corridor,floor,3,party,0,set,1,0,1,0,0,4,5,9,0,door,door,1172
+0,7,8,2,wall,wall,127,champion portrait,1,set,1,0,0,0,0,10,7,8,2,wall,wall,1054
+0,7,14,0,wall,wall,127,champion portrait,10,set,1,0,0,0,0,10,7,14,0,wall,wall,1820
+0,7,17,0,wall,wall,127,champion portrait,13,set,1,0,0,0,0,10,7,17,0,wall,wall,2204
+0,8,7,1,wall,wall,127,champion portrait,0,set,1,0,0,0,0,10,8,7,1,wall,wall,929
+0,8,14,2,wall,wall,127,champion portrait,9,set,1,0,0,0,0,10,8,14,2,wall,wall,1826
+0,9,0,2,wall,wall,10,double launcher explosion,0,set,1,0,0,0,1,6,,,,,,120
+0,9,1,0,teleporter,floor,3,party,1,hold,0,0,0,1,0,0,9,1,2,teleporter,teleporter,166
+0,9,1,0,teleporter,floor,1,theron/party/creature/object,0,set,15,0,0,0,0,0,10,1,0,wall,wall,168
+0,9,10,0,wall,wall,127,champion portrait,2,set,1,0,0,0,0,10,9,10,0,wall,wall,1316
+0,10,1,0,wall,wall,5,and/or gate,17,set,15,0,0,0,0,0,9,0,2,wall,wall,38
+0,10,1,0,wall,wall,5,and/or gate,17,set,1,0,0,0,0,0,10,1,0,wall,wall,168
+0,10,3,2,wall,wall,127,champion portrait,14,set,1,0,0,0,0,10,10,3,2,wall,wall,426
+0,10,6,0,wall,wall,127,champion portrait,4,set,1,0,0,0,0,10,10,6,0,wall,wall,808
+0,10,13,3,wall,wall,127,champion portrait,18,set,1,0,0,0,0,10,10,13,3,wall,wall,1707
+0,11,11,0,wall,wall,127,champion portrait,15,set,1,0,0,0,0,10,11,11,0,wall,wall,1452
+0,11,13,1,wall,wall,127,champion portrait,22,set,1,0,0,0,0,10,11,13,1,wall,wall,1709
+0,11,16,0,wall,wall,127,champion portrait,16,set,1,0,0,0,0,10,11,16,0,wall,wall,2092
+0,12,8,2,wall,wall,127,champion portrait,12,set,1,0,0,0,0,10,12,8,2,wall,wall,1074
+0,13,11,2,wall,wall,127,champion portrait,17,set,1,0,0,0,0,10,13,11,2,wall,wall,1462
+0,14,2,2,wall,wall,127,champion portrait,5,set,1,0,0,0,0,10,14,2,2,wall,wall,314
+0,14,7,0,wall,wall,127,champion portrait,7,set,1,0,0,0,0,10,14,7,0,wall,wall,952
+0,14,14,3,wall,wall,127,champion portrait,8,set,1,0,0,0,0,10,14,14,3,wall,wall,1851
+0,15,12,3,wall,wall,127,champion portrait,19,set,1,0,0,0,0,10,15,12,3,wall,wall,1599
+0,16,4,3,wall,wall,127,champion portrait,6,set,1,0,0,0,0,10,16,4,3,wall,wall,579
+0,16,7,2,wall,wall,127,champion portrait,11,set,1,0,0,0,0,10,16,7,2,wall,wall,962
+0,16,15,0,wall,wall,127,champion portrait,3,set,1,0,0,0,0,10,16,15,0,wall,wall,1984
+0,16,16,2,wall,wall,127,champion portrait,21,set,1,0,0,0,0,10,16,16,2,wall,wall,2114
+0,17,10,0,wall,wall,127,champion portrait,20,set,1,0,0,0,1,10,,,,,,0
+1,0,3,0,wall,wall,4,click with specific object removed,184,set,1,1,1,0,0,12,1,3,0,door,door,388
+1,2,12,2,wall,wall,4,click with specific object removed,176,set,1,1,1,0,0,12,3,13,0,door,door,1676
+1,2,15,0,corridor,floor,3,party,0,set,1,0,1,0,0,3,5,15,0,door,door,1940
+1,3,4,2,wall,wall,4,click with specific object removed,186,set,1,1,1,0,0,12,4,5,0,door,door,656
+1,3,15,0,corridor,floor,3,party,0,clear,1,0,1,0,0,3,5,15,0,door,door,1940
+1,4,10,2,wall,wall,1,ornament click,0,set,1,0,0,0,1,10,,,,,,1
+1,4,10,2,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,11,5,9,1,door,door,1173
+1,5,4,2,wall,wall,4,click with specific object removed,184,set,1,1,1,0,0,12,6,5,0,door,door,664
+1,5,12,2,wall,wall,4,click with specific object removed,178,set,1,1,1,0,0,12,6,13,0,door,door,1688
+1,5,29,1,wall,wall,13,"single object storage, rotate sensors",4,set,1,0,0,0,1,8,,,,,,1
+1,5,29,1,wall,wall,0,disabled,0,set,1,0,0,0,1,9,,,,,,0
+1,6,4,0,wall,wall,0,disabled,0,set,1,0,0,0,1,6,,,,,,0
+1,6,4,0,wall,wall,1,ornament click,0,set,1,1,1,0,1,7,,,,,,1
+1,6,8,0,wall,wall,1,ornament click,0,set,1,0,0,0,1,10,,,,,,1
+1,6,8,0,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,11,7,8,1,pit,pit,1053
+1,6,30,0,wall,wall,0,disabled,0,set,1,0,0,0,1,3,,,,,,0
+1,10,1,0,wall,wall,4,click with specific object removed,184,set,1,1,1,0,0,12,11,0,0,door,door,44
+1,12,13,3,wall,wall,4,click with specific object removed,188,set,1,1,1,0,0,12,11,12,0,door,door,1580
+1,13,19,1,wall,wall,1,ornament click,0,set,1,0,0,0,1,10,,,,,,1
+1,13,19,1,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,11,17,20,0,wall,wall,2628
+1,14,14,0,corridor,floor,1,theron/party/creature/object,0,clear,1,0,1,0,0,0,13,15,0,pit,pit,1972
+1,15,0,0,corridor,floor,3,party,0,toggle,1,0,1,0,0,3,18,1,0,door,door,200
+1,15,1,0,corridor,floor,3,party,0,toggle,1,0,1,0,0,3,18,1,0,door,door,200
+1,15,2,0,corridor,floor,3,party,0,toggle,1,0,1,0,0,3,18,1,0,door,door,200
+1,15,8,3,wall,wall,0,disabled,0,set,1,0,0,0,1,8,,,,,,0
+1,15,8,3,wall,wall,13,"single object storage, rotate sensors",4,set,1,0,0,0,1,9,,,,,,1
+1,15,13,1,wall,wall,0,disabled,0,set,1,0,0,0,1,8,,,,,,0
+1,15,13,1,wall,wall,13,"single object storage, rotate sensors",4,set,1,0,0,0,1,9,,,,,,1
+1,15,28,1,wall,wall,1,ornament click,0,set,1,0,0,0,1,10,,,,,,1
+1,15,28,1,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,11,14,29,3,fake wall,fake wall,3771
+1,15,28,3,wall,wall,1,ornament click,0,set,1,0,0,0,1,10,,,,,,1
+1,15,28,3,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,11,16,27,1,door,door,3521
+1,16,0,0,corridor,floor,3,party,0,toggle,1,0,1,0,0,3,19,1,0,door,door,204
+1,16,1,0,corridor,floor,3,party,0,toggle,1,0,1,0,0,3,18,1,0,door,door,200
+1,16,2,0,corridor,floor,3,party,0,toggle,1,0,1,0,0,3,19,1,0,door,door,204
+1,17,0,0,corridor,floor,3,party,0,toggle,1,0,1,0,0,3,19,1,0,door,door,204
+1,17,1,0,corridor,floor,3,party,0,toggle,1,0,1,0,0,3,19,1,0,door,door,204
+1,17,2,0,corridor,floor,3,party,0,toggle,1,0,1,0,0,3,19,1,0,door,door,204
+1,17,20,2,wall,wall,5,and/or gate,48,hold,0,0,0,0,0,0,18,20,0,door,door,2632
+1,18,25,2,wall,wall,4,click with specific object removed,125,set,1,0,1,0,0,3,17,26,0,door,door,3396
+1,19,17,0,corridor,floor,3,party,0,clear,1,0,1,0,0,3,18,18,1,door,door,2377
+1,20,18,0,wall,wall,1,ornament click,0,toggle,1,0,0,0,1,4,,,,,,1
+1,20,18,0,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,5,18,18,1,door,door,2377
+1,21,22,0,wall,wall,4,click with specific object removed,184,set,1,0,1,0,0,12,22,21,0,door,door,2776
+1,23,5,3,wall,wall,4,click with specific object removed,184,set,1,0,1,0,0,12,22,4,0,door,door,600
+1,23,8,0,corridor,floor,1,theron/party/creature/object,0,hold,0,0,1,0,0,3,21,8,1,wall,wall,1109
+1,23,19,3,wall,wall,1,ornament click,0,set,1,0,0,0,1,10,,,,,,1
+1,23,19,3,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,11,17,20,1,wall,wall,2629
+1,24,11,0,wall,wall,4,click with specific object removed,177,set,1,0,1,0,0,12,25,11,0,door,door,1508
+1,25,1,0,corridor,floor,1,theron/party/creature/object,0,hold,0,0,1,0,0,3,27,0,0,door,door,108
+1,25,3,0,corridor,floor,1,theron/party/creature/object,0,hold,1,0,1,1,0,3,24,5,0,pit,pit,736
+1,27,27,0,corridor,floor,3,party,0,clear,1,0,0,0,0,0,29,27,0,door,door,3572
+1,28,5,0,wall,wall,4,click with specific object removed,184,set,1,1,1,0,0,12,27,4,0,door,door,620
+1,30,8,0,wall,wall,4,click with specific object removed,176,set,1,0,1,0,0,12,31,8,0,door,door,1148
+1,30,26,0,wall,wall,0,disabled,0,set,1,0,0,0,1,8,,,,,,0
+1,30,26,0,wall,wall,13,"single object storage, rotate sensors",4,set,1,0,0,0,1,9,,,,,,1
+2,0,5,2,wall,wall,1,ornament click,0,set,1,1,0,0,1,14,,,,,,1
+2,0,5,2,wall,wall,1,ornament click,0,set,1,0,1,0,0,12,0,9,0,fake wall,fake wall,1152
+2,0,12,2,wall,wall,4,click with specific object removed,125,toggle,1,0,1,0,0,6,1,13,0,fake wall,fake wall,1668
+2,1,14,0,wall,wall,1,ornament click,0,set,0,0,1,0,0,4,2,15,0,fake wall,fake wall,1928
+2,1,25,0,wall,wall,1,ornament click,0,clear,6,0,1,0,0,11,0,26,0,teleporter,teleporter,3328
+2,1,25,0,wall,wall,1,ornament click,0,set,1,0,1,0,0,11,0,26,0,teleporter,teleporter,3328
+2,3,25,0,wall,wall,1,ornament click,0,clear,6,0,1,0,0,11,2,26,0,teleporter,teleporter,3336
+2,3,25,0,wall,wall,1,ornament click,0,set,1,0,1,0,0,11,2,26,0,teleporter,teleporter,3336
+2,4,16,0,corridor,floor,1,theron/party/creature/object,0,clear,1,0,1,0,0,1,6,16,0,pit,pit,2072
+2,4,27,0,wall,wall,5,and/or gate,0,toggle,1,0,0,0,0,0,4,28,0,teleporter,teleporter,3600
+2,4,27,0,wall,wall,5,and/or gate,0,clear,4,0,0,0,0,0,4,27,0,wall,wall,3472
+2,5,17,3,wall,wall,1,ornament click,0,hold,0,0,1,0,0,7,5,18,0,door,door,2324
+2,5,25,0,wall,wall,1,ornament click,0,clear,6,0,1,0,0,11,4,26,0,teleporter,teleporter,3344
+2,5,25,0,wall,wall,1,ornament click,0,set,1,0,1,0,0,11,4,26,0,teleporter,teleporter,3344
+2,6,23,2,wall,wall,3,click with specific object,134,set,1,0,1,0,0,10,7,23,0,fake wall,fake wall,2972
+2,7,19,3,wall,wall,4,click with specific object removed,126,set,1,1,1,0,0,6,6,20,0,door,door,2584
+2,7,25,0,wall,wall,1,ornament click,0,clear,6,0,1,0,0,11,6,26,0,teleporter,teleporter,3352
+2,7,25,0,wall,wall,1,ornament click,0,set,1,0,1,0,0,11,6,26,0,teleporter,teleporter,3352
+2,8,14,1,wall,wall,4,click with specific object removed,127,clear,1,0,1,0,0,6,10,13,3,wall,wall,1707
+2,9,25,0,wall,wall,1,ornament click,0,clear,6,0,1,0,0,11,8,26,0,teleporter,teleporter,3360
+2,9,25,0,wall,wall,1,ornament click,0,set,1,0,1,0,0,11,8,26,0,teleporter,teleporter,3360
+2,9,29,2,wall,wall,1,ornament click,0,set,1,0,1,0,1,14,,,,,,1
+2,9,29,2,wall,wall,1,ornament click,0,toggle,2,0,0,0,0,12,10,29,1,fake wall,fake wall,3753
+2,10,13,3,wall,wall,6,countdown,2,set,1,0,1,0,0,0,9,13,3,door,door,1703
+2,10,28,0,corridor,floor,3,party,0,clear,1,1,0,0,0,0,4,27,0,wall,wall,3472
+2,11,25,0,wall,wall,1,ornament click,0,clear,6,0,1,0,0,11,10,26,0,teleporter,teleporter,3368
+2,11,25,0,wall,wall,1,ornament click,0,set,1,0,1,0,0,11,10,26,0,teleporter,teleporter,3368
+2,13,25,0,wall,wall,1,ornament click,0,clear,6,0,1,0,0,11,12,26,0,teleporter,teleporter,3376
+2,13,25,0,wall,wall,1,ornament click,0,set,1,0,1,0,0,11,12,26,0,teleporter,teleporter,3376
+2,14,1,3,wall,wall,1,ornament click,0,toggle,1,0,0,0,1,3,,,,,,1
+2,14,1,3,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,11,15,3,0,pit,pit,444
+2,14,6,0,corridor,floor,1,theron/party/creature/object,0,set,1,0,1,0,0,1,11,7,0,fake wall,fake wall,940
+2,15,7,2,wall,wall,1,ornament click,0,clear,12,0,1,0,0,11,11,7,2,fake wall,fake wall,942
+2,15,7,2,wall,wall,1,ornament click,0,set,1,0,1,0,0,11,11,7,2,fake wall,fake wall,942
+2,17,3,3,wall,wall,1,ornament click,0,set,7,0,1,0,0,11,15,3,2,pit,pit,446
+2,17,3,3,wall,wall,1,ornament click,0,clear,0,0,1,0,0,11,15,3,2,pit,pit,446
+2,17,4,0,corridor,floor,1,theron/party/creature/object,0,clear,1,0,1,0,0,1,16,5,0,pit,pit,704
+2,17,6,3,wall,wall,1,ornament click,0,clear,10,0,1,0,0,11,16,4,2,teleporter,teleporter,578
+2,17,6,3,wall,wall,1,ornament click,0,set,1,0,1,0,0,11,16,4,2,teleporter,teleporter,578
+2,20,14,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,1,1,0,1,20,13,0,pit,pit,1744
+2,20,17,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,24,28,0,corridor,corridor,3680
+2,21,11,2,wall,wall,1,ornament click,0,set,1,1,1,0,1,3,,,,,,1
+2,21,11,2,wall,wall,1,ornament click,0,set,1,0,1,0,0,3,20,14,2,teleporter,teleporter,1874
+2,21,11,2,wall,wall,1,ornament click,0,clear,3,0,1,0,0,3,20,14,2,teleporter,teleporter,1874
+2,21,11,2,wall,wall,1,ornament click,0,set,3,0,1,0,0,11,22,12,2,door,door,1626
+2,21,15,0,wall,wall,4,click with specific object removed,129,set,3,0,1,0,0,9,22,14,2,door,door,1882
+2,21,29,2,wall,wall,4,click with specific object removed,184,set,1,1,1,0,0,5,22,30,0,door,door,3928
+2,23,29,2,wall,wall,4,click with specific object removed,184,set,1,1,1,0,0,5,24,30,0,door,door,3936
+2,24,28,0,corridor,floor,6,group generator,16,set,10,0,0,0,1,0,,,,,,2256
+2,25,29,2,wall,wall,4,click with specific object removed,184,set,1,1,1,0,0,5,26,30,0,door,door,3944
+2,26,2,1,wall,wall,1,ornament click,0,toggle,1,0,0,0,1,14,,,,,,1
+2,26,2,1,wall,wall,1,ornament click,0,set,1,0,1,0,0,12,27,1,1,fake wall,fake wall,237
+2,27,27,2,wall,wall,0,disabled,0,set,1,0,0,0,1,7,,,,,,0
+2,28,25,0,wall,wall,4,click with specific object removed,184,set,1,1,1,0,0,5,27,25,0,door,door,3308
+2,28,26,3,wall,wall,1,ornament click,0,set,1,1,1,0,0,4,29,25,0,fake wall,fake wall,3316
+2,28,29,1,wall,wall,13,"single object storage, rotate sensors",4,set,1,0,0,0,1,13,,,,,,1
+2,28,29,1,wall,wall,0,disabled,0,set,1,0,0,0,1,8,,,,,,0
+2,28,30,3,wall,wall,0,disabled,0,set,1,0,0,0,0,2,28,30,3,wall,wall,3955
+2,30,26,1,wall,wall,4,click with specific object removed,184,set,1,1,1,0,0,5,31,25,0,door,door,3324
+2,31,29,3,wall,wall,13,"single object storage, rotate sensors",4,set,1,0,0,0,1,13,,,,,,1
+2,31,29,3,wall,wall,0,disabled,0,set,1,0,0,0,1,8,,,,,,0
+2,31,30,3,wall,wall,0,disabled,0,set,1,0,0,0,1,7,,,,,,0
+3,0,11,0,corridor,floor,3,party,0,clear,12,0,0,0,0,0,1,13,0,door,door,1668
+3,0,17,0,corridor,floor,6,group generator,6,set,12,0,0,0,1,0,,,,,,2096
+3,2,12,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,0,17,0,corridor,corridor,2176
+3,2,20,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,4,15,0,corridor,corridor,1936
+3,2,27,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,4,23,0,corridor,corridor,2960
+3,4,14,0,corridor,floor,3,party,0,clear,5,0,0,0,0,0,1,13,0,door,door,1668
+3,4,15,0,corridor,floor,6,group generator,15,set,2,0,0,0,1,0,,,,,,2480
+3,4,23,0,corridor,floor,6,group generator,15,set,2,0,0,0,1,0,,,,,,2320
+3,6,11,2,wall,wall,2,click with any object,0,set,1,0,1,1,0,11,5,12,0,fake wall,fake wall,1556
+3,7,5,0,corridor,floor,2,theron/party/creature,0,set,1,1,0,1,0,0,6,5,0,fake wall,fake wall,664
+3,7,5,0,corridor,floor,2,theron/party/creature,0,set,1,0,1,1,0,5,6,4,0,wall,wall,536
+3,7,5,0,corridor,floor,2,theron/party/creature,0,set,1,0,1,1,0,5,6,7,0,door,door,920
+3,7,5,0,corridor,floor,2,theron/party/creature,0,set,1,0,1,1,0,5,6,1,0,teleporter,teleporter,152
+3,7,5,0,corridor,floor,2,theron/party/creature,0,set,1,0,1,1,0,5,5,1,0,teleporter,teleporter,148
+3,7,5,0,corridor,floor,2,theron/party/creature,0,set,1,0,1,1,0,5,3,1,0,teleporter,teleporter,140
+3,7,5,0,corridor,floor,2,theron/party/creature,0,set,1,0,1,1,0,5,2,1,0,teleporter,teleporter,136
+3,7,16,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,7,23,0,corridor,corridor,2972
+3,7,16,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,8,14,0,corridor,corridor,1824
+3,7,23,0,corridor,floor,6,group generator,7,set,1,0,0,0,1,0,,,,,,2608
+3,8,14,0,corridor,floor,6,group generator,6,set,2,0,0,0,1,0,,,,,,2608
+3,10,17,0,corridor,floor,6,group generator,15,set,2,0,0,0,1,0,,,,,,2608
+3,10,30,0,wall,wall,13,"single object storage, rotate sensors",184,set,1,1,1,0,1,4,,,,,,0
+3,12,5,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,15,6,0,corridor,corridor,828
+3,12,11,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,10,17,0,corridor,corridor,2216
+3,13,29,2,wall,wall,1,ornament click,0,set,1,0,0,0,1,8,,,,,,1
+3,13,29,2,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,9,14,30,0,door,door,3896
+3,15,6,0,corridor,floor,6,group generator,15,set,2,0,0,0,1,0,,,,,,2608
+3,17,30,0,teleporter,floor,3,party,0,hold,2,0,1,0,0,4,14,30,0,door,door,3896
+3,17,31,0,wall,wall,1,ornament click,0,clear,2,0,1,0,0,11,17,30,0,teleporter,teleporter,3908
+3,17,31,0,wall,wall,1,ornament click,0,set,0,0,1,0,0,11,17,30,0,teleporter,teleporter,3908
+3,20,8,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,15,6,0,corridor,corridor,828
+3,24,5,0,corridor,floor,6,group generator,15,set,2,0,0,0,1,0,,,,,,2320
+3,24,13,1,wall,wall,4,click with specific object removed,127,set,1,1,1,0,0,7,23,15,2,teleporter,teleporter,2014
+3,27,2,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,24,5,0,corridor,corridor,736
+3,28,8,0,wall,wall,3,click with specific object,184,set,1,1,0,0,0,10,15,17,3,wall,wall,2239
+3,28,8,0,wall,wall,3,click with specific object,184,set,1,1,0,0,0,10,15,18,0,teleporter,teleporter,2364
+3,28,8,0,wall,wall,4,click with specific object removed,184,set,1,1,1,0,0,10,30,7,0,teleporter,teleporter,1016
+4,0,17,0,corridor,floor,6,group generator,1,set,12,0,0,0,1,0,,,,,,2096
+4,5,9,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,0,17,0,corridor,corridor,2176
+4,7,6,0,wall,wall,2,click with any object,0,set,1,0,1,1,0,12,4,9,0,fake wall,fake wall,1168
+4,8,22,2,wall,wall,1,ornament click,0,set,1,0,0,1,1,8,,,,,,1
+4,8,22,2,wall,wall,1,ornament click,0,toggle,1,0,1,1,0,9,8,25,0,pit,pit,3232
+4,8,27,0,corridor,floor,3,party,0,toggle,1,0,1,0,0,4,8,25,0,pit,pit,3232
+4,12,5,0,corridor,floor,6,group generator,13,set,1,0,0,0,1,0,,,,,,2176
+4,13,5,0,pit,floor,3,party,0,clear,1,0,0,0,0,0,14,5,0,pit,pit,696
+4,13,8,0,pit,floor,3,party,0,clear,1,0,0,0,0,0,13,9,0,pit,pit,1204
+4,13,8,0,pit,floor,3,party,0,set,1,0,0,0,0,0,14,8,0,pit,pit,1080
+4,13,8,0,pit,floor,3,party,0,toggle,1,0,0,0,0,0,13,6,0,pit,pit,820
+4,13,9,0,pit,floor,3,party,0,toggle,1,0,0,0,0,0,13,7,0,pit,pit,948
+4,13,17,0,wall,wall,0,disabled,0,set,1,0,0,0,1,10,,,,,,0
+4,13,17,0,wall,wall,13,"single object storage, rotate sensors",4,set,1,0,0,0,1,11,,,,,,1
+4,13,29,1,wall,wall,1,ornament click,0,set,1,1,0,0,1,6,,,,,,1
+4,13,29,1,wall,wall,1,ornament click,0,set,1,1,1,0,0,7,13,28,0,door,door,3636
+4,14,1,0,corridor,floor,3,party,0,set,1,1,0,0,0,0,22,11,0,fake wall,fake wall,1496
+4,14,5,0,pit,floor,3,party,0,clear,1,0,0,0,0,0,15,5,0,pit,pit,700
+4,14,6,0,pit,floor,3,party,0,set,1,0,0,0,0,0,13,6,0,pit,pit,820
+4,14,6,0,pit,floor,3,party,0,set,1,0,0,0,0,0,14,5,0,pit,pit,696
+4,14,7,0,pit,floor,3,party,0,set,1,0,0,0,0,0,13,7,0,pit,pit,948
+4,14,9,0,pit,floor,3,party,0,toggle,1,0,0,0,0,0,13,9,0,pit,pit,1204
+4,14,9,0,pit,floor,3,party,0,toggle,1,0,0,0,0,0,14,8,0,pit,pit,1080
+4,15,5,0,pit,floor,3,party,0,toggle,1,0,0,0,0,0,13,5,0,pit,pit,692
+4,15,5,0,pit,floor,3,party,0,set,1,0,0,0,0,0,14,5,0,pit,pit,696
+4,15,6,0,pit,floor,3,party,0,set,1,0,0,0,0,0,14,6,0,pit,pit,824
+4,15,6,0,pit,floor,3,party,0,set,1,0,0,0,0,0,15,5,0,pit,pit,700
+4,15,7,0,pit,floor,3,party,0,set,1,0,0,0,0,0,12,5,0,corridor,corridor,688
+4,15,7,0,pit,floor,3,party,0,clear,1,0,0,0,0,0,15,8,0,pit,pit,1084
+4,15,7,0,pit,floor,3,party,0,set,1,0,0,0,0,0,14,7,0,pit,pit,952
+4,15,7,0,pit,floor,3,party,0,set,1,0,0,0,0,0,16,7,0,pit,pit,960
+4,15,7,0,pit,floor,3,party,0,set,1,0,0,0,0,0,15,6,0,pit,pit,828
+4,15,8,0,pit,floor,3,party,0,clear,1,0,0,0,0,0,15,9,0,pit,pit,1212
+4,15,9,0,pit,floor,3,party,0,toggle,1,0,0,0,0,0,16,9,0,pit,pit,1216
+4,15,9,0,pit,floor,3,party,0,toggle,1,0,0,0,0,0,14,9,0,pit,pit,1208
+4,15,10,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,14,9,0,pit,pit,1208
+4,15,10,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,16,9,0,pit,pit,1216
+4,15,10,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,15,8,0,pit,pit,1084
+4,15,10,0,corridor,floor,3,party,0,clear,1,0,0,0,0,0,15,9,0,pit,pit,1212
+4,15,12,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,13,5,0,pit,pit,692
+4,16,5,0,pit,floor,3,party,0,set,1,0,0,0,0,0,17,5,0,pit,pit,708
+4,16,6,0,pit,floor,3,party,0,clear,1,0,0,0,0,0,15,6,0,pit,pit,828
+4,16,6,0,pit,floor,3,party,0,set,1,0,0,0,0,0,16,7,0,pit,pit,960
+4,16,6,0,pit,floor,3,party,0,set,1,0,0,0,0,0,17,6,0,pit,pit,836
+4,16,8,0,pit,floor,3,party,0,clear,1,0,0,0,0,0,16,7,0,pit,pit,960
+4,16,8,0,pit,floor,3,party,0,toggle,1,0,0,0,0,0,17,7,0,pit,pit,964
+4,16,8,0,pit,floor,3,party,0,toggle,1,0,0,0,0,0,16,9,0,pit,pit,1216
+4,16,9,0,pit,floor,3,party,0,clear,1,0,0,0,0,0,17,9,0,pit,pit,1220
+4,16,9,0,pit,floor,3,party,0,toggle,1,0,0,0,0,0,16,8,0,pit,pit,1088
+4,16,9,0,pit,floor,3,party,0,toggle,1,0,0,0,0,0,15,9,0,pit,pit,1212
+4,17,5,0,pit,floor,3,party,0,clear,1,0,0,0,0,0,15,5,0,pit,pit,700
+4,17,6,0,pit,floor,3,party,0,set,1,0,0,0,0,0,17,7,0,pit,pit,964
+4,17,7,0,pit,floor,3,party,0,clear,1,0,0,0,0,0,17,6,0,pit,pit,836
+4,17,7,0,pit,floor,3,party,0,toggle,1,0,0,0,0,0,17,5,0,pit,pit,708
+4,17,8,0,pit,floor,3,party,0,set,1,0,0,0,0,0,17,9,0,pit,pit,1220
+4,17,8,0,pit,floor,3,party,0,toggle,1,0,0,0,0,0,17,7,0,pit,pit,964
+4,17,9,0,pit,floor,3,party,0,toggle,1,0,0,0,0,0,16,8,0,pit,pit,1088
+4,17,9,0,pit,floor,3,party,0,toggle,1,0,0,0,0,0,17,8,0,pit,pit,1092
+4,20,20,1,wall,wall,1,ornament click,0,clear,1,0,1,0,0,12,24,14,0,teleporter,teleporter,1888
+4,20,26,1,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,12,21,27,0,fake wall,fake wall,3540
+4,20,26,1,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,12,25,25,0,fake wall,fake wall,3300
+4,20,27,1,wall,wall,1,ornament click,0,clear,1,0,1,0,0,12,25,25,0,fake wall,fake wall,3300
+4,21,29,1,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,12,21,26,0,fake wall,fake wall,3412
+4,21,29,1,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,12,23,29,0,fake wall,fake wall,3804
+4,22,6,3,wall,wall,0,disabled,0,set,1,0,0,0,1,10,,,,,,0
+4,22,6,3,wall,wall,13,"single object storage, rotate sensors",4,set,1,0,0,0,1,11,,,,,,1
+4,24,29,3,wall,wall,1,ornament click,0,clear,1,0,1,0,0,12,21,26,0,fake wall,fake wall,3412
+4,26,25,3,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,12,25,27,0,fake wall,fake wall,3556
+5,0,19,0,corridor,floor,6,group generator,3,set,10,0,0,0,1,0,,,,,,2256
+5,2,8,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,0,19,0,corridor,corridor,2432
+5,2,26,0,wall,wall,13,"single object storage, rotate sensors",4,set,1,0,0,0,1,10,,,,,,1
+5,2,26,0,wall,wall,0,disabled,0,set,1,0,0,0,1,9,,,,,,0
+5,3,12,1,wall,wall,0,disabled,0,set,1,0,0,0,1,9,,,,,,0
+5,3,12,1,wall,wall,13,"single object storage, rotate sensors",4,set,1,0,0,0,1,10,,,,,,1
+5,4,14,2,wall,wall,1,ornament click,0,set,1,0,0,0,1,5,,,,,,1
+5,4,14,2,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,11,5,15,1,door,door,1941
+5,4,15,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,5,22,0,fake wall,fake wall,2836
+5,6,4,2,wall,wall,1,ornament click,0,set,1,0,1,0,0,13,8,4,0,fake wall,fake wall,544
+5,6,15,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,5,18,0,fake wall,fake wall,2324
+5,7,11,1,wall,wall,4,click with specific object removed,176,set,1,1,1,0,0,12,7,10,0,door,door,1308
+5,7,25,0,corridor,floor,2,theron/party/creature,0,clear,4,0,1,0,0,3,8,25,0,door,door,3232
+5,7,27,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,11,27,0,corridor,corridor,3500
+5,7,27,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,10,28,0,corridor,corridor,3624
+5,7,28,0,corridor,floor,6,group generator,12,set,10,0,0,0,1,0,,,,,,2080
+5,8,15,3,wall,wall,1,ornament click,0,set,1,0,0,0,1,5,,,,,,1
+5,8,15,3,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,11,5,15,0,door,door,1940
+5,8,29,3,wall,wall,1,ornament click,0,set,1,0,0,0,1,6,,,,,,1
+5,8,29,3,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,7,8,25,0,door,door,3232
+5,9,17,2,wall,wall,2,click with any object,134,hold,1,0,1,1,0,14,13,23,0,wall,wall,2996
+5,9,23,0,wall,wall,2,click with any object,129,hold,1,0,1,1,0,14,13,23,3,wall,wall,2999
+5,9,25,0,corridor,floor,2,theron/party/creature,0,clear,4,0,1,0,0,3,8,25,0,door,door,3232
+5,10,2,3,wall,wall,13,"single object storage, rotate sensors",4,set,1,0,0,0,1,9,,,,,,1
+5,10,2,3,wall,wall,0,disabled,0,set,1,0,0,0,1,10,,,,,,0
+5,10,10,0,corridor,floor,1,theron/party/creature/object,0,set,1,1,1,0,0,1,10,9,0,door,door,1192
+5,10,15,2,wall,wall,1,ornament click,0,set,1,0,0,0,1,5,,,,,,1
+5,10,15,2,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,11,10,17,0,fake wall,fake wall,2216
+5,10,28,0,corridor,floor,6,group generator,17,set,1,0,0,0,1,0,,,,,,2304
+5,11,4,0,wall,wall,1,ornament click,0,set,1,1,0,0,1,5,,,,,,1
+5,11,4,0,wall,wall,1,ornament click,0,set,1,0,1,0,0,11,12,3,0,fake wall,fake wall,432
+5,11,10,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,1,0,0,0,11,10,0,teleporter,teleporter,1324
+5,11,27,0,corridor,floor,6,group generator,12,set,1,0,0,0,1,0,,,,,,2144
+5,11,28,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,7,28,0,corridor,corridor,3612
+5,12,10,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,1,0,0,0,12,10,0,teleporter,teleporter,1328
+5,12,17,2,wall,wall,2,click with any object,127,hold,1,0,1,1,0,14,13,23,1,wall,wall,2997
+5,12,23,0,wall,wall,2,click with any object,49,hold,1,0,1,1,0,14,13,23,2,wall,wall,2998
+5,12,27,1,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,6,14,27,1,teleporter,teleporter,3513
+5,12,27,1,wall,wall,1,ornament click,0,toggle,1,0,0,0,1,7,,,,,,1
+5,12,28,3,wall,wall,1,ornament click,0,set,1,0,0,0,1,5,,,,,,1
+5,12,28,3,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,11,8,25,0,door,door,3232
+5,13,10,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,1,0,0,0,13,10,0,teleporter,teleporter,1332
+5,13,19,3,wall,wall,0,disabled,0,set,1,0,0,0,1,14,,,,,,0
+5,13,19,3,wall,wall,5,and/or gate,0,set,1,0,0,0,1,0,,,,,,1
+5,13,23,3,wall,wall,6,countdown,4,clear,1,0,0,0,0,0,13,19,3,wall,wall,2487
+5,13,23,3,wall,wall,6,countdown,3,set,1,0,0,0,0,0,13,20,0,door,door,2612
+5,14,10,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,1,0,0,0,14,10,0,teleporter,teleporter,1336
+5,14,26,0,corridor,floor,3,party,0,clear,1,0,1,0,0,1,13,28,0,door,door,3636
+5,14,28,1,wall,wall,1,ornament click,0,set,1,1,0,0,1,5,,,,,,1
+5,14,28,1,wall,wall,1,ornament click,0,clear,1,0,1,0,0,11,15,27,1,pit,pit,3517
+5,15,10,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,1,0,0,0,15,10,0,teleporter,teleporter,1340
+5,15,26,0,corridor,floor,3,party,0,set,1,0,1,0,0,1,13,28,0,door,door,3636
+5,15,26,0,corridor,floor,3,party,0,set,1,0,0,0,0,1,15,27,0,pit,pit,3516
+5,15,28,0,corridor,floor,1,theron/party/creature/object,0,set,1,0,1,0,0,1,13,28,0,door,door,3636
+5,16,10,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,1,0,0,0,16,10,0,teleporter,teleporter,1344
+5,16,14,3,wall,wall,4,click with specific object removed,176,set,1,1,1,0,0,12,16,13,0,door,door,1728
+5,17,10,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,1,0,0,0,17,10,0,teleporter,teleporter,1348
+5,17,19,0,wall,wall,4,click with specific object removed,127,set,1,1,1,0,0,3,20,16,0,fake wall,fake wall,2128
+5,17,24,1,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,13,21,24,3,wall,wall,3159
+5,18,8,0,corridor,floor,3,party,0,set,1,1,1,0,0,1,24,8,0,door,door,1120
+5,18,14,3,wall,wall,4,click with specific object removed,176,set,1,1,1,0,0,12,18,13,0,door,door,1736
+5,18,20,1,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,13,21,24,0,wall,wall,3156
+5,19,4,0,teleporter,floor,1,theron/party/creature/object,0,hold,3,0,0,0,0,0,19,4,0,teleporter,teleporter,588
+5,19,4,0,teleporter,floor,1,theron/party/creature/object,0,hold,3,0,0,0,0,1,21,4,0,teleporter,teleporter,596
+5,19,4,0,teleporter,floor,1,theron/party/creature/object,0,hold,3,0,0,0,0,1,21,6,0,teleporter,teleporter,852
+5,19,5,0,teleporter,floor,1,theron/party/creature/object,0,hold,3,0,0,0,0,0,19,5,0,teleporter,teleporter,716
+5,20,9,0,wall,wall,3,click with specific object,178,clear,1,1,1,0,0,12,18,5,0,teleporter,teleporter,712
+5,20,9,0,wall,wall,4,click with specific object removed,178,set,1,1,1,0,0,12,19,8,0,door,door,1100
+5,20,22,2,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,13,21,24,1,wall,wall,3157
+5,20,24,0,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,13,21,24,2,wall,wall,3158
+5,21,24,3,wall,wall,5,and/or gate,3,set,1,0,0,0,0,0,20,21,0,fake wall,fake wall,2768
+5,22,8,0,corridor,floor,3,party,0,set,1,1,1,0,0,1,19,6,0,teleporter,teleporter,844
+5,22,8,0,corridor,floor,3,party,0,clear,0,1,1,0,0,1,24,8,0,door,door,1120
+5,22,11,2,wall,wall,4,click with specific object removed,176,set,1,1,1,0,0,12,23,12,2,door,door,1630
+5,22,22,2,wall,wall,1,ornament click,0,set,1,1,0,0,1,5,,,,,,1
+5,22,22,2,wall,wall,1,ornament click,0,set,1,0,1,0,0,11,23,23,0,fake wall,fake wall,3036
+5,24,11,1,wall,wall,4,click with specific object removed,176,set,1,1,1,0,0,12,24,10,0,door,door,1376
+5,24,15,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,29,17,0,corridor,corridor,2292
+5,24,20,0,corridor,floor,2,theron/party/creature,0,hold,1,0,1,0,0,2,23,23,0,fake wall,fake wall,3036
+5,24,27,1,wall,wall,0,disabled,0,set,1,0,1,0,1,8,,,,,,0
+5,25,3,0,wall,wall,1,ornament click,0,set,1,1,1,0,0,13,25,1,0,fake wall,fake wall,228
+5,25,14,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,25,18,0,corridor,corridor,2404
+5,25,18,0,corridor,floor,6,group generator,12,set,4,0,1,0,1,0,,,,,,2320
+5,25,27,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,0,19,0,corridor,corridor,2432
+5,26,11,3,wall,wall,1,ornament click,0,set,1,1,1,0,0,2,26,10,3,fake wall,fake wall,1387
+5,28,15,2,wall,wall,1,ornament click,0,set,1,1,1,0,0,13,29,27,0,fake wall,fake wall,3572
+5,29,17,0,corridor,floor,6,group generator,3,set,2,0,0,0,1,0,,,,,,2320
+5,30,27,3,wall,wall,1,ornament click,0,set,1,1,1,0,0,13,29,16,0,fake wall,fake wall,2164
+6,1,10,3,wall,wall,1,ornament click,0,set,1,1,1,0,0,7,0,2,0,fake wall,fake wall,256
+6,3,2,1,wall,wall,0,disabled,0,set,1,0,1,0,1,8,,,,,,0
+6,3,4,2,wall,wall,4,click with specific object removed,189,set,1,0,1,0,0,5,4,4,0,door,door,528
+6,3,7,0,wall,wall,4,click with specific object removed,190,set,1,1,1,0,0,9,2,7,0,door,door,904
+6,4,19,0,wall,wall,0,disabled,0,set,1,0,0,0,1,8,,,,,,0
+6,5,0,2,wall,wall,0,disabled,0,set,1,0,1,0,1,8,,,,,,0
+6,6,2,3,wall,wall,0,disabled,0,set,1,0,1,0,1,8,,,,,,0
+6,8,4,2,wall,wall,4,click with specific object removed,180,set,1,1,1,0,0,10,7,4,0,door,door,540
+6,9,4,0,wall,wall,0,disabled,0,set,1,0,1,0,1,8,,,,,,0
+6,12,4,2,wall,wall,4,click with specific object removed,180,set,1,1,1,0,0,10,11,4,0,door,door,556
+6,13,4,0,wall,wall,0,disabled,0,set,1,0,1,0,1,8,,,,,,0
+6,13,16,3,wall,wall,4,click with specific object removed,191,set,1,1,1,0,0,4,13,15,0,door,door,1972
+6,14,16,0,wall,wall,2,click with any object,27,set,1,1,1,1,0,8,13,15,0,door,door,1972
+6,14,16,0,wall,wall,2,click with any object,27,set,1,1,1,1,0,8,15,15,0,door,door,1980
+6,14,16,0,wall,wall,2,click with any object,27,set,6,1,1,1,0,8,14,17,0,fake wall,fake wall,2232
+6,14,16,0,wall,wall,2,click with any object,27,clear,6,1,1,1,0,8,16,17,0,teleporter,teleporter,2240
+6,14,16,0,wall,wall,2,click with any object,27,clear,6,1,1,1,0,8,12,17,0,teleporter,teleporter,2224
+6,15,16,1,wall,wall,4,click with specific object removed,191,set,1,1,1,0,0,4,15,15,0,door,door,1980
+6,16,4,2,wall,wall,4,click with specific object removed,180,set,1,1,1,0,0,10,15,4,0,door,door,572
+6,17,4,0,wall,wall,0,disabled,0,set,1,0,1,0,1,8,,,,,,0
+6,19,0,2,wall,wall,1,ornament click,0,set,1,1,1,0,0,7,3,1,0,fake wall,fake wall,140
+6,20,4,2,wall,wall,4,click with specific object removed,180,set,1,1,1,0,0,10,19,4,0,door,door,588
+6,21,4,0,wall,wall,0,disabled,0,set,1,0,1,0,1,8,,,,,,0
+6,23,3,1,wall,wall,0,disabled,0,set,0,0,0,0,1,8,,,,,,0
+6,25,20,1,wall,wall,0,disabled,0,set,1,0,0,0,1,8,,,,,,0
+6,25,20,1,wall,wall,1,ornament click,0,set,1,1,1,0,1,6,,,,,,1
+6,26,5,0,wall,wall,0,disabled,0,set,1,0,0,0,1,8,,,,,,0
+6,27,5,0,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,6,28,5,0,fake wall,fake wall,752
+6,27,14,2,wall,wall,4,click with specific object removed,190,set,1,1,1,0,0,9,26,14,1,door,door,1897
+6,27,19,2,wall,wall,4,click with specific object removed,190,set,1,1,1,0,0,9,26,19,1,door,door,2537
+6,27,22,2,wall,wall,4,click with specific object removed,190,set,1,1,1,0,0,9,26,22,1,door,door,2921
+6,28,8,0,wall,wall,0,disabled,0,set,0,0,0,0,1,8,,,,,,0
+7,0,4,2,wall,wall,1,ornament click,0,toggle,7,0,1,0,0,11,1,6,0,fake wall,fake wall,772
+7,1,11,1,wall,wall,4,click with specific object removed,178,set,1,1,1,0,0,7,2,12,0,door,door,1544
+7,2,2,1,wall,wall,8,single launcher explosion,0,set,1,0,0,0,1,9,,,,,,25
+7,2,10,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,2,19,0,corridor,corridor,2440
+7,2,19,0,corridor,floor,6,group generator,12,set,12,0,0,0,1,0,,,,,,3472
+7,2,26,0,corridor,floor,1,theron/party/creature/object,0,set,1,0,0,0,0,5,2,2,1,wall,wall,265
+7,3,9,0,corridor,floor,6,group generator,10,set,11,0,0,0,1,0,,,,,,2464
+7,4,30,0,corridor,floor,3,party,0,set,15,0,0,0,0,4,5,29,0,fake wall,fake wall,3732
+7,6,21,3,wall,wall,3,click with specific object,183,set,1,1,1,0,0,6,6,20,2,fake wall,fake wall,2586
+7,6,21,3,wall,wall,4,click with specific object removed,183,set,1,1,1,0,0,6,10,18,2,fake wall,fake wall,2346
+7,8,1,2,wall,wall,1,ornament click,0,set,1,1,1,0,0,11,9,1,0,fake wall,fake wall,164
+7,9,0,2,wall,wall,1,ornament click,0,set,1,0,0,0,1,5,,,,,,1
+7,9,0,2,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,12,9,2,0,teleporter,teleporter,292
+7,9,22,3,wall,wall,1,ornament click,0,set,1,0,0,0,1,5,,,,,,1
+7,9,22,3,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,12,8,21,0,fake wall,fake wall,2720
+7,10,16,0,wall,wall,1,ornament click,0,set,1,0,1,0,0,10,6,15,0,fake wall,fake wall,1944
+7,10,24,2,wall,wall,1,ornament click,0,set,1,1,1,0,0,10,11,24,0,fake wall,fake wall,3116
+7,12,6,0,corridor,floor,6,group generator,2,set,1,0,0,0,1,0,,,,,,2176
+7,12,15,0,corridor,floor,3,party,0,toggle,1,0,1,0,0,5,10,15,0,pit,pit,1960
+7,13,14,0,corridor,floor,3,party,0,toggle,1,0,1,0,0,4,13,12,0,pit,pit,1588
+7,13,15,0,corridor,floor,6,group generator,12,set,1,0,0,0,1,0,,,,,,2320
+7,13,20,0,pit,floor,3,party,0,set,1,0,0,0,0,0,13,15,0,corridor,corridor,1972
+7,14,19,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,17,8,0,corridor,corridor,1092
+7,14,20,0,corridor,floor,3,party,0,set,0,0,1,0,0,4,12,6,0,corridor,corridor,816
+7,14,20,0,corridor,floor,3,party,0,set,1,0,0,0,0,4,3,9,0,corridor,corridor,1164
+7,14,20,0,corridor,floor,3,party,0,toggle,0,0,1,0,0,4,13,20,0,pit,pit,2612
+7,14,21,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,13,15,0,corridor,corridor,1972
+7,14,30,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,24,20,0,corridor,corridor,2656
+7,15,13,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,17,8,0,corridor,corridor,1092
+7,15,20,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,24,20,0,corridor,corridor,2656
+7,16,25,1,wall,wall,1,ornament click,0,set,1,0,0,0,1,4,,,,,,1
+7,16,25,1,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,8,15,24,0,fake wall,fake wall,3132
+7,17,8,0,corridor,floor,6,group generator,8,set,10,0,0,0,1,0,,,,,,2608
+7,17,15,0,corridor,floor,3,party,0,toggle,1,0,1,0,0,4,17,13,0,pit,pit,1732
+7,17,23,0,corridor,floor,3,party,0,clear,1,0,0,0,0,4,18,24,0,pit,pit,3144
+7,19,17,0,corridor,floor,3,party,0,toggle,1,0,1,0,0,4,21,17,0,pit,pit,2260
+7,20,17,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,24,20,0,corridor,corridor,2656
+7,22,27,0,wall,wall,1,ornament click,0,set,1,1,1,0,0,11,23,26,0,fake wall,fake wall,3420
+7,24,20,0,corridor,floor,6,group generator,8,set,10,0,0,0,1,0,,,,,,2608
+7,24,30,0,corridor,floor,3,party,0,clear,1,0,0,0,0,4,5,29,0,fake wall,fake wall,3732
+7,26,7,0,wall,wall,1,ornament click,0,set,1,1,0,0,1,4,,,,,,1
+7,26,7,0,wall,wall,1,ornament click,0,set,1,1,1,0,0,8,29,7,0,fake wall,fake wall,1012
+7,28,18,3,wall,wall,1,ornament click,0,set,1,0,0,0,1,4,,,,,,1
+7,28,18,3,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,8,29,19,0,fake wall,fake wall,2548
+8,1,15,0,wall,wall,1,ornament click,0,set,1,1,0,0,1,7,,,,,,1
+8,1,15,0,wall,wall,1,ornament click,0,set,1,1,1,0,0,9,1,12,0,fake wall,fake wall,1540
+8,1,28,3,wall,wall,0,disabled,0,set,1,0,0,0,1,11,,,,,,0
+8,4,2,3,wall,wall,1,ornament click,0,set,1,1,1,0,0,10,2,1,0,fake wall,fake wall,136
+8,8,13,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,9,27,0,corridor,corridor,3492
+8,9,7,0,pit,floor,4,object,131,set,1,1,1,0,0,0,9,8,0,door,door,1060
+8,9,11,0,corridor,floor,1,theron/party/creature/object,0,set,1,1,0,0,0,0,28,0,0,teleporter,teleporter,112
+8,9,27,0,corridor,floor,6,group generator,4,set,1,0,0,0,1,0,,,,,,2400
+8,10,8,0,wall,wall,1,ornament click,0,set,1,0,0,0,1,5,,,,,,1
+8,10,8,0,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,6,9,8,0,door,door,1060
+8,10,8,2,wall,wall,1,ornament click,0,toggle,1,0,0,0,1,13,,,,,,1
+8,10,8,2,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,12,9,7,0,pit,pit,932
+8,11,16,2,wall,wall,0,disabled,0,set,1,0,0,0,1,15,,,,,,0
+8,12,16,2,wall,wall,0,disabled,0,set,1,0,0,0,1,11,,,,,,0
+8,15,25,3,wall,wall,4,click with specific object removed,183,set,1,1,1,0,0,8,15,26,0,fake wall,fake wall,3388
+8,18,3,0,corridor,floor,1,theron/party/creature/object,0,set,1,0,1,0,0,3,22,3,3,wall,wall,475
+8,18,4,0,corridor,floor,1,theron/party/creature/object,0,set,1,0,1,0,0,3,22,4,3,wall,wall,603
+8,19,3,0,corridor,floor,1,theron/party/creature/object,0,set,1,0,1,0,0,3,22,3,3,wall,wall,475
+8,19,4,0,corridor,floor,1,theron/party/creature/object,0,set,1,0,1,0,0,3,22,4,3,wall,wall,603
+8,20,3,0,corridor,floor,1,theron/party/creature/object,0,set,1,0,1,0,0,3,22,3,3,wall,wall,475
+8,20,4,0,corridor,floor,1,theron/party/creature/object,0,set,1,0,1,0,0,3,22,4,3,wall,wall,603
+8,22,3,3,wall,wall,8,single launcher explosion,0,set,1,0,1,0,1,14,,,,,,30
+8,22,4,3,wall,wall,8,single launcher explosion,0,set,1,0,1,0,1,14,,,,,,30
+8,23,0,0,corridor,floor,6,group generator,4,set,10,0,0,0,1,0,,,,,,2032
+8,23,16,0,wall,wall,2,click with any object,138,set,1,1,1,0,0,15,22,15,0,door,door,2008
+8,24,26,1,wall,wall,1,ornament click,0,set,1,1,0,0,1,7,,,,,,1
+8,24,26,1,wall,wall,1,ornament click,0,set,1,1,1,0,0,9,20,28,0,fake wall,fake wall,3664
+8,25,14,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,23,0,0,corridor,corridor,92
+9,1,22,2,wall,wall,1,ornament click,0,set,1,1,1,0,0,13,0,22,1,fake wall,fake wall,2817
+9,1,31,0,corridor,floor,3,party,0,clear,1,0,0,0,0,0,1,24,0,teleporter,teleporter,3076
+9,1,31,0,corridor,floor,3,party,0,clear,1,0,0,0,0,0,1,29,0,teleporter,teleporter,3716
+9,2,11,1,wall,wall,4,click with specific object removed,177,set,1,1,1,0,0,11,2,10,1,door,door,1289
+9,2,13,1,wall,wall,4,click with specific object removed,177,set,1,1,1,0,0,11,2,14,1,door,door,1801
+9,2,31,0,corridor,floor,6,group generator,2,set,1,0,0,0,1,0,,,,,,2208
+9,5,12,0,corridor,floor,6,group generator,3,set,12,0,0,0,1,0,,,,,,2147
+9,6,23,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,2,31,0,corridor,corridor,3976
+9,6,24,0,wall,wall,1,ornament click,0,set,1,0,1,0,1,6,,,,,,1
+9,6,24,0,wall,wall,1,ornament click,0,clear,1,0,0,0,0,10,3,28,0,teleporter,teleporter,3596
+9,6,24,0,wall,wall,1,ornament click,0,clear,1,0,0,0,0,6,1,23,0,teleporter,teleporter,2948
+9,6,24,0,wall,wall,1,ornament click,0,clear,1,0,0,0,0,10,5,24,0,teleporter,teleporter,3092
+9,9,29,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,16,29,0,corridor,corridor,3776
+9,11,26,0,wall,wall,1,ornament click,0,set,1,1,1,0,1,5,,,,,,1
+9,11,26,0,wall,wall,1,ornament click,0,set,1,1,1,0,0,4,12,26,0,fake wall,fake wall,3376
+9,14,5,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,27,15,0,corridor,corridor,2028
+9,14,12,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,5,12,0,corridor,corridor,1556
+9,16,4,0,wall,wall,1,ornament click,0,set,15,0,1,0,0,10,14,24,0,teleporter,teleporter,3128
+9,16,4,0,wall,wall,1,ornament click,0,set,1,0,1,0,0,10,16,3,0,teleporter,teleporter,448
+9,16,17,1,wall,wall,0,disabled,0,set,1,0,0,0,1,8,,,,,,0
+9,16,17,1,wall,wall,13,"single object storage, rotate sensors",4,set,1,0,0,0,1,9,,,,,,1
+9,16,29,0,corridor,floor,6,group generator,2,set,1,0,0,0,1,0,,,,,,2208
+9,18,10,0,corridor,floor,3,party,0,set,1,1,1,0,0,3,18,11,0,door,door,1480
+9,18,14,0,corridor,floor,3,party,0,set,1,1,1,0,0,3,18,13,0,door,door,1736
+9,19,11,2,wall,wall,4,click with specific object removed,177,set,1,1,1,0,0,11,20,12,1,door,door,1617
+9,19,22,1,wall,wall,4,click with specific object removed,183,set,1,1,1,0,0,7,19,23,1,fake wall,fake wall,3021
+9,19,25,2,wall,wall,1,ornament click,0,set,1,1,1,0,0,12,23,29,0,fake wall,fake wall,3804
+9,21,7,0,corridor,floor,6,group generator,0,set,1,0,0,0,1,0,,,,,,2144
+9,22,6,1,wall,wall,1,ornament click,0,set,1,1,1,0,0,12,26,1,0,fake wall,fake wall,232
+9,22,6,2,wall,wall,1,ornament click,0,set,1,1,1,0,0,13,23,7,0,fake wall,fake wall,988
+9,22,14,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,0,0,0,3,22,14,0,teleporter,teleporter,1880
+9,22,15,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,0,0,0,3,22,15,0,teleporter,teleporter,2008
+9,22,16,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,0,0,0,3,22,16,0,teleporter,teleporter,2136
+9,22,17,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,0,0,0,3,22,17,0,teleporter,teleporter,2264
+9,22,18,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,0,0,0,3,22,18,0,teleporter,teleporter,2392
+9,23,14,0,teleporter,floor,3,party,0,hold,1,0,0,0,0,3,23,14,0,teleporter,teleporter,1884
+9,23,18,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,0,0,0,3,23,18,0,teleporter,teleporter,2396
+9,24,14,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,0,0,0,3,24,14,0,teleporter,teleporter,1888
+9,24,15,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,0,0,0,3,24,15,0,teleporter,teleporter,2016
+9,24,16,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,0,0,0,3,24,16,0,teleporter,teleporter,2144
+9,24,17,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,0,0,0,3,24,17,0,teleporter,teleporter,2272
+9,24,18,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,0,0,0,3,24,18,0,teleporter,teleporter,2400
+9,24,27,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,21,7,0,corridor,corridor,980
+9,24,29,3,wall,wall,1,ornament click,0,set,1,1,1,0,0,12,18,26,0,fake wall,fake wall,3400
+9,27,15,0,corridor,floor,6,group generator,3,set,12,0,0,0,1,0,,,,,,2064
+10,0,0,0,teleporter,floor,3,party,2,set,0,0,0,0,0,0,0,0,0,teleporter,teleporter,0
+10,0,0,0,teleporter,floor,3,party,2,clear,2,0,0,0,0,0,0,0,0,teleporter,teleporter,0
+10,0,5,2,wall,wall,3,click with specific object,178,set,1,1,1,0,0,13,3,12,0,teleporter,teleporter,1548
+10,0,5,2,wall,wall,3,click with specific object,178,set,1,1,1,0,0,13,2,11,0,teleporter,teleporter,1416
+10,0,5,2,wall,wall,3,click with specific object,178,set,1,1,1,0,0,13,1,12,0,teleporter,teleporter,1540
+10,0,5,2,wall,wall,3,click with specific object,178,set,1,1,1,0,0,13,0,11,0,teleporter,teleporter,1408
+10,0,5,2,wall,wall,4,click with specific object removed,178,set,1,1,1,0,0,13,12,6,0,fake wall,fake wall,816
+10,0,8,0,teleporter,floor,3,party,1,clear,2,0,0,0,0,0,0,8,0,teleporter,teleporter,1024
+10,0,8,0,teleporter,floor,3,party,1,set,0,0,0,0,0,0,0,8,0,teleporter,teleporter,1024
+10,0,14,1,wall,wall,2,click with any object,39,set,0,1,1,1,0,7,2,12,0,wall,wall,1544
+10,1,6,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,17,29,0,corridor,corridor,3780
+10,1,15,0,wall,wall,8,single launcher explosion,7,set,0,0,0,1,1,10,,,,,,140
+10,1,28,2,wall,wall,1,ornament click,0,set,1,1,1,0,0,9,1,31,0,fake wall,fake wall,3972
+10,2,12,0,wall,wall,5,and/or gate,240,clear,0,0,0,0,0,0,8,12,0,door,door,1568
+10,2,12,0,wall,wall,5,and/or gate,240,set,0,0,0,0,0,0,7,14,0,wall,wall,1820
+10,2,12,0,wall,wall,5,and/or gate,240,set,0,0,0,0,0,0,7,11,2,wall,wall,1438
+10,2,12,0,wall,wall,5,and/or gate,240,set,1,0,0,0,0,0,6,12,1,wall,wall,1561
+10,2,12,0,wall,wall,5,and/or gate,112,set,0,0,0,0,0,0,6,12,2,wall,wall,1562
+10,2,12,0,wall,wall,5,and/or gate,112,set,0,0,0,0,0,0,8,13,3,wall,wall,1699
+10,2,12,0,wall,wall,5,and/or gate,112,set,0,0,0,0,0,0,5,13,1,wall,wall,1685
+10,2,12,0,wall,wall,5,and/or gate,112,set,0,0,0,0,0,0,6,15,0,wall,wall,1944
+10,2,12,0,wall,wall,5,and/or gate,48,set,0,0,0,0,0,0,7,14,3,wall,wall,1823
+10,2,12,0,wall,wall,5,and/or gate,48,set,0,0,0,0,0,0,5,15,0,wall,wall,1940
+10,2,12,0,wall,wall,5,and/or gate,48,set,0,0,0,0,0,0,4,15,0,wall,wall,1936
+10,2,12,0,wall,wall,5,and/or gate,16,set,0,0,0,0,0,0,3,15,0,wall,wall,1932
+10,2,12,0,wall,wall,5,and/or gate,16,set,0,0,0,0,0,0,2,15,0,wall,wall,1928
+10,2,12,0,wall,wall,5,and/or gate,16,set,0,0,0,0,0,0,1,15,0,wall,wall,1924
+10,2,14,0,corridor,floor,8,party possession,39,set,0,1,0,0,0,0,2,12,1,wall,wall,1545
+10,2,15,0,wall,wall,8,single launcher explosion,7,set,0,0,0,1,1,10,,,,,,150
+10,3,15,0,wall,wall,8,single launcher explosion,7,set,0,0,0,1,1,10,,,,,,160
+10,3,16,0,corridor,floor,6,group generator,16,set,12,0,0,0,1,0,,,,,,2070
+10,4,14,0,corridor,floor,8,party possession,39,set,0,1,0,0,0,0,2,12,2,wall,wall,1546
+10,4,15,0,wall,wall,8,single launcher explosion,7,set,0,0,0,1,1,10,,,,,,160
+10,5,13,1,wall,wall,8,single launcher explosion,7,set,0,0,0,1,1,10,,,,,,200
+10,5,15,0,wall,wall,8,single launcher explosion,7,set,0,0,0,1,1,10,,,,,,170
+10,6,12,1,wall,wall,8,single launcher explosion,7,set,0,0,0,1,1,10,,,,,,255
+10,6,12,2,wall,wall,8,single launcher explosion,7,set,0,0,0,1,1,10,,,,,,190
+10,6,14,0,corridor,floor,8,party possession,39,set,0,1,0,0,0,0,2,12,3,wall,wall,1547
+10,6,15,0,wall,wall,8,single launcher explosion,7,set,0,0,0,1,1,10,,,,,,180
+10,6,22,0,corridor,floor,6,group generator,20,set,1,0,0,0,1,0,,,,,,2144
+10,7,11,2,wall,wall,8,single launcher explosion,7,set,0,0,0,1,1,10,,,,,,255
+10,7,14,0,wall,wall,8,single launcher explosion,7,set,0,0,0,1,1,10,,,,,,255
+10,7,14,3,wall,wall,9,double launcher new object,55,set,0,0,0,1,1,8,,,,,,200
+10,8,9,0,teleporter,floor,3,party,4,clear,2,0,0,0,0,0,8,9,0,teleporter,teleporter,1184
+10,8,9,0,teleporter,floor,3,party,4,set,0,0,0,0,0,0,8,9,0,teleporter,teleporter,1184
+10,8,13,3,wall,wall,8,single launcher explosion,7,set,0,0,0,1,1,10,,,,,,210
+10,9,1,0,teleporter,floor,3,party,3,clear,2,0,0,0,0,0,9,1,0,teleporter,teleporter,164
+10,9,1,0,teleporter,floor,3,party,3,set,0,0,0,0,0,0,9,1,0,teleporter,teleporter,164
+10,9,5,2,wall,wall,4,click with specific object removed,176,set,15,1,1,0,0,11,10,6,0,door,door,808
+10,9,9,0,corridor,floor,2,theron/party/creature,0,set,1,0,0,0,0,0,5,4,0,wall,wall,532
+10,9,15,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,3,16,0,corridor,corridor,2060
+10,9,25,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,3,16,0,corridor,corridor,2060
+10,10,23,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,6,22,0,corridor,corridor,2840
+10,10,25,0,corridor,floor,3,party,0,set,1,1,1,0,0,1,11,25,0,door,door,3244
+10,11,23,0,corridor,floor,3,party,0,set,1,1,1,0,0,1,12,23,0,door,door,2992
+10,15,25,1,wall,wall,0,disabled,0,set,1,0,0,0,1,7,,,,,,0
+10,15,25,1,wall,wall,1,ornament click,0,set,1,1,1,0,1,9,,,,,,1
+10,17,11,2,wall,wall,4,click with specific object removed,181,set,1,1,1,0,0,14,16,12,1,door,door,1601
+10,17,20,0,corridor,floor,3,party,0,set,1,1,1,0,0,1,17,21,0,door,door,2756
+10,17,29,0,corridor,floor,6,group generator,17,set,12,0,0,0,1,0,,,,,,2144
+10,18,13,0,wall,wall,4,click with specific object removed,181,set,1,1,1,0,0,14,19,13,1,door,door,1741
+10,18,20,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,29,3,0,corridor,corridor,500
+10,18,20,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,25,20,0,corridor,corridor,2660
+10,19,14,0,teleporter,floor,3,party,0,set,1,0,0,0,0,0,6,22,0,corridor,corridor,2840
+10,19,24,1,wall,wall,4,click with specific object removed,183,set,1,1,1,0,0,4,19,25,1,fake wall,fake wall,3277
+10,20,20,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,0,0,0,1,20,20,0,teleporter,teleporter,2640
+10,20,21,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,0,0,0,1,20,21,0,teleporter,teleporter,2768
+10,20,22,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,0,0,0,1,20,22,0,teleporter,teleporter,2896
+10,20,23,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,20,22,0,teleporter,teleporter,2896
+10,20,23,0,corridor,floor,3,party,0,clear,1,0,0,0,0,0,22,20,0,teleporter,teleporter,2648
+10,21,11,2,wall,wall,4,click with specific object removed,181,set,1,1,1,0,0,14,22,12,1,door,door,1625
+10,21,20,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,0,0,0,1,21,20,0,teleporter,teleporter,2644
+10,21,24,3,wall,wall,2,click with any object,193,set,1,1,1,0,0,5,21,23,0,fake wall,fake wall,3028
+10,22,19,2,wall,wall,2,click with any object,189,set,1,1,1,1,0,7,22,20,0,teleporter,teleporter,2648
+10,22,21,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,0,0,0,1,22,21,0,teleporter,teleporter,2776
+10,22,22,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,0,0,0,1,22,22,0,teleporter,teleporter,2904
+10,22,23,0,teleporter,floor,1,theron/party/creature/object,0,hold,1,0,0,0,0,1,22,23,0,teleporter,teleporter,3032
+10,23,1,0,corridor,floor,3,party,4,set,3,1,1,0,0,0,24,3,0,fake wall,fake wall,480
+10,23,3,1,wall,wall,1,ornament click,0,set,1,1,1,0,0,12,24,4,0,fake wall,fake wall,608
+10,23,10,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,25,20,0,corridor,corridor,2660
+10,23,10,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,29,3,0,corridor,corridor,500
+10,25,20,0,corridor,floor,6,group generator,17,set,12,0,0,0,1,0,,,,,,2070
+10,25,27,1,wall,wall,0,disabled,0,set,1,0,0,0,0,7,25,27,1,wall,wall,3557
+10,25,27,1,wall,wall,4,click with specific object removed,125,set,1,1,1,0,1,6,,,,,,1
+10,25,28,1,wall,wall,0,disabled,0,set,1,0,0,0,0,7,25,28,1,wall,wall,3685
+10,25,28,1,wall,wall,4,click with specific object removed,125,set,1,1,1,0,1,6,,,,,,1
+10,26,26,2,wall,wall,0,disabled,0,set,1,0,0,0,0,7,26,26,2,wall,wall,3434
+10,26,26,2,wall,wall,4,click with specific object removed,125,set,1,1,1,0,1,6,,,,,,1
+10,26,29,0,wall,wall,0,disabled,0,set,1,0,0,0,0,7,26,29,0,wall,wall,3816
+10,26,29,0,wall,wall,4,click with specific object removed,125,set,1,1,1,0,1,6,,,,,,1
+10,27,26,2,wall,wall,0,disabled,0,set,1,0,0,0,0,7,27,26,2,wall,wall,3438
+10,27,26,2,wall,wall,4,click with specific object removed,125,set,1,1,1,0,1,6,,,,,,1
+10,28,27,3,wall,wall,0,disabled,0,set,1,0,0,0,0,7,28,27,3,wall,wall,3571
+10,28,27,3,wall,wall,4,click with specific object removed,125,set,1,1,1,0,1,6,,,,,,1
+10,28,28,3,wall,wall,0,disabled,0,set,1,0,0,0,0,7,28,28,3,wall,wall,3699
+10,28,28,3,wall,wall,4,click with specific object removed,125,set,1,1,1,0,1,6,,,,,,1
+10,29,3,0,corridor,floor,6,group generator,17,set,12,0,0,0,1,0,,,,,,2070
+11,1,23,0,wall,wall,0,disabled,0,set,1,0,0,0,1,9,,,,,,0
+11,3,16,2,wall,wall,1,ornament click,0,set,1,1,0,0,1,4,,,,,,1
+11,3,16,2,wall,wall,1,ornament click,0,set,1,0,1,0,0,3,28,3,0,door,door,496
+11,3,22,1,wall,wall,4,click with specific object removed,188,set,1,1,1,0,0,12,3,21,0,door,door,2700
+11,3,26,3,wall,wall,1,ornament click,0,set,1,1,1,0,0,8,1,25,0,fake wall,fake wall,3204
+11,4,28,2,wall,wall,1,ornament click,0,set,1,0,0,0,1,10,,,,,,1
+11,4,28,2,wall,wall,1,ornament click,0,set,1,1,1,0,0,11,19,22,0,door,door,2892
+11,5,25,2,wall,wall,4,click with specific object removed,186,set,1,1,1,0,0,13,6,25,0,door,door,3224
+11,8,7,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,16,1,0,corridor,corridor,192
+11,9,1,1,wall,wall,1,ornament click,0,toggle,1,0,0,0,0,14,10,2,1,fake wall,fake wall,297
+11,10,16,2,wall,wall,4,click with specific object removed,183,set,1,1,1,0,0,5,9,17,1,fake wall,fake wall,2213
+11,11,12,1,wall,wall,0,disabled,0,set,1,0,0,0,1,9,,,,,,0
+11,12,25,0,corridor,floor,3,party,0,toggle,1,0,1,0,0,1,10,29,0,pit,pit,3752
+11,12,25,0,corridor,floor,3,party,0,toggle,1,0,1,0,0,1,10,28,0,pit,pit,3624
+11,12,25,0,corridor,floor,3,party,0,toggle,1,0,1,0,0,1,10,27,0,pit,pit,3496
+11,12,25,0,corridor,floor,3,party,0,toggle,1,0,1,0,0,1,10,26,0,pit,pit,3368
+11,13,12,0,corridor,floor,3,party,0,set,1,1,0,0,0,0,16,9,0,door,door,1216
+11,15,6,0,corridor,floor,6,group generator,19,set,10,0,0,0,1,0,,,,,,2144
+11,16,1,0,corridor,floor,6,group generator,21,set,1,0,0,0,1,0,,,,,,2144
+11,19,9,3,wall,wall,1,ornament click,0,set,1,1,1,0,1,6,,,,,,1
+11,19,9,3,wall,wall,1,ornament click,0,clear,1,1,0,0,0,6,16,9,1,door,door,1217
+11,19,9,3,wall,wall,1,ornament click,0,set,1,1,1,0,0,6,18,10,1,door,door,1353
+11,19,9,3,wall,wall,1,ornament click,0,clear,1,1,1,0,0,7,19,11,0,wall,wall,1484
+11,19,11,0,wall,wall,5,and/or gate,32,toggle,2,0,0,0,0,0,19,11,1,wall,wall,1485
+11,19,11,0,wall,wall,5,and/or gate,48,toggle,2,0,0,0,0,0,19,11,0,wall,wall,1484
+11,19,11,0,wall,wall,5,and/or gate,16,toggle,2,0,0,0,0,0,19,11,1,wall,wall,1485
+11,19,11,0,wall,wall,5,and/or gate,0,toggle,2,0,0,0,0,0,19,11,0,wall,wall,1484
+11,19,11,2,wall,wall,5,and/or gate,32,hold,1,0,0,0,0,0,15,12,1,pit,pit,1597
+11,19,11,2,wall,wall,5,and/or gate,48,hold,1,0,0,0,0,0,16,12,1,pit,pit,1601
+11,19,11,2,wall,wall,5,and/or gate,16,hold,1,0,0,0,0,0,16,11,1,pit,pit,1473
+11,19,11,2,wall,wall,5,and/or gate,0,hold,1,0,0,0,0,0,15,11,1,pit,pit,1469
+11,21,7,0,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,14,24,9,0,fake wall,fake wall,1248
+11,21,11,0,corridor,floor,6,group generator,21,set,1,0,0,0,1,0,,,,,,2144
+11,22,7,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,15,6,0,corridor,corridor,828
+11,23,21,1,wall,wall,1,ornament click,0,set,1,1,1,0,0,14,26,22,0,fake wall,fake wall,2920
+11,24,11,0,corridor,floor,3,party,0,set,3,0,1,1,0,2,27,11,0,corridor,corridor,1516
+11,24,11,0,corridor,floor,3,party,0,set,3,0,1,1,0,2,21,11,0,corridor,corridor,1492
+11,24,11,0,corridor,floor,3,party,0,set,3,0,1,1,0,2,23,11,0,door,door,1500
+11,24,11,0,corridor,floor,3,party,0,set,3,0,1,1,0,2,24,12,0,door,door,1632
+11,24,11,0,corridor,floor,3,party,0,set,3,0,1,1,0,2,25,11,0,door,door,1508
+11,26,7,0,corridor,floor,2,theron/party/creature,0,clear,1,0,0,0,0,0,27,7,3,wall,wall,1007
+11,27,7,3,wall,wall,6,countdown,3,set,1,1,1,0,0,0,27,6,0,fake wall,fake wall,876
+11,27,11,0,corridor,floor,6,group generator,21,set,1,0,0,0,1,0,,,,,,2144
+12,1,8,3,wall,wall,4,click with specific object removed,183,set,1,1,1,0,0,3,1,9,0,fake wall,fake wall,1156
+12,2,18,0,corridor,floor,6,group generator,11,set,1,0,0,0,1,1,,,,,,2195
+12,3,18,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,2,18,0,corridor,corridor,2312
+12,5,9,0,corridor,floor,1,theron/party/creature/object,0,clear,1,1,0,0,0,0,3,9,0,fake wall,fake wall,1164
+12,5,9,0,corridor,floor,1,theron/party/creature/object,0,clear,1,1,1,0,0,0,8,8,0,fake wall,fake wall,1056
+12,7,1,0,corridor,floor,6,group generator,11,set,1,0,0,0,1,1,,,,,,2725
+12,7,5,0,wall,wall,1,ornament click,0,set,1,0,0,0,1,4,,,,,,1
+12,7,5,0,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,2,6,4,1,fake wall,fake wall,537
+12,8,1,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,7,1,0,corridor,corridor,156
+12,11,11,0,teleporter,floor,3,party,0,set,1,0,0,0,0,0,13,12,0,corridor,corridor,1588
+12,11,11,0,teleporter,floor,3,party,0,set,1,0,0,0,0,0,13,10,0,corridor,corridor,1332
+12,11,11,0,teleporter,floor,3,party,0,set,1,0,0,0,0,0,12,12,0,corridor,corridor,1584
+12,11,11,0,teleporter,floor,3,party,0,set,1,0,0,0,0,0,19,4,0,corridor,corridor,588
+12,11,11,0,teleporter,floor,3,party,0,set,1,0,0,0,0,0,14,10,0,corridor,corridor,1336
+12,12,10,0,corridor,floor,6,group generator,11,set,1,0,0,0,1,1,,,,,,2320
+12,12,11,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,14,10,0,corridor,corridor,1336
+12,12,12,0,corridor,floor,6,group generator,11,set,1,0,0,0,1,1,,,,,,2320
+12,13,10,0,corridor,floor,6,group generator,11,set,1,0,0,0,1,1,,,,,,2320
+12,13,12,0,corridor,floor,6,group generator,11,set,1,0,0,0,1,1,,,,,,2320
+12,14,3,0,corridor,floor,3,party,0,set,1,0,0,0,0,1,14,3,0,corridor,corridor,440
+12,14,10,0,corridor,floor,6,group generator,11,set,1,0,0,0,1,1,,,,,,2320
+12,18,2,0,wall,wall,0,disabled,0,set,1,0,0,0,1,5,,,,,,0
+12,18,11,0,corridor,floor,6,group generator,11,set,1,0,0,0,1,1,,,,,,2144
+12,18,13,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,20,9,0,corridor,corridor,1232
+12,18,13,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,19,10,0,corridor,corridor,1356
+12,18,13,0,corridor,floor,3,party,0,set,1,0,0,0,0,0,18,11,0,corridor,corridor,1480
+12,18,16,0,corridor,floor,3,party,0,set,1,0,0,0,0,1,18,16,0,corridor,corridor,2120
+12,19,4,0,corridor,floor,6,group generator,11,set,1,0,0,0,1,1,,,,,,2320
+12,19,10,0,corridor,floor,6,group generator,11,set,1,0,0,0,1,1,,,,,,2144
+12,20,9,0,corridor,floor,6,group generator,11,set,1,0,0,0,1,1,,,,,,2144
+13,4,9,3,wall,wall,4,click with specific object removed,185,set,1,1,1,0,0,5,2,9,1,fake wall,fake wall,1161
+13,12,1,1,wall,wall,0,disabled,0,set,1,0,0,0,1,6,,,,,,0
+13,18,5,3,wall,wall,1,ornament click,0,toggle,1,0,1,0,1,11,,,,,,1
+13,18,5,3,wall,wall,1,ornament click,0,toggle,1,0,1,0,0,12,17,6,1,fake wall,fake wall,837
+13,21,5,0,corridor,floor,2,theron/party/creature,0,set,1,0,0,0,0,0,22,5,0,door,door,728
+13,22,6,1,wall,wall,4,click with specific object removed,127,set,1,0,1,0,0,7,22,5,0,door,door,728
+13,22,6,1,wall,wall,4,click with specific object removed,126,set,1,0,1,0,0,7,22,5,0,door,door,728
+13,22,6,1,wall,wall,4,click with specific object removed,125,set,1,0,1,0,0,7,22,5,0,door,door,728
+13,23,4,1,wall,wall,0,disabled,0,set,1,0,0,0,0,3,23,4,1,wall,wall,605
+13,23,8,2,wall,wall,4,click with specific object removed,179,set,1,1,1,0,0,4,24,8,0,door,door,1120
+13,24,3,2,wall,wall,0,disabled,0,set,1,1,0,0,1,8,,,,,,0
+13,24,3,2,wall,wall,16,object exchanger,27,set,1,1,0,0,1,9,,,,,,1
+13,24,3,2,wall,wall,17,"click w/ object removed, remove sensor",197,set,1,0,0,0,1,10,,,,,,0
+13,24,7,0,corridor,floor,3,party,0,clear,1,0,0,0,0,0,22,5,0,door,door,728
+13,24,7,0,corridor,floor,8,party possession,28,set,1,1,1,0,0,0,23,1,0,teleporter,teleporter,220

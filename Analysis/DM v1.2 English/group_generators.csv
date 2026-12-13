@@ -1,0 +1,51 @@
+level,x,y,creatureType,creature,creatures,countField,randomize,healthMultiplierField,healthMultiplier,usesMapDifficulty,rearmField,rearmTicks,onceOnly,audible
+2,24,28,16,Trolin / Ant Man,1 to 2,10,1,0,1,True,141,960,0,0
+3,0,17,6,Screamer,1 to 4,12,1,0,2,True,131,320,0,0
+3,4,15,15,Magenta Worm / Worm,2,2,0,0,2,True,155,1856,0,0
+3,4,23,15,Magenta Worm / Worm,2,2,0,0,2,True,145,1216,0,0
+3,7,23,7,Rock / Rockpile,1,1,0,0,2,True,163,2368,0,0
+3,8,14,6,Screamer,2,2,0,0,2,True,163,2368,0,0
+3,10,17,15,Magenta Worm / Worm,2,2,0,0,2,True,163,2368,0,0
+3,15,6,15,Magenta Worm / Worm,2,2,0,0,2,True,163,2368,0,0
+3,24,5,15,Magenta Worm / Worm,2,2,0,0,2,True,145,1216,0,0
+4,0,17,1,Swamp Slime / Slime Devil,1 to 4,12,1,0,2,True,131,320,0,0
+4,12,5,13,Couatl,1,1,0,0,2,True,136,640,0,0
+5,0,19,3,Wizard Eye / Flying Eye,1 to 2,10,1,0,2,True,141,960,0,0
+5,7,28,12,Skeleton,1 to 2,10,1,0,2,True,130,256,0,0
+5,10,28,17,Giant Wasp / Muncher,1,1,0,0,2,True,144,1152,0,0
+5,11,27,12,Skeleton,1,1,0,0,2,True,134,512,0,0
+5,25,18,12,Skeleton,4,4,0,0,2,True,145,1216,0,1
+5,29,17,3,Wizard Eye / Flying Eye,2,2,0,0,2,True,145,1216,0,0
+7,2,19,12,Skeleton,1 to 4,12,1,0,3,True,217,5824,0,0
+7,3,9,10,Mummy,1 to 3,11,1,0,3,True,154,1792,0,0
+7,12,6,2,Giggler,1,1,0,0,3,True,136,640,0,0
+7,13,15,12,Skeleton,1,1,0,0,3,True,145,1216,0,0
+7,17,8,8,Ghost / Rive,1 to 2,10,1,0,3,True,163,2368,0,0
+7,24,20,8,Ghost / Rive,1 to 2,10,1,0,3,True,163,2368,0,0
+8,9,27,4,Pain Rat / Hellhound,1,1,0,0,3,True,150,1536,0,0
+8,23,0,4,Pain Rat / Hellhound,1 to 2,10,1,0,3,True,127,127,0,0
+9,2,31,2,Giggler,1,1,0,0,4,True,138,768,0,0
+9,5,12,3,Wizard Eye / Flying Eye,1 to 4,12,1,3,3,False,134,512,0,0
+9,16,29,2,Giggler,1,1,0,0,4,True,138,768,0,0
+9,21,7,0,Giant Scorpion / Scorpion,1,1,0,0,4,True,134,512,0,0
+9,27,15,3,Wizard Eye / Flying Eye,1 to 4,12,1,0,4,True,129,192,0,0
+10,3,16,16,Trolin / Ant Man,1 to 4,12,1,6,6,False,129,192,0,0
+10,6,22,20,Water Elemental,1,1,0,0,5,True,134,512,0,0
+10,17,29,17,Giant Wasp / Muncher,1 to 4,12,1,0,5,True,134,512,0,0
+10,25,20,17,Giant Wasp / Muncher,1 to 4,12,1,6,6,False,129,192,0,0
+10,29,3,17,Giant Wasp / Muncher,1 to 4,12,1,6,6,False,129,192,0,0
+11,15,6,19,Materializer / Zytaz,1 to 2,10,1,0,5,True,134,512,0,0
+11,16,1,21,Oitu,1,1,0,0,5,True,134,512,0,0
+11,21,11,21,Oitu,1,1,0,0,5,True,134,512,0,0
+11,27,11,21,Oitu,1,1,0,0,5,True,134,512,0,0
+12,2,18,11,Black Flame,1,1,0,3,3,False,137,704,0,0
+12,7,1,11,Black Flame,1,1,0,5,5,False,170,2816,0,0
+12,12,10,11,Black Flame,1,1,0,0,6,True,145,1216,0,0
+12,12,12,11,Black Flame,1,1,0,0,6,True,145,1216,0,0
+12,13,10,11,Black Flame,1,1,0,0,6,True,145,1216,0,0
+12,13,12,11,Black Flame,1,1,0,0,6,True,145,1216,0,0
+12,14,10,11,Black Flame,1,1,0,0,6,True,145,1216,0,0
+12,18,11,11,Black Flame,1,1,0,0,6,True,134,512,0,0
+12,19,4,11,Black Flame,1,1,0,0,6,True,145,1216,0,0
+12,19,10,11,Black Flame,1,1,0,0,6,True,134,512,0,0
+12,20,9,11,Black Flame,1,1,0,0,6,True,134,512,0,0

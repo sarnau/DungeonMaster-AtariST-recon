@@ -1,0 +1,159 @@
+Dungeon Master v1.2 English - 61 wall inscriptions
+TEXT things on wall / fake-wall squares, decoded with the 5-bit codec.
+cell = which face of the square the inscription is carved on.
+
+
+--------- LEVEL 0 ---------
+
+( 5,17) wall      west  wall  text 107
+    VI | ALTAR OF | REBIRTH
+( 8, 5) wall      north wall  text   4
+    HALL OF | CHAMPIONS
+
+--------- LEVEL 1 ---------
+
+(14,16) wall      west  wall  text  30
+    TO CLOSE PIT | LEAVE A | VALUABLE | ON FLOOR
+(18,27) wall      north wall  text  34
+    THIS FOUNTAIN | ACCEPTS ONE | WISH.
+(21, 8) wall      east  wall  text  27
+    THIS WALL SAYS | NOTHING
+(28,28) wall      north wall  text  13
+    NONE SHALL | PASS
+(30, 2) wall      west  wall  text  28
+    STEP INSIDE | TAKE A RIDE
+
+--------- LEVEL 2 ---------
+
+( 7,17) wall      north wall  text  43
+    CAST YOUR | INFLUENCE | CAST YOUR | MIGHT
+( 9,15) wall      north wall  text  42
+    YOU MUST PAY | FOR YOUR | ENTRANCE.
+(11,15) wall      north wall  text  75
+    THE VAULT
+(11,17) wall      north wall  text  91
+    CHAMBERS OF | THE GUARDIAN
+(12,12) wall      east  wall  text  40
+    THE MATRIX
+(13,18) wall      east  wall  text  37
+    CHOOSE YOUR | DOOR | CHOOSE YOUR | FATE
+(14,12) wall      east  wall  text  45
+    TIME IS OF | THE ESSENCE
+(16, 8) wall      west  wall  text  47
+    HIT AND RUN
+(17,13) wall      south wall  text  67
+    ROOM OF THE | GEM
+(17,15) wall      south wall  text  61
+    CREATURE | CAVERN
+(20,15) wall      north wall  text  81
+    STEP RIGHT UP | GOING DOWN...
+(28,29) wall      west  wall  text  48
+    VI | ALTAR OF | REBIRTH
+
+--------- LEVEL 3 ---------
+
+( 6, 4) wall      north wall  text  59  [invisible]
+    YOU WILL | REGRET THAT.
+( 8, 4) wall      north wall  text  57
+    THIS IS MY | PRISONER. LET | HIM SUFFER.
+(15,17) wall      west  wall  text 111  [invisible]
+    SHORTCUT BACK
+(22,31) wall      east  wall  text  52
+    DONT LET A | CLOSED DOOR | STOP YOU
+(29, 8) wall      north wall  text  29
+    SHORTCUT
+(30,29) wall      south wall  text  51
+    PREPARE TO | MEET YOUR DOOM
+
+--------- LEVEL 4 ---------
+
+( 7,27) wall      east  wall  text  68
+    STORE ROOMS
+(13,12) wall      west  wall  text  60
+    TREASURE | STORES
+
+--------- LEVEL 5 ---------
+
+( 7,21) wall      north wall  text  69
+    THE RIDDLE | ROOM
+( 8,17) wall      south wall  text  72
+    I AM ALL | I AM NONE
+( 8,23) wall      north wall  text  70
+    HARD AS ROCKS | BLUE AS SKY | TWINKLE IN | WOMANS EYE
+(11,17) wall      south wall  text  73
+    A GOLDEN | HEAD AND TAIL | BUT NO | BODY
+(11,23) wall      north wall  text  71
+    I ARCH YET | HAVE NO BACK
+(14, 5) wall      north wall  text  82
+    HA HA HA
+(17, 9) wall      east  wall  text  12
+    TEST YOUR | STRENGTH
+(17,20) wall      south wall  text  79
+    THE GRAVE OF | KING FILIUS | EXPLORER OF | COMBINATIONS
+(20,11) wall      south wall  text  86
+    I HATE COWARDS
+(20,15) wall      north wall  text  87
+    I DONT LIKE TO | BE IGNORED
+(20,17) wall      west  wall  text  77
+    THE GRAVE OF | KING MILIAS | THE GOLDEN | WHO EVEN
+(20,18) wall      west  wall  text  78
+    IN DEATH | THIRSTS FOR | BULLION.
+(21,13) wall      west  wall  text  84
+    IF YOU WANT TO | STAY ALIVE YOU | BETTER TURN | AND RUN
+(24,28) wall      east  wall  text 117
+    ALTAR OF VI
+
+--------- LEVEL 6 ---------
+
+( 3, 3) wall      east  wall  text  54
+    CLEAN FLASKS
+( 4, 0) wall      south wall  text  89
+    SUNDRY | SUPPLIES
+( 5, 4) wall      south wall  text  53
+    DANGER |  | ENTER WITH | CAUTION
+( 6, 3) wall      west  wall  text  55
+    NOTES | SCROLLS | FORMULAS | SPELLS
+(10, 2) wall      west  wall  text 113
+    FIRE | ELEMENTS
+(14, 2) wall      west  wall  text 114
+    EARTH | ELEMENTS
+(18, 2) wall      west  wall  text 115
+    AIR | ELEMENTS
+(22, 2) wall      west  wall  text 116
+    WATER | ELEMENTS
+(25,23) wall      east  wall  text  88
+    THE TOMB OF | THE FIRESTAFF
+(27, 6) wall      east  wall  text 120  [invisible]
+    READING ROOM |  | KEEP OUT
+
+--------- LEVEL 8 ---------
+
+( 7,30) wall      north wall  text 101
+    WHEN IS ROCK | NOT ROCK
+(17, 5) wall      west  wall  text 103
+    WHAT IS UNDER | FOOT IS SOON | OVERHEAD
+(23,14) wall      south wall  text 105
+    LIGHTER THAN | A FEATHER
+
+--------- LEVEL 9 ---------
+
+( 2,12) wall      east  wall  text  74
+    CHOOSE A DOOR
+(14,11) wall      south wall  text 108
+    BEWARE MY | TWISTED HUMOR | THE DECEIVER | THE SNAKE
+(23,13) wall      west  wall  text 110
+    ZOOOOOM
+
+--------- LEVEL 10 ---------
+
+( 0, 4) wall      north wall  text  32
+    TURN BACK
+(10, 0) wall      west  wall  text  94
+    CLOCKWISE
+(21,25) wall      west  wall  text 122
+    ENLARGE | MY | VIEW
+
+--------- LEVEL 11 ---------
+
+(25,10) wall      west  wall  text 123
+    COWARDS WILL | BE HUNTED DOWN | AND | KILLED

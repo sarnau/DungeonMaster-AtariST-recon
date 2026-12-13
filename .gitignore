@@ -1,0 +1,45 @@
+# ─── macOS, editor and Python noise ──────────────────────────────────────────
+.DS_Store
+__pycache__/
+*.pyc
+*.pkl
+
+# ─── Dungeon Master's own data: not ours to redistribute ─────────────────────
+# The six Pasti/STX floppy images.
+Floppy Disks STX/
+
+# Per-release raw disk images, and the files extracted out of them
+# (GRAPHICS.DAT, DUNGEON.DAT, DM.PRG ...). Every renderer in Analysis/ expects
+# "Analysis/DM v1.2 English/files/" to exist — recreate it from your own copy
+# of the game before running them.
+Analysis/DM */files/
+Analysis/DM */disk.st
+
+# Disassembly of the shipped binary.
+*.disasm.txt
+
+# Raw byte extracts: DUNGEON.DAT split into sections, and the protected
+# sector 7 / sector 247 / track-00 dumps. Regenerate with Analysis/stx_sectors.py
+# and the tools in decomp/tools/.
+Analysis/DM v1.2 English/dungeon_sections/
+Analysis/DM v1.2 English/*.bin
+
+# Bulk asset dumps — every graphic and every sound exported verbatim.
+# Regenerate with decomp/tools/dmgfx_png.py and Analysis/decode_sounds.py.
+Analysis/DM v1.2 English/graphics_items/
+Analysis/DM v1.2 English/graphics_png/
+Analysis/DM v1.2 English/sounds/
+
+# ─── Third-party toolchains ──────────────────────────────────────────────────
+# Megamax C and Laser C, and the Hatari hard-disk trees built around them.
+Analysis/MegamaxC/
+Analysis/LaserC/
+decomp/hd/
+decomp/hd2/
+decomp/build/
+
+# ─── Third-party source ──────────────────────────────────────────────────────
+# ReDMCSB — Christophe Fontanel's reconstruction of the Dungeon Master and
+# Chaos Strikes Back C source, from http://dmweb.free.fr/Stuff/ReDMCSB_Release2.7z
+# The reports reference it constantly; fetch your own copy to follow along.
+decomp/reference/

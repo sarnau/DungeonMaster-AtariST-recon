@@ -1,0 +1,18 @@
+level,x,y,face,type,shots,source,payload,kineticEnergy,stepEnergyStored,effect,onceOnly,audible,delayTicks
+0,9,0,south,10,double,explosion,explosion: fireball,120,0,set,0,0,1
+7,2,2,east,8,single,explosion,explosion: fireball,25,0,set,0,0,1
+8,22,3,west,8,single,explosion,explosion: fireball,30,0,set,0,1,1
+8,22,4,west,8,single,explosion,explosion: fireball,30,0,set,0,1,1
+10,1,15,north,8,single,explosion,explosion: poison cloud,140,0,set,0,0,0
+10,2,15,north,8,single,explosion,explosion: poison cloud,150,0,set,0,0,0
+10,3,15,north,8,single,explosion,explosion: poison cloud,160,0,set,0,0,0
+10,4,15,north,8,single,explosion,explosion: poison cloud,160,0,set,0,0,0
+10,5,13,east,8,single,explosion,explosion: poison cloud,200,0,set,0,0,0
+10,5,15,north,8,single,explosion,explosion: poison cloud,170,0,set,0,0,0
+10,6,12,east,8,single,explosion,explosion: poison cloud,255,0,set,0,0,0
+10,6,12,south,8,single,explosion,explosion: poison cloud,190,0,set,0,0,0
+10,6,15,north,8,single,explosion,explosion: poison cloud,180,0,set,0,0,0
+10,7,11,south,8,single,explosion,explosion: poison cloud,255,0,set,0,0,0
+10,7,14,west,9,double,new object,object from icon 55 (POISON DART),200,0,set,0,0,0
+10,7,14,north,8,single,explosion,explosion: poison cloud,255,0,set,0,0,0
+10,8,13,west,8,single,explosion,explosion: poison cloud,210,0,set,0,0,0
